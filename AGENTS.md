@@ -6,6 +6,6 @@
 - Distinguish user decisions from implementation details and assumptions; do not record an assumption as a decision.
 - Keep the project focused on maintaining NTG legacy assets outside the CMS.
 - Place each legacy asset's source files in its own folder under `src/`; Vite generates `dist/`.
-- Do not edit or commit generated files in `dist/` or dependencies in `node_modules/`.
+- Do not edit generated files in `dist/` by hand; rebuild and commit the relevant branch's outputs. Do not commit `node_modules/`.
 - Keep changes focused, update relevant documentation, and run `npm test` and `npm run build` when changing the build or source assets.
 - Do not assume legacy styles or JavaScript requirements; ask when they are unclear.

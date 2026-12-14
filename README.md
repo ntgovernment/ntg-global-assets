@@ -14,6 +14,9 @@ npm test
 npm run build
 ```
 
+Generated files in `dist/` are tracked. Rebuild and commit the outputs with
+source changes so they match the current branch.
+
 The NTG stylesheet is organized by category in `src/ntg-styles/` and builds to
 `dist/css/ntg-styles.css`. Its `index.css` lists the category files. A Vite
 plugin combines their `/* @ntg-order N */` sections in numerical order to
