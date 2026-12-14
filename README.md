@@ -25,16 +25,34 @@ Use the Vite build rather than loading the category files or their index
 directly. Keep existing markers in place when editing, and use a unique number
 between neighboring sections when a new cascade position is required.
 
-On `dev`, the pinned NTG 0.0.1 tokens in `src/ds-tokens/` build to
-`dist/css/ds-tokens.css`. The separate Bootstrap overrides build to
+On `dev`, the NTG tokens in `src/ds-tokens/` build to `dist/css/ds-tokens.css`.
+The separate Bootstrap overrides build to
 `dist/css/bootstrap-overrides.css`. Load the site's Bootstrap stylesheet first,
 then `ds-tokens.css`, `ntg-styles.css`, and `bootstrap-overrides.css`.
-Builds use the checked-in token snapshot and need no token download.
+Builds use checked-in token files and need no token download.
 
-Token substitutions can change colours and typography. Social-brand and
-region-specific colours remain literal because the snapshot has no suitable
-semantic tokens. The upstream snapshot also contains unresolved aliases;
-the tokens used by these styles are checked at both desktop and mobile widths.
+`figma.tokens.json` is the supplied draft Figma export. Its NTG theme overrides
+matching existing variables from the pinned NTG 0.0.1 snapshot; unmapped
+variables remain as fallbacks. The NTG palette changes colours, including the
+primary action and links. Heading typography uses mobile values below 768px and
+desktop values from 768px. The published `--clr-action-pirmary` spelling is
+retained for compatibility.
+
+After replacing the Figma export, regenerate and check the tracked outputs:
+
+```sh
+npm run tokens:generate
+npm test
+npm run build
+```
+
+The generator resolves required aliases and rejects unresolved, cyclic or
+malformed references. It normalizes the export's `(d)` suffix and `east arnhem`
+path component to match its primitive keys. It updates existing variables and
+their dependencies rather than publishing every Figma token. The original
+snapshot contains unused unresolved aliases; tests check the variables used by
+these assets at mobile and desktop widths. Social-brand and region-specific
+colours in the legacy styles remain literal.
 
 For each additional legacy asset, create a named folder under `src/`:
 

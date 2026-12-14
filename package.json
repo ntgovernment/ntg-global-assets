@@ -6,6 +6,7 @@
   "scripts": {
     "build": "vite build",
     "dev": "vite build --watch",
+    "tokens:generate": "node build/generate-tokens.js",
     "test": "node --test"
   },
   "devDependencies": {

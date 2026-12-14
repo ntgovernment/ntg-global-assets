@@ -9,9 +9,10 @@ function rootTokens(css, width) {
     if (rule.selector !== ':root') return;
     if (rule.parent.type === 'atrule') {
       assert.equal(rule.parent.name, 'media');
-      const max = rule.parent.params.match(/^\s*screen and \(max-width:\s*(\d+)px\)\s*$/);
-      assert.ok(max, `Unexpected token media query: ${rule.parent.params}`);
-      if (width > Number(max[1])) return;
+      const media = rule.parent.params.match(/^\s*screen and \((min|max)-width:\s*(\d+)px\)\s*$/);
+      assert.ok(media, `Unexpected token media query: ${rule.parent.params}`);
+      const boundary = Number(media[2]);
+      if (media[1] === 'max' ? width > boundary : width < boundary) return;
     }
     rule.walkDecls((decl) => {
       if (decl.prop.startsWith('--')) tokens.set(decl.prop, decl.value);
@@ -49,7 +50,7 @@ test('builds separate token, legacy and Bootstrap assets with resolvable tokens'
     });
   }
   assert.ok(references.size > 0);
-  for (const width of [375, 1024]) {
+  for (const width of [375, 767, 768, 1024]) {
     const tokens = rootTokens(tokenCss, width);
     for (const name of references) assertResolvable(name, tokens);
   }
@@ -59,4 +60,27 @@ test('builds separate token, legacy and Bootstrap assets with resolvable tokens'
   assert.doesNotMatch(legacyCss, /--clr-link-default\s*:/);
   assert.match(bootstrapCss, /border-radius:\s*var\(--radii-none\)/);
   assert.match(bootstrapCss, /outline:\s*var\(--outline-focus\)/);
+});
+
+test('built tokens use Figma colours and responsive typography while retaining fallbacks', async () => {
+  const result = await build({ build: { write: false } });
+  const outputs = (Array.isArray(result) ? result : [result]).flatMap((bundle) => bundle.output);
+  const output = outputs.find((item) => item.fileName === 'css/ds-tokens.css');
+  assert.ok(output && output.type === 'asset');
+  for (const [width, h1, h2] of [[767, '32px', '28px'], [768, '40px', '32px'], [1024, '40px', '32px']]) {
+    const tokens = rootTokens(String(output.source), width);
+    assert.equal(tokens.get('--clr-action-pirmary'), '#d6410aff');
+    assert.equal(tokens.get('--clr-link-default'), '#1f6568ff');
+    assert.equal(tokens.get('--clr-focus-focus'), '#e0e86eff');
+    assert.equal(tokens.get('--outline-focus'), '4px solid #e0e86eff');
+    assert.equal(tokens.get('--type-h1-size'), h1);
+    assert.equal(tokens.get('--type-h1-font-size'), h1);
+    assert.equal(tokens.get('--type-h2-size'), h2);
+    assert.equal(tokens.get('--content-max-width-lg'), '1024px');
+    assertResolvable('--type-h1', tokens);
+    if (width >= 768) {
+      assert.equal(tokens.get('--type-caption-default-font-size'), '14px');
+      assertResolvable('--type-caption-default', tokens);
+    }
+  }
 });
