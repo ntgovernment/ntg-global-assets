@@ -1,0 +1,59 @@
+.form-control,
+.btn,
+.card,
+.nav-tabs .nav-link,
+.breadcrumb,
+.badge,
+.dropdown-menu,
+.alert,
+.popover,
+.custom-select {
+  border-radius: var(--radii-none);
+}
+
+.form-control {
+  height: 52px;
+  padding: 0 var(--sp-md);
+  border: var(--border-width-md) solid var(--clr-border-strong-02);
+  background-color: var(--clr-bg-default);
+  color: var(--clr-text-default);
+}
+
+.form-control::placeholder {
+  color: var(--clr-text-alt);
+  opacity: 1;
+}
+
+textarea.form-control {
+  height: auto;
+  padding: var(--sp-sm) var(--sp-md);
+}
+
+.form-control.is-valid,
+.was-validated .form-control:valid {
+  border-color: var(--clr-status-success);
+}
+
+.form-control.is-valid:focus,
+.was-validated .form-control:valid:focus {
+  box-shadow: inset 0 0 0 2px var(--clr-status-success);
+}
+
+.form-control.is-invalid,
+.was-validated .form-control:invalid {
+  border-color: var(--clr-status-danger);
+}
+
+.form-control.is-invalid:focus,
+.was-validated .form-control:invalid:focus {
+  box-shadow: inset 0 0 0 2px var(--clr-status-danger);
+}
+
+.form-control:focus,
+.custom-select:focus,
+.btn:focus,
+.btn.focus {
+  border-color: var(--clr-border-strong-02);
+  outline: var(--outline-focus);
+  box-shadow: none;
+}

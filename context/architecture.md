@@ -21,6 +21,8 @@
   token. General component spacing is outside this conversion.
 - Bootstrap overrides are a separate asset, following the reference's
   square-corner, form-control and focus treatments.
+- Track generated `dist/` files in Git. Each branch keeps only its own build
+  outputs: legacy assets on `main`, and tokenized assets on `dev`.
 - Load Bootstrap first, followed by `ds-tokens.css`, `ntg-styles.css` and
   `bootstrap-overrides.css`.
 
