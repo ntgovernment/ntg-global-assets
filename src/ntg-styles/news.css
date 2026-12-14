@@ -1,6 +1,6 @@
 /* @ntg-order 800 */
 .news {
-  background: #efece6;
+  background: var(--clr-bg-shade);
 }
 .news .card-img-top {
   width: 100%;
@@ -9,7 +9,7 @@
   display: block;
 }
 .news a {
-  color: #005ea5;
+  color: var(--clr-link-default);
   height: auto;
   overflow: hidden;
   border-bottom: none;
@@ -20,36 +20,36 @@
   margin-bottom: 10px;
 }
 .news .btn-article {
-  background-color: #527AA1;
-  color: white;
+  background-color: var(--clr-status-info);
+  color: var(--clr-text-inverse);
   border-width: unset;
 }
 .news .btn-initiative {
-  background-color: #8C4799;
-  color: white;
+  background-color: var(--clr-link-visited);
+  color: var(--clr-text-inverse);
   border-width: unset;
 }
 .news .btn-consultation {
-  background-color: #77794B;
-  color: white;
+  background-color: var(--clr-status-success);
+  color: var(--clr-text-inverse);
   border-width: unset;
 }
 .news .btn-newsalert {
-  background-color: #BD472A;
-  color: white;
+  background-color: var(--clr-bg-accent-alt);
+  color: var(--clr-text-inverse);
   border-width: unset;
 }
 .news .article h3 a, .news .article .meta {
-  color: #527AA1;
+  color: var(--clr-status-info);
 }
 .news .initiative h3 a, .news .initiative .meta {
-  color: #8C4799;
+  color: var(--clr-link-visited);
 }
 .news .consultation h3 a, .news .consultation .meta {
-  color: #77794B;
+  color: var(--clr-status-success);
 }
 .news .newsalert h3 a, .news .newsalert .meta {
-  color: #BD472A;
+  color: var(--clr-bg-accent-alt);
 }
 .news .card-footer {
   background: none;
@@ -74,7 +74,7 @@
 -----------------------------
 */
 .news-list .media {
-  border-top: 1px solid #7faed2;
+  border-top: 1px solid var(--clr-border-subtle);
 }
 .news-list .media.first {
   border-top: none;
@@ -109,18 +109,18 @@
 .btn-news-list {
   padding: 12px 12px 12px 0 !important;
   border-radius: 5px;
-  color: white;
+  color: var(--clr-text-inverse);
   border-bottom: none;
-  background: #005ea5;
+  background: var(--clr-action-pirmary);
   overflow: hidden;
 }
 .btn-news-list:hover {
-  background: #004e8b;
-  color: white;
+  background: var(--clr-action-hover);
+  color: var(--clr-text-inverse);
 }
 .btn-news-list::before {
   content: '\f053';
-  background: #004e8b;
+  background: var(--clr-action-hover);
   padding: 14px 15px 12px;
   border-top-left-radius: 5px;
   border-bottom-left-radius: 5px;
@@ -134,9 +134,9 @@
   max-width: 600px;
 }
 .news-media .news-caption {
-  color: #c84c01;
+  color: var(--clr-action-hover);
   padding: 15px 0;
-  border-bottom: 1px solid #d55028;
+  border-bottom: 1px solid var(--clr-action-hover);
   font-style: normal;
   font-size: 13px;
 }

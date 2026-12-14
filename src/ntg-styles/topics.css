@@ -7,17 +7,17 @@
   transition: background 0.3s ease;
 }
 .topics div[class^="col"]:hover {
-  background-color: #f4f2ef;
+  background-color: var(--clr-bg-shade);
 }
 .topics div[class^="col"]:hover h3 {
-  border-bottom: 3px dotted #c84c01;
-  color: #c84c01;
+  border-bottom: 3px dotted var(--clr-action-hover);
+  color: var(--clr-action-hover);
 }
 .topics div[class^="col"]:hover i {
-  color: #c84c01;
+  color: var(--clr-action-hover);
 }
 .topics a {
-  color: black;
+  color: var(--clr-text-default);
   display: block;
 }
 .topics a:hover {
@@ -26,8 +26,8 @@
 }
 .topics h3 {
   margin: 0;
-  border-bottom: 3px dotted #D7D2CB;
-  color: #1F1F5F;
+  border-bottom: 3px dotted var(--clr-border-subtle);
+  color: var(--clr-link-default);
   /* border-bottom: 3px dotted #7faed2;
   color: #1c4774;*/
   font-weight: bold;
@@ -46,7 +46,7 @@
 -----------------------------
 */
 .topic-popular {
-  border-bottom: 1px solid #7faed2;
+  border-bottom: 1px solid var(--clr-border-subtle);
 }
 .topic-popular h2 {
   font-weight: normal;
@@ -56,8 +56,8 @@
 .topic-popular .topic-popular-links h3 {
   margin-top: 0;
   padding-bottom: 10px;
-  border-bottom: 3px dotted #D7D2CB;
-  color: #1F1F5F;
+  border-bottom: 3px dotted var(--clr-border-subtle);
+  color: var(--clr-link-default);
   /*border-bottom: 3px dotted #7faed2;
   color: #1c4774;*/
   font-weight: bold;
@@ -66,14 +66,14 @@
   font-weight: normal;
 }
 .topic-popular .topic-popular-links h3:hover {
-  border-bottom: 3px dotted #c84c01;
-  color: #c84c01;
+  border-bottom: 3px dotted var(--clr-action-hover);
+  color: var(--clr-action-hover);
 }
 .topic-popular .topic-popular-links a.external::after {
   content: none;
 }
 .topic-popular a {
-  color: #1F1F5F;
+  color: var(--clr-link-default);
   /*color: #1c4774;*/
 }
 
@@ -93,8 +93,8 @@
   content: none;
 }
 .subtopic-list li a {
-  border-bottom: 3px dotted #D7D2CB;
-  color: #1F1F5F;
+  border-bottom: 3px dotted var(--clr-border-subtle);
+  color: var(--clr-link-default);
   /*border-bottom: 3px dotted #7faed2;
   color: #1c4774;*/
   font-weight: bold;
@@ -103,8 +103,8 @@
   font-weight: normal;
 }
 .subtopic-list li a:hover {
-  border-bottom: 3px dotted #c84c01;
-  color: #c84c01;
+  border-bottom: 3px dotted var(--clr-action-hover);
+  color: var(--clr-action-hover);
 }
 
 @media (max-width: 576px) {
@@ -126,14 +126,14 @@
 -----------------------------  
 */
 .related-links .heading {
-  background: #efece6;
+  background: var(--clr-bg-shade);
   padding: 25px 30px;
   font-size: 24px;
   border-radius: 5px 5px 0 0;
 }
 .related-links .links {
   padding: 20px 30px;
-  background-color: #f8f7f5;
+  background-color: var(--clr-bg-shade);
 }
 .related-links .links ul {
   padding: 0;
@@ -146,7 +146,7 @@
   content: none;
 }
 .related-links .related-toggle {
-  color: black;
+  color: var(--clr-text-default);
 }
 
 /* @ntg-order 11300 */

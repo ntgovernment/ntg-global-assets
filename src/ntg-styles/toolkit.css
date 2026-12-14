@@ -9,7 +9,7 @@ Toolkit
 }
 /* @ntg-order 10900 */
 .banner-toolkit {
-  background: #1f1f5f;
+  background: var(--clr-bg-dark);
   min-height: 200px;
 }
 .banner-toolkit h1 {
@@ -25,43 +25,43 @@ Toolkit
 /* @ntg-order 11000 */
 .news .article h3 a, .news .article .meta {
   /*color: #527AA1;*/
-  color: #127CC0;
+  color: var(--clr-status-info);
 }
 .news .event h3 a, .news .event .meta {
-  color: #8C4799;
+  color: var(--clr-link-visited);
 }
 .news .tool h3 a, .news .tool .meta {
-  color: #77794B;
+  color: var(--clr-status-success);
 }
 .news .alert2 h3 a, .news .alert2 .meta {
-  color: #BD472A;
+  color: var(--clr-bg-accent-alt);
 }
 
 .news .btn-article {
   /*background-color: #527AA1;*/
-  background-color: #127CC0;
-  color: white;
+  background-color: var(--clr-status-info);
+  color: var(--clr-text-inverse);
   border-width: unset;
 }
 .news .btn-event {
-  background-color: #8C4799;
-  color: white;
+  background-color: var(--clr-link-visited);
+  color: var(--clr-text-inverse);
   border-width: unset;
 }
 .news .btn-tool {
-  background-color: #77794B;
-  color: white;
+  background-color: var(--clr-status-success);
+  color: var(--clr-text-inverse);
   border-width: unset;
 }
 .news .btn-alert2 {
-  background-color: #BD472A;
-  color: white;
+  background-color: var(--clr-bg-accent-alt);
+  color: var(--clr-text-inverse);
   border-width: unset;
 }
 
 /* @ntg-order 11100 */
 .help {
-  background-color: #e4ddce;
+  background-color: var(--clr-bg-shade);
   z-index: 100;
   position: relative;
 }
@@ -90,8 +90,8 @@ Toolkit
 
 /* @ntg-order 11200 */
 code {
-    color: #FFFFFF;
-    background: #505050;
+    color: var(--clr-text-inverse);
+    background: var(--clr-text-alt);
     padding: 0.5rem;
     display: inline-block;
 }

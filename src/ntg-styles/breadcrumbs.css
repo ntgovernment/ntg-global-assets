@@ -12,10 +12,10 @@ nav[aria-label="breadcrumb"] .breadcrumb-item + .breadcrumb-item::before {
   content: '\f054';
   font-family: "Font Awesome 5 Pro";
   font-size: 12px;
-  color: #c84c01;
+  color: var(--clr-action-hover);
 }
 nav[aria-label="breadcrumb"] .breadcrumb-item.active {
-  color: #141414;
+  color: var(--clr-text-default);
 }
 
 /* @ntg-order 12100 */
@@ -25,7 +25,7 @@ Nested breadcrumbs JH:20200806
 -----------------------------
 */
 .breadcrumb-container {
-    background-color: #f8f7f5;
+    background-color: var(--clr-bg-shade);
 }
 .breadcrumb {
     margin-bottom: 0rem;

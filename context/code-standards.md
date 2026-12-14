@@ -7,6 +7,8 @@
   every individual component or concern into a separate file.
 - Preserve the original NTG cascade using build-time ordering markers within
   the category files. Do not rely on filename or import order for this asset.
+- On `dev`, use the pinned NTG 0.0.1 tokens for suitable colour, typography,
+  border and focus values. Keep `main` as the hard-coded legacy baseline.
 
 The NTG category files are `accordions.css`, `alerts.css`, `breadcrumbs.css`,
 `decision-tree.css`, `footer.css`, `forms.css`, `header.css`, `images.css`,

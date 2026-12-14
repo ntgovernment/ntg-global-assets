@@ -1,13 +1,13 @@
 /* @ntg-order 300 */
 .homepage .featured-link {
-    border-bottom: 1px solid #e2e2e2;
+    border-bottom: 1px solid var(--clr-border-subtle);
 }
 .homepage .featured-link h3 {
-    color: #127CC0;
+    color: var(--clr-status-info);
 }
 
 .homepage .homepage-alert-wrapper {
-    background-color:#f9f9f9; 
+    background-color:var(--clr-bg-shade);
     padding: 18px;
 }
 
@@ -46,7 +46,7 @@
   background-size: 35%;
   background-position: 126% -10px;
   margin-bottom: 5px;
-  color: white;
+  color: var(--clr-text-inverse);
   text-decoration: none;
   font-size: 20px;
   font-weight: bold;
@@ -65,7 +65,7 @@
 /* @ntg-order 1000 */
 .about-agency h2 {
   font-size: 32px;
-  border-bottom: 4px #efece6 solid;
+  border-bottom: 4px var(--clr-border-subtle) solid;
 }
 .about-agency h3 {
   font-weight: 900;
@@ -143,7 +143,7 @@ Check your rego
 
 .checkyourrego form {
   float: left;
-  border: 2px solid #efece6;
+  border: 2px solid var(--clr-border-subtle);
   -moz-border-radius: 7px;
   -webkit-border-radius: 7px;
   -khtml-border-radius: 7px;
@@ -164,7 +164,7 @@ Check your rego
 }
 /* @ntg-order 6700 */
 img.weedsimage {
-  border: 3px solid red;
+  border: 3px solid var(--clr-status-danger);
 }
 
 /* @ntg-order 6800 */
@@ -393,18 +393,18 @@ article.inquest tr td:first-child::before {
 }
 
 article.inquest tbody tr:hover {
-  background-color: whiteSmoke;
+  background-color: var(--clr-bg-default);
   cursor: pointer;
 }
 
 /* inquest finding responsive tables */
 @media (max-width: 767px) {
   .ac-label:hover {
-    background-color: whiteSmoke;
+    background-color: var(--clr-bg-shade);
   }
 
   .ac-label:hover:after {
-    background-color: #e5e5e5;
+    background-color: var(--clr-bg-shade-alt);
   }
 
   .inquest_finding table th,
@@ -436,8 +436,8 @@ article.inquest tbody tr:hover {
   }
 
   .inquest_finding table.display tr {
-    border-right: 1px solid #d8d8d8;
-    border-left: 1px solid #d8d8d8;
+    border-right: 1px solid var(--clr-border-subtle);
+    border-left: 1px solid var(--clr-border-subtle);
   }
 
   .inquest_finding table.resp-table tr {
@@ -468,8 +468,8 @@ article.inquest tbody tr:hover {
 
   article.inquest table.resp-table td:nth-child(1):before {
     content: "# " counter(rowNumber);
-    background: #595959;
-    color: #fff;
+    background: var(--clr-text-alt);
+    color: var(--clr-text-inverse);
     padding: 1%;
     margin-right: 0;
     display: block;
@@ -495,7 +495,7 @@ article.inquest tbody tr:hover {
   .inquest_finding table.resp-table td:nth-child(3):before,
   .inquest_finding table.resp-table td:nth-child(4):before,
   .inquest_finding table.resp-table td:nth-child(5):before {
-    color: #000;
+    color: var(--clr-text-default);
     display: block;
     font-weight: bold;
     margin-bottom: 1%;
@@ -507,11 +507,11 @@ article.inquest tbody tr:hover {
   }
 
   .inquest_finding article.inquest tbody tr:nth-child(even) {
-    background-color: whiteSmoke;
+    background-color: var(--clr-bg-shade);
   }
 
   article.inquest tbody tr:hover {
-    background-color: #fff;
+    background-color: var(--clr-bg-default);
   }
 }
 
@@ -535,7 +535,7 @@ Map
 }
 
 #crocodile_captures_map ul li::before {
-  color: #d55028;
+  color: var(--clr-action-hover);
   content: "";
   display: block;
   font-size: 20px;
@@ -605,8 +605,8 @@ Map
   #crocodile_captures_tables td:first-child {
     padding-left: 0%;
     width: 100%;
-    background-color: #595959;
-    color: #FFF;
+    background-color: var(--clr-text-alt);
+    color: var(--clr-text-inverse);
     text-align: center;
   }
 
@@ -631,13 +631,13 @@ Map
 }
 /* @ntg-order 9200 */
 #consultation {
-  background-color: #1b4377;
-  color: #ffffff;
+  background-color: var(--clr-bg-dark-alt);
+  color: var(--clr-text-inverse);
   padding: 50px;
 }
 
 #consultation h1 {
-  color: #ffffff;
+  color: var(--clr-text-inverse);
 }
 
 /* @ntg-order 10000 */
@@ -674,8 +674,8 @@ Map
 }
 
 .mvr-closure {
-  border-top: 1px #ccc solid;
-  border-bottom: 1px #ccc solid;
+  border-top: 1px var(--clr-border-subtle) solid;
+  border-bottom: 1px var(--clr-border-subtle) solid;
   padding: 25px 0;
 }
 
@@ -768,14 +768,14 @@ Map
 
 /* @ntg-order 12600 */
 .campaign-landing .jumbotron {
-    background-color: rgba(31,31,95,.8);
-    color: #ffffff;
+    background-color: rgb(from var(--clr-action-pirmary) r g b / 0.8);
+    color: var(--clr-text-inverse);
     border-radius: 0;
     padding: 1.5rem 2rem;
     
 }
 .campaign-landing .jumbotron h1 {
-    color: #ffffff;
+    color: var(--clr-text-inverse);
     font-size: 2.5em;
     font-weight: bold;
 }

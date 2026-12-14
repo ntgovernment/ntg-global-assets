@@ -45,48 +45,48 @@ Contents
 -----------------------------
 */
 body {
-  font-family: 'Lato', sans-serif;
-  color: #141414;
+  font-family: var(--type-font-family-default), sans-serif;
+  color: var(--clr-text-default);
   word-spacing: 1px;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  color: #180d0a;
+  color: var(--clr-text-default);
   font-weight: bold;
 }
 
 h1 {
-  font-size: 34px;
-  font-weight: 700;
+  font-size: var(--type-h1-size);
+  font-weight: var(--type-h1-weight);
   padding-bottom: 16px;
 }
 
 h2 {
-  font-size: 26px;
-  font-weight: 600;
+  font-size: var(--type-h2-size);
+  font-weight: var(--type-h2-weight);
   margin: 40px 0 16px;
 }
 
 h3 {
-  font-size: 22px;
-  font-weight: bold;
+  font-size: var(--type-h3-size);
+  font-weight: var(--type-h3-weight);
   margin: 40px 0 16px;
 }
 
 h4 {
-  font-size: 20px;
-  font-weight: bold;
+  font-size: var(--type-h4-size);
+  font-weight: var(--type-h4-weight);
   margin: 40px 0 16px;
 }
 
 h5 {
-  font-size: 18px;
-  font-weight: bold;
+  font-size: var(--type-h5-size);
+  font-weight: var(--type-h5-weight);
   margin: 40px 0 16px;
 }
 
 h6 {
-  font-size: 16px;
+  font-size: var(--type-h6-size);
 }
 
 /* @ntg-order 200 */
@@ -95,7 +95,7 @@ h6 {
 */
 a {
   /*color: #005ea5;*/
-  color: #1F1F5F;
+  color: var(--clr-link-default);
   padding-bottom: 1px;
   border-bottom: 1.3px solid currentColor;
 }
@@ -103,7 +103,7 @@ a:hover {
   text-decoration: none;
   border-width: 0;
   box-sizing: border-box;
-  color: #C33826;
+  color: var(--clr-link-hover);
 }
 
 main a:hover, footer a:hover {
@@ -133,31 +133,31 @@ header a, .topics a, .gov-buttons a, a.news-image, .most-popular a, .news-list a
 -----------------------------  
 */
 ::selection {
-  background: #b3d4fc;
+  background: var(--clr-status-info-bg);
   text-shadow: none;
 }
 
 /* @ntg-order 5400 */
 ::-webkit-input-placeholder {
   /* WebKit browsers */
-  color: #656565;
+  color: var(--clr-text-alt);
 }
 
 :-moz-placeholder {
   /* Mozilla Firefox 4 to 18 */
-  color: #656565;
+  color: var(--clr-text-alt);
   opacity: 1;
 }
 
 ::-moz-placeholder {
   /* Mozilla Firefox 19+ */
-  color: #656565;
+  color: var(--clr-text-alt);
   opacity: 1;
 }
 
 :-ms-input-placeholder {
   /* Internet Explorer 10+ */
-  color: #656565;
+  color: var(--clr-text-alt);
 }
 
 /* @ntg-order 10300 */
@@ -168,15 +168,15 @@ header a, .topics a, .gov-buttons a, a.news-image, .most-popular a, .news-list a
 /* @ntg-order 10400 */
 .meta {
   font-size: 1em;
-  color: rgba(0, 0, 0, 0.4);
+  color: rgb(from var(--clr-misc-black) r g b / 0.4);
 }
 
 .meta a {
   text-decoration: none;
-  color: rgba(0, 0, 0, 0.4);
+  color: rgb(from var(--clr-misc-black) r g b / 0.4);
 }
 
 .meta a:hover {
-  color: rgba(0, 0, 0, 0.87);
+  color: rgb(from var(--clr-misc-black) r g b / 0.87);
 }
 

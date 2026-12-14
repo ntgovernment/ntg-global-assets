@@ -22,6 +22,17 @@ Use the Vite build rather than loading the category files or their index
 directly. Keep existing markers in place when editing, and use a unique number
 between neighboring sections when a new cascade position is required.
 
+On `dev`, the pinned NTG 0.0.1 tokens in `src/ds-tokens/` build to
+`dist/css/ds-tokens.css`. The separate Bootstrap overrides build to
+`dist/css/bootstrap-overrides.css`. Load the site's Bootstrap stylesheet first,
+then `ds-tokens.css`, `ntg-styles.css`, and `bootstrap-overrides.css`.
+Builds use the checked-in token snapshot and need no token download.
+
+Token substitutions can change colours and typography. Social-brand and
+region-specific colours remain literal because the snapshot has no suitable
+semantic tokens. The upstream snapshot also contains unresolved aliases;
+the tokens used by these styles are checked at both desktop and mobile widths.
+
 For each additional legacy asset, create a named folder under `src/`:
 
 - Add `index.css` and import its CSS files to build `dist/css/<folder>.css`.

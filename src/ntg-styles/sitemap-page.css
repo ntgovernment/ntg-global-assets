@@ -7,7 +7,7 @@ Sitemap page
 .sitemap-ntg ul li::before, .sitemap-ntg ul li li::before {
     font-family: "Font Awesome 5 Pro";
     padding-top: 0;
-    color: #c84c01;
+    color: var(--clr-action-hover);
 }
 .sitemap-ntg ul li {font-weight:bold;}
 .sitemap-ntg ul li li {font-weight:normal;}

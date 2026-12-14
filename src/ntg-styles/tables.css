@@ -25,8 +25,8 @@ table {
 table th {
   /*background-color: #004e8b;*/
   /*border-right: 1px solid #E6E6E6;*/
-  background-color: #595959;
-  color: #FFF;
+  background-color: var(--clr-text-alt);
+  color: var(--clr-text-inverse);
   padding: 10px;
   text-align: left;
 }
@@ -36,7 +36,7 @@ th {
   padding: 10px;
   /*border: 1px solid #004e8b;*/
   border: 0 none;
-  border-bottom: 1px solid #d8d8d8;
+  border-bottom: 1px solid var(--clr-border-subtle);
 }
 
 .content table tr {
@@ -44,9 +44,9 @@ th {
 }
 
 table.style2 th {
-  background-color: #778794;
+  background-color: var(--clr-border-strong-03);
   border-bottom: 0 none;
-  color: #FFF;
+  color: var(--clr-text-inverse);
 }
 
 table.style3 th {
@@ -56,7 +56,7 @@ table.style3 th {
   text-align: left;
   border-bottom: 0 none;
   padding: 5px;
-  color: #180d0a;
+  color: var(--clr-text-default);
 }
 
 table.style3 td {
@@ -79,7 +79,7 @@ table.small-only {
 
 /* @ntg-order 8800 */
 .st-head-row a {
-  color: #ffffff;
+  color: var(--clr-text-inverse);
 }
 
 /* @ntg-order 9000 */
@@ -156,7 +156,7 @@ table.large-only.sortable th.inactive::after {
 
 @media screen and (max-width: 768px) {
   table.small-only.sortable th.st-head-row a {
-    color: #fff !important;
+    color: var(--clr-text-inverse) !important;
   }
 }
 /* @ntg-order 10100 */
@@ -167,12 +167,12 @@ https://jira.squiz.net/browse/QLDSR-2885
 */
 table th.st-head-row {
   background-color: transparent;
-  color: black;
+  color: var(--clr-text-default);
 }
 
 th.st-head-row.st-head-row-main {
-  background-color: #595959;
-  color: #FFF;
+  background-color: var(--clr-text-alt);
+  color: var(--clr-text-inverse);
 }
 
 td.st-key {

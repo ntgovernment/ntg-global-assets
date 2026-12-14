@@ -33,12 +33,12 @@
   overflow: visible;
   position: static;
   width: auto;
-  color: #FFF;
+  color: var(--clr-text-inverse);
 }
 
 header {
   /*background: #173558;*/
-  background: #1F1F5F;
+  background: var(--clr-bg-dark);
   position: relative;
 }
 /* header:after {
@@ -68,7 +68,7 @@ header .navbar {
   padding: 0 1rem;
 }
 header nav a.nav-link {
-  color: white;
+  color: var(--clr-text-inverse);
   display: block;
   padding: 35px 44px 35px;
 }
@@ -79,8 +79,8 @@ header nav a.nav-link {
     }
 
 header nav a.nav-link:hover {
-  background-color: #c84c01;
-  color: white;
+  background-color: var(--clr-action-hover);
+  color: var(--clr-text-inverse);
 }
 header ul {
   padding: 0;
@@ -92,7 +92,7 @@ header ul li {
 header .navbar-toggler-icon::before {
   font-family: 'Font Awesome 5 Pro';
   content: '\f0c9';
-  color: white;
+  color: var(--clr-text-inverse);
   font-size: 36px;
   line-height: 0.8;
 }
@@ -100,7 +100,7 @@ header #navbarCollapse li {
   padding: 10px 0;
 }
 header #navbarCollapse li a {
-  color: white;
+  color: var(--clr-text-inverse);
   display: block;
 }
 
@@ -116,7 +116,7 @@ header #navbarCollapse li a {
 }
 /* @ntg-order 600 */
 .banner {
-  background-color: #1F1F5F;
+  background-color: var(--clr-bg-dark);
   /*background-color: #1e4a7b;*/
   z-index: 100;
   position: relative;
@@ -135,10 +135,10 @@ header #navbarCollapse li a {
   bottom: 0;
 }
 .banner a {
-  color: white;
+  color: var(--clr-text-inverse);
 }
 .banner h1, .banner h2 {
-  color: white;
+  color: var(--clr-text-inverse);
 }
 .banner .banner-list ul {
   padding: 0;
@@ -157,7 +157,7 @@ header #navbarCollapse li a {
   font-family: "Font Awesome 5 Pro";
   content: "\f061";
   padding-top: 2px;
-  color: white;
+  color: var(--clr-text-inverse);
   font-size: 16px;
 }
 
@@ -176,7 +176,7 @@ header #navbarCollapse li a {
 }
 
 .banner-agency {
-  background: #005ea5;
+  background: var(--clr-action-pirmary);
   min-height: 200px;
 }
 .banner-agency h1 {
@@ -191,19 +191,19 @@ header #navbarCollapse li a {
 
 /* @ntg-order 1100 */
 header nav a.nav-link.bg-blue {
-    background-color: #127CC0;
-    color: white;
+    background-color: var(--clr-status-info);
+    color: var(--clr-text-inverse);
 }
 
 header nav a.nav-link.bg-blue:hover {
-    background-color: #1697E9; /* 15 percent lighter to HEX 127CC0*/
+    background-color: var(--clr-status-info); /* 15 percent lighter to HEX 127CC0*/
 }
 
 /* @ntg-order 1700 */
 .ntg-inpage-nav {
     padding-left: 0;
     margin: 1rem 0 3rem 0;
-    border-left: 3px solid #dddddd;
+    border-left: 3px solid var(--clr-border-subtle);
     padding-left: 1rem !important;    
 }
 

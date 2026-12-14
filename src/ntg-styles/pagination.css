@@ -10,9 +10,9 @@ nav .pagination li {
 }
 nav .pagination li a {
   border: none;
-  border-top: 4px solid #efece6;
+  border-top: 4px solid var(--clr-border-subtle);
   padding: 25px;
-  color: black;
+  color: var(--clr-text-default);
 }
 nav .pagination li a:first-child {
   border-top-left-radius: 0;
@@ -22,17 +22,17 @@ nav .pagination li a:last-child {
 }
 nav .pagination li a:hover {
   background: none;
-  border-top: 4px solid #005ea5;
-  color: #005ea5;
+  border-top: 4px solid var(--clr-link-default);
+  color: var(--clr-link-default);
 }
 nav .pagination li:before {
   content: '';
 }
 
 nav .pagination li.page-item.active a.page-link {
-  border-color: #005ea5;
-  background: #efece6;
-  color: #005ea5;
+  border-color: var(--clr-link-default);
+  background: var(--clr-bg-shade);
+  color: var(--clr-link-default);
 }
 
 /* @ntg-order 2000 */
@@ -42,10 +42,10 @@ nav .pagination li.page-item.active a.page-link {
 -----------------------------  
 */
 .search-wrapper .pagination li.page-item a {
-    color: #1f1f5f;
+    color: var(--clr-link-default);
 }
 .search-wrapper .pagination li.page-item.active a {
-    color: #FFF;
+    color: var(--clr-text-inverse);
 }
 .search-wrapper .pagination li.page-item:before {
   content: '';
@@ -55,8 +55,8 @@ nav .pagination li.page-item.active a.page-link {
     padding-bottom: 0.5rem;
 }
 .search-wrapper .pagination li.page-item.active a.page-link {
-    background: #1f1f5f;
-    border-color: #1f1f5f;
+    background: var(--clr-action-pirmary);
+    border-color: var(--clr-border-strong-01);
 }
 
 

@@ -9,7 +9,7 @@ form.search .input-group {
   border-radius: 7px;*/
 }
 form.search .input-group:focus-within, form.search .input-group:focus-within, form.search .input-group:active {
-  border-color: #2388d5;
+  border-color: var(--clr-status-info);
 }
 form.search .form-control {
   padding: 12px 12px 12px 10px;
@@ -17,9 +17,9 @@ form.search .form-control {
   /*min-width: 250px;*/
 }
 form.search .input-group-append button {
-  background-image: -webkit-linear-gradient(#d65f01 0%, #ba3901 100%);
-  background-image: -o-linear-gradient(#d65f01 0%, #ba3901 100%);
-  background-image: linear-gradient(#d65f01 0%, #ba3901 100%);
+  background-image: -webkit-linear-gradient(var(--clr-action-hover) 0%, var(--clr-action-pressed) 100%);
+  background-image: -o-linear-gradient(var(--clr-action-hover) 0%, var(--clr-action-pressed) 100%);
+  background-image: linear-gradient(var(--clr-action-hover) 0%, var(--clr-action-pressed) 100%);
   padding-left: 20px;
   padding-right: 20px;
   border-radius: 0 .25rem 0.25rem 0;
@@ -28,12 +28,12 @@ form.search .input-group-append button {
 form.search .input-group-append button::before {
   content: "\f002";
   font-family: "Font Awesome 5 Pro";
-  color: white;
+  color: var(--clr-text-inverse);
 }
 form.search .input-group-append button:hover {
-  background-image: -webkit-linear-gradient(bottom, #383434 1%, #5c5656 100%);
-  background-image: -o-linear-gradient(bottom, #383434 1%, #5c5656 100%);
-  background-image: linear-gradient(to top, #383434 1%, #5c5656 100%);
+  background-image: -webkit-linear-gradient(bottom, var(--clr-bg-dark-alt) 1%, var(--clr-text-alt) 100%);
+  background-image: -o-linear-gradient(bottom, var(--clr-bg-dark-alt) 1%, var(--clr-text-alt) 100%);
+  background-image: linear-gradient(to top, var(--clr-bg-dark-alt) 1%, var(--clr-text-alt) 100%);
 }
 
 .page .banner-search .input-group {
@@ -47,7 +47,7 @@ form.search .input-group-append button:hover {
   font-weight: bold;
 }
 .search-result .search-breadcrumb a {
-  color: #9B9B9B;
+  color: var(--clr-text-muted);
   border-bottom: none;
   font-size: 14px;
 }
@@ -79,24 +79,24 @@ form.search .input-group-append button:hover {
 }
 
 .banner-search-home .form-inline .form-control {
-  color: white;
+  color: var(--clr-text-inverse);
 }
 
 .banner-search-home .form-inline .form-control,
 .banner-search-home .form-inline .form-control::placeholder {
-  color: white;
+  color: var(--clr-text-inverse);
 }
 
 .banner-search-home .form-inline .form-control::-webkit-input-placeholder {
-  color: white;
+  color: var(--clr-text-inverse);
 }
 
 .banner-search-home .form-inline .form-control:-ms-input-placeholder {
-  color: white;
+  color: var(--clr-text-inverse);
 }
 
 .banner-search-home .form-inline .form-control::-ms-input-placeholder {
-  color: white;
+  color: var(--clr-text-inverse);
 }
 
 .banner-search-home .form-inline .form-control {
@@ -108,17 +108,17 @@ form.search .input-group-append button:hover {
 }
 
 .banner-search-home .form-inline .input-group {
-  border-bottom: 2px solid #ccc;
+  border-bottom: 2px solid var(--clr-border-subtle);
   border-radius: 0;
   width: 100%;
 }
 
 .banner-search-home .form-inline .input-group button::before {
-  color: #ccc;
+  color: var(--clr-text-muted);
 }
 
 .banner-search-home .form-inline .input-group:focus button {
-  color: black;
+  color: var(--clr-text-default);
 }
 
 .banner-search-home .form-inline .input-group button:hover {
@@ -126,7 +126,7 @@ form.search .input-group-append button:hover {
 }
 
 .banner-search-home .form-inline .input-group button:hover::before {
-  color: black;
+  color: var(--clr-text-default);
 }
 
 /* @ntg-order 5300 */

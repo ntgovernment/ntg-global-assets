@@ -5,7 +5,7 @@
 -----------------------------  
 */
 .nav-tabs {
-  border-bottom: 3px solid #005ea5;
+  border-bottom: 3px solid var(--clr-link-default);
 }
 .nav-tabs li.nav-item {
   margin-bottom: 0;
@@ -13,16 +13,16 @@
 }
 .nav-tabs li.nav-item a {
   border: none;
-  background: #efece6;
+  background: var(--clr-bg-shade);
 }
 .nav-tabs li.nav-item a:focus, .nav-tabs li.nav-item a:hover {
-  border-color: #005ea5;
-  background: #005ea5;
-  color: white;
+  border-color: var(--clr-link-default);
+  background: var(--clr-action-pirmary);
+  color: var(--clr-text-inverse);
 }
 .nav-tabs li.nav-item a.active {
-  background: #005ea5;
-  color: white;
+  background: var(--clr-action-pirmary);
+  color: var(--clr-text-inverse);
 }
 .nav-tabs li.nav-item::before {
   content: '';
@@ -31,7 +31,7 @@
 /* @ntg-order 8900 */
 .courtList .ui-tabs .ui-tabs-nav li.ui-tabs-active a,
 .courtList .ui-tabs .ui-tabs-nav li.ui-state-hover a {
-  color: #1F1F5F !important;
+  color: var(--clr-link-default) !important;
   /*color: #005ea5 !important;*/
 }
 

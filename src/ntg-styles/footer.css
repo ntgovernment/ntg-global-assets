@@ -5,7 +5,7 @@
 -----------------------------  
 */
 footer {
-  background: #f8f7f5;
+  background: var(--clr-bg-shade);
   position: relative;
   bottom: 0;
   width: 100%;
@@ -17,11 +17,11 @@ footer ul li {
   margin-bottom: 8px;
 }
 footer h3 {
-  border-bottom: 1px solid #d6d4d1;
+  border-bottom: 1px solid var(--clr-border-subtle);
   padding-bottom: 5px;
 }
 footer a {
-  color: #494949;
+  color: var(--clr-text-default);
 }
 footer .footer-links a {
   border: none;
@@ -61,19 +61,19 @@ footer .footer-links a {
 .footer-site-links ul li::after {
   content: "|";
   margin: 0 15px;
-  color: #b9b9b9;
+  color: var(--clr-border-subtle);
 }
 .footer-site-links ul li:last-child::after {
   display: none;
 }
 
 .footer-copyright {
-  background: #efece6;
+  background: var(--clr-bg-shade);
 }
 .footer-copyright p {
   margin-bottom: 0;
   font-size: 14px;
-  color: #64635c;
+  color: var(--clr-text-default);
 }
 
 .ntg-bp-logo {
@@ -102,7 +102,7 @@ footer .footer-links a {
 */
 /* Blue link colour */
 .footerdown .link {
-  color: #1F1F5F;
+  color: var(--clr-link-default);
   /*color: #005ea5;*/
 }
 

@@ -15,19 +15,19 @@
   display: block;
   text-align: left;
   border: none;
-  color: #000;
+  color: var(--clr-text-default);
   border-radius: 0;
   font-size: 20px;
   font-weight: bold;
-  background: whiteSmoke;
+  background: var(--clr-bg-shade);
   padding: 18px !important;
 }
 .accordion-group h3 a:hover, .accordion-group h3 a[aria-expanded=true], .accordion-group h2 a:hover, .accordion-group h2 a[aria-expanded=true] {
-  background: #ddd;
+  background: var(--clr-bg-shade-alt);
 }
 .accordion-group h3 a::after, .accordion-group h2 a::after {
   content: '\002B';
-  color: #777;
+  color: var(--clr-text-alt);
   font-weight: bold;
   float: right;
   margin-left: 5px;
@@ -43,8 +43,8 @@
 -----------------------------  
 */
 .accordion {
-  background-color: whiteSmoke;
-  color: #000000;
+  background-color: var(--clr-bg-shade);
+  color: var(--clr-text-default);
   cursor: pointer;
   padding: 18px;
   width: 100%;
@@ -59,12 +59,12 @@
     
 
 .accordion.active, .accordion:hover {
-  background-color: #dddddd;
+  background-color: var(--clr-bg-shade-alt);
 }
 
 .accordion:after {
   content: '\002B';
-  color: #777;
+  color: var(--clr-text-alt);
   font-weight: bold;
   float: right;
   margin-left: 5px;
@@ -76,7 +76,7 @@
 
 div.panel {
   padding: 0 18px 15px;
-  background-color: white;
+  background-color: var(--clr-bg-default);
   transition: max-height 0.2s ease-out;
   /*display: none;*/
 }
@@ -93,12 +93,12 @@ div.panel {
   margin-bottom: .5em;
   display: block;
   cursor: pointer;
-  background-color: whiteSmoke;
+  background-color: var(--clr-bg-shade);
   transition: background-color .15s ease-in-out;
 }
 
 .ac-input:checked + label, .ac-label:hover, .ac-input:focus + label {
-  background-color: #dddddd;
+  background-color: var(--clr-bg-shade-alt);
 }
 
 .ac-label:after, .ac-input:checked + .ac-label:after {
@@ -111,12 +111,12 @@ div.panel {
   height: 100%;
   line-height: 2.25em;
   text-align: center;
-  background-color: #e5e5e5;
+  background-color: var(--clr-bg-shade-alt);
   transition: background-color .15s ease-in-out;
 }
 
 .ac-label:hover:after, .ac-input:checked + .ac-label:after {
-  background-color: #b5b5b5;
+  background-color: var(--clr-text-muted);
 }
 
 .ac-input:checked + .ac-label:after {
@@ -150,7 +150,7 @@ div.panel {
 
 .ac-sub .ac-label:checked {
   background: none;
-  border-bottom: 1px solid whitesmoke;
+  border-bottom: 1px solid var(--clr-border-subtle);
 }
 
 .ac-sub .ac-label:after, .ac-sub .ac-input:checked + .ac-label:after {
@@ -174,14 +174,14 @@ div.panel {
   margin-bottom: .5em;
   display: block;
   cursor: pointer;
-  background-color: whiteSmoke;
+  background-color: var(--clr-bg-shade);
   transition: background-color .15s ease-in-out;
 }
 
 .ac-input:checked + label,
 .ac-label:hover,
 .ac-input:focus + label {
-  background-color: #dddddd;
+  background-color: var(--clr-bg-shade-alt);
 }
 
 .ac-label:after,
@@ -195,13 +195,13 @@ div.panel {
   height: 100%;
   line-height: 2.25em;
   text-align: center;
-  background-color: #e5e5e5;
+  background-color: var(--clr-bg-shade-alt);
   transition: background-color .15s ease-in-out;
 }
 
 .ac-label:hover:after,
 .ac-input:checked + .ac-label:after {
-  background-color: #b5b5b5;
+  background-color: var(--clr-text-muted);
 }
 
 .ac-input:checked + .ac-label:after {
@@ -238,7 +238,7 @@ div.panel {
 
 .ac-sub .ac-label:checked {
   background: none;
-  border-bottom: 1px solid whitesmoke;
+  border-bottom: 1px solid var(--clr-border-subtle);
 }
 
 .ac-sub .ac-label:after,
@@ -264,7 +264,7 @@ div.panel {
 */
 a.open-ac,
 a.close-ac {
-  color: #1F1F5F;
+  color: var(--clr-link-default);
   /*color: #005ea5;*/
   cursor: pointer;
 }
@@ -280,8 +280,8 @@ a.close-ac {
   Updated accordion css - jan 2017
 */
 .accordion {
-  background-color: whiteSmoke;
-  color: #000000;
+  background-color: var(--clr-bg-shade);
+  color: var(--clr-text-default);
   cursor: pointer;
   padding: 18px;
   width: 100%;
@@ -294,12 +294,12 @@ a.close-ac {
 
 .accordion.active,
 .accordion:hover {
-  background-color: #dddddd;
+  background-color: var(--clr-bg-shade-alt);
 }
 
 .accordion:after {
   content: '\002B';
-  color: #777;
+  color: var(--clr-text-alt);
   font-weight: bold;
   float: right;
   margin-left: 5px;
@@ -311,7 +311,7 @@ a.close-ac {
 
 div.panel {
   padding: 0 18px 15px;
-  background-color: white;
+  background-color: var(--clr-bg-default);
   transition: max-height 0.2s ease-out;
   /*display: none;*/
 }
@@ -325,7 +325,7 @@ Accordion - Subtopic
 .subtopic-children li {
     padding-top:10px; 
     padding-bottom: 15px; 
-    border-bottom: 1.3px solid #ddd;
+    border-bottom: 1.3px solid var(--clr-border-subtle);
 }
 .sub-topic-title, .sub-topic-title a {
     font-weight: bold; 
@@ -356,7 +356,7 @@ Accordion - Subtopic
 .btn-show, .btn-hide {
     background: none;
     padding:0;
-    color: #1F1F5F;
+    color: var(--clr-link-default);
     /*color: #005ea5;*/
     border-bottom: 1.3px solid currentColor;
     border-radius: 0;
@@ -366,7 +366,7 @@ Accordion - Subtopic
     border-bottom: none;
 }
 .btn-show:focus, .btn-hide:focus {
-    box-shadow: 0 0 0 0.1rem rgba(0,123,255,.15);
+    box-shadow: 0 0 0 0.1rem rgb(from var(--clr-focus-focus) r g b / 0.15);
 }
 
 @media (max-width: 768px) {

@@ -8,10 +8,10 @@
 }
 .btn.btn-primary {
   border: initial;
-  background-color: #c84c01;
+  background-color: var(--clr-action-pirmary);
 }
 .btn.btn-primary:hover {
-  background-color: #1F1F5F;
+  background-color: var(--clr-action-hover);
   /*background-color: #005ea5;*/
 }
 
@@ -20,8 +20,8 @@
 }
 
 .btn.skyblue {
-  background-color: #127CC0;
-  color: #FFF;
+  background-color: var(--clr-status-info);
+  color: var(--clr-text-inverse);
 }
 
 /* @ntg-order 3100 */
@@ -43,7 +43,7 @@ main {
   bottom: 20%;
   right: 30px;
   display: none;
-  background: #595959;
+  background: var(--clr-text-alt);
   border-radius: 3px;
   z-index: 1000;
 }
@@ -57,7 +57,7 @@ main {
 
 .back-to-top a:after {
   content: "\f106";
-  color: white;
+  color: var(--clr-text-inverse);
   font-family: 'Font Awesome 5 Pro';
   font-size: 30px;
   line-height: 1;
@@ -76,8 +76,8 @@ main {
 .page-options li {
   list-style-type: none;
   margin-bottom: 15px;
-  background: #4d4b4b;
-  color: white;
+  background: var(--clr-text-alt);
+  color: var(--clr-text-inverse);
   border-radius: 5px;
 }
 .page-options li::before {
@@ -87,7 +87,7 @@ main {
   padding-bottom: 1px;
 }
 .page-options .option {
-  color: white;
+  color: var(--clr-text-inverse);
   right: 0;
   line-height: 1;
   font-family: 'Font Awesome 5 Pro';
@@ -100,14 +100,14 @@ main {
   padding: 12px;
 }
 .page-options .popover {
-  background: #4d4b4b;
+  background: var(--clr-text-alt);
   width: 140px;
 }
 .page-options .popover .popover-body {
-  color: white;
+  color: var(--clr-text-inverse);
 }
 .page-options .bs-popover-auto[x-placement^=left] .arrow::after, .page-options .bs-popover-left .arrow::after {
-  border-left-color: #4d4b4b;
+  border-left-color: var(--clr-border-strong-02);
 }
 
 /* @ntg-order 3500 */
@@ -127,7 +127,7 @@ main {
   Page last updated
 */
 .updated {
-  color: #666;
+  color: var(--clr-text-default);
 }
 
 /* @ntg-order 3700 */
@@ -144,8 +144,8 @@ main {
     -webkit-border-radius: 5px;
     -khtml-border-radius: 5px;
     border-radius: 5px;
-    background-color: #1F1F5F !important;
-    color: #FFFFFF;
+    background-color: var(--clr-action-pirmary) !important;
+    color: var(--clr-text-inverse);
     /*background-color: #cf4a22 !important;*/
 }
 input.cta {
@@ -157,21 +157,21 @@ input.cta {
 .cta a, a.cta, .cta p, p.cta, 
 .cta-button a, a.cta-button, .cta-button p, p.cta-button {
     border:none !important;
-    color: #FFF !important;
+    color: var(--clr-text-inverse) !important;
     text-decoration: none !important;
     margin-bottom: 15px !important;
 }
 .cta:focus, .cta:hover,
 .cta-button:focus, .cta-button:hover {
-    background-color: #cf4a22 !important;
+    background-color: var(--clr-action-hover) !important;
     /*background-color: #005ea5 !important;*/
     text-decoration: none;
-    color: #FFF;
+    color: var(--clr-text-inverse);
     border: none !important;
 }
 .cta-description, .cta-description p, 
 .cta-desc, .cta-desc p {
-    color: #1F1F5F;
+    color: var(--clr-link-default);
     /*color: #c84c01;*/
     padding-top: 1px;
 }
@@ -212,7 +212,7 @@ em a.external::after {
   font-family: 'Font Awesome 5 Pro';
   padding-left: 1px;
   padding-right: 4px;
-  border-bottom-color: white;
+  border-bottom-color: var(--clr-border-inverse);
   bottom: 1px;
   position: relative;
 }
@@ -387,7 +387,7 @@ Example box
 #guide-example, 
 .guide-example {
     position: relative;
-    border: solid 2px #f0f3f5;
+    border: solid 2px var(--clr-bg-shade);
     margin: 1.4em 0;
     padding: 3.4rem 1.25rem 1.25rem 1.25rem;
 }
@@ -398,7 +398,7 @@ Example box
     top: 0;
     left: 0;
     font-weight: normal;
-    background-color: #f0f3f5;
+    background-color: var(--clr-bg-shade);
     font-size: 87.5%;
     padding: 0.4em 0.8em;
     margin:0 !important;
@@ -475,7 +475,7 @@ Example box
   width: 25px;
   height: 25px;
   margin: 0;
-  border: 1px solid #fff;
+  border: 1px solid var(--clr-border-inverse);
   border-radius: 50%;
 }
 
@@ -505,7 +505,7 @@ Landing page with introduction
 -----------------------------
 */
 .background__grey { 
-    background-color: #f8f7f5; 
+    background-color: var(--clr-bg-shade);
 }
 
 /* @ntg-order 12700 */

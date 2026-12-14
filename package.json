@@ -9,6 +9,7 @@
     "test": "node --test"
   },
   "devDependencies": {
+    "postcss": "^8.5.35",
     "vite": "^8.4.2"
   },
   "engines": {

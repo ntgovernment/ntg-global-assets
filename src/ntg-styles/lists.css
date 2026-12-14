@@ -17,7 +17,7 @@ main ul li:before {
   max-height: 0;
   left: -20px;
   top: -3px;
-  color: #d55028;
+  color: var(--clr-action-hover);
   font-size: 7px;
   font-weight: 900;
 }

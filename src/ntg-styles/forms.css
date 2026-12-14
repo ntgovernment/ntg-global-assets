@@ -19,7 +19,7 @@
   font-weight: bold;
 }
 .content form .sq-form-required-field {
-  color: #a94442;
+  color: var(--clr-status-danger);
 }
 .content form .sq-form-question-title {
   font-size: 16px;
@@ -92,7 +92,7 @@ label {
 }
 
 .form-styled input[type=checkbox] + label {
-  color: #005ea5;
+  color: var(--clr-link-default);
   text-decoration: underline;
   position: relative;
   display: inline-block;
@@ -105,21 +105,21 @@ label {
 }
 
 .form-styled input[type=checkbox] + label.checked:before {
-  color: #1F1F5F;
+  color: var(--clr-action-pirmary);
   /*color: #005ea5;*/
 }
 
 .form-styled input[type=checkbox] + label:before {
   content: "\e600";
   font-family: 'icons';
-  color: #FFF;
+  color: var(--clr-bg-default);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   width: 13px;
   height: 21px;
   display: inline-block;
-  background-color: #FFF;
-  border: 1px solid #cfcac0;
+  background-color: var(--clr-bg-default);
+  border: 1px solid var(--clr-border-subtle);
   margin-right: 10px;
   margin-left: -35px;
   padding: 2px 5px 0 5px;
@@ -146,7 +146,7 @@ input[type=radio].sq-form-field {
 }
 
 .sq-form-field {
-  border: 1px solid #ccc;
+  border: 1px solid var(--clr-border-subtle);
 }
 
 .sq-form input[type="text"],
@@ -181,7 +181,7 @@ input[type=radio].sq-form-field {
   font-size: 19.2px;
   font-size: 1.2rem;
   font-weight: bold;
-  border-top: 1px solid #ccc;
+  border-top: 1px solid var(--clr-border-subtle);
   margin-top: 1em;
   display: block;
   padding-top: 1em;
@@ -232,7 +232,7 @@ input[type=radio].sq-form-field {
 
 .sq-form-error,
 .sq-form-required-field {
-  color: #a94442;
+  color: var(--clr-status-danger);
 }
 
 .sq-form-error {
@@ -240,21 +240,21 @@ input[type=radio].sq-form-field {
 }
 
 .sq-form-question-error {
-  background-color: #f2dede;
+  background-color: var(--clr-status-danger-bg);
 }
 
 /* @ntg-order 7400 */
 #label {
   padding: 25px 20px 15px 20px;
   margin-bottom: 20px;
-  border: solid 1px #EFEFEF;
-  border: solid 1px #CCC;
-  -moz-box-shadow: 1px 1px 5px #999;
-  -webkit-box-shadow: 1px 1px 5px #999;
-  box-shadow: 1px 1px 5px #999;
+  border: solid 1px var(--clr-border-subtle);
+  border: solid 1px var(--clr-border-subtle);
+  -moz-box-shadow: 1px 1px 5px var(--clr-text-muted);
+  -webkit-box-shadow: 1px 1px 5px var(--clr-text-muted);
+  box-shadow: 1px 1px 5px var(--clr-text-muted);
   max-width: 100%;
   clear: bottom;
-  background-color: #f8f7f5;
+  background-color: var(--clr-bg-shade);
 }
 
 /* @ntg-order 8100 */
@@ -308,7 +308,7 @@ input[name="q229469:q1"] {
 
 /* @ntg-order 8300 */
 form p.error {
-  color: red;
+  color: var(--clr-status-danger);
 }
 
 /* @ntg-order 8400 */

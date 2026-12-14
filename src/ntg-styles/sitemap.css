@@ -7,7 +7,7 @@
 .sitemap a[role="button"] {
   border: none;
   margin-right: 5px;
-  color: #c84c01;
+  color: var(--clr-action-hover);
 }
 .sitemap a[role="button"][aria-expanded="true"] i::before {
   content: "\f146";
