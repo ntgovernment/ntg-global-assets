@@ -13,11 +13,12 @@
 - Consolidate NTG styles into the agreed category filenames while preserving
   the original CSS cascade with build-time ordering markers.
 - Maintain hard-coded legacy styles on `main` and a tokenized variant on `dev`.
-- On `dev`, use the supplied draft Figma NTG theme to update existing tokens,
-  retaining the pinned NTG 0.0.1 snapshot as a fallback for unmapped variables.
+- On `dev`, use only the supplied draft Figma NTG theme for tokens. Remove the
+  older token snapshot and its fallbacks: only the NTG styles and Bootstrap
+  overrides consume these tokens, and no external sites use the old ones.
   Keep token and Bootstrap override stylesheets separate, and retain the
   `dist/css` and `dist/js` output paths.
-- Track the Figma JSON and generate its overrides deterministically and offline.
+- Track the Figma JSON and generate its tokens deterministically and offline.
   Normalize the export's `(d)` alias suffix and `east arnhem` path component;
   reject other unresolved or cyclic required aliases.
 - Preserve existing variable names, including `--clr-action-pirmary`. Correct
@@ -41,18 +42,17 @@
   `@ntg-order` sections numerically to preserve the legacy cascade.
 - Other CSS entry files import their split files in the required cascade order.
 - On `dev`, `src/ds-tokens/` and `src/bootstrap-overrides/` build to separately
-  named stylesheets. The fallback token snapshot comes from the
-  [public reference at a pinned commit](https://github.com/ntgovernment/design-system-rollout-legacy-sites/blob/7eb8cd0361bf929b1053ced8b016a1c858200eb4/src/css/tokens.css);
-  its active CSS matches NTG 0.0.1. `src/ds-tokens/figma.tokens.json` is the
-  supplied draft Figma export, with SHA-256
+  named stylesheets. `src/ds-tokens/figma.tokens.json` is the sole token
+  source: the supplied draft Figma export, with SHA-256
   `3cfcfd94874fbf0769ec897462b6ea7b734e3db3cbbec6fe7e0b708c46554955`.
   Git preserves the export's original line endings so its source bytes remain
   unchanged across platforms.
-  Run `npm run tokens:generate` after updating it. The generated override is
-  loaded after the snapshot, and builds do not download tokens.
-- The upstream snapshot contains unresolved aliases. Tests verify the
-  transitive dependencies actually used by the compiled assets at desktop and
-  mobile widths. Social-brand and regional colours remain literal because the
-  snapshot has no appropriate semantic tokens.
+  Run `npm run tokens:generate` after updating it. The generator emits the
+  entire NTG theme, plus responsive heading and focus-outline values derived
+  from the export; it does not emit the separate Central theme. Builds do not
+  download tokens.
+- Tests verify that every NTG theme token is emitted and the dependencies
+  actually used by the compiled assets resolve at desktop and mobile widths.
+  Social-brand and regional colours in the legacy styles remain literal.
 - JavaScript entries are built as ES modules; legacy JavaScript requirements
   will need to be checked when those files are supplied.

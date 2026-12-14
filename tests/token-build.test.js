@@ -62,7 +62,7 @@ test('builds separate token, legacy and Bootstrap assets with resolvable tokens'
   assert.match(bootstrapCss, /outline:\s*var\(--outline-focus\)/);
 });
 
-test('built tokens use Figma colours and responsive typography while retaining fallbacks', async () => {
+test('built tokens use the Figma theme without legacy fallback values', async () => {
   const result = await build({ build: { write: false } });
   const outputs = (Array.isArray(result) ? result : [result]).flatMap((bundle) => bundle.output);
   const output = outputs.find((item) => item.fileName === 'css/ds-tokens.css');
@@ -74,13 +74,10 @@ test('built tokens use Figma colours and responsive typography while retaining f
     assert.equal(tokens.get('--clr-focus-focus'), '#e0e86eff');
     assert.equal(tokens.get('--outline-focus'), '4px solid #e0e86eff');
     assert.equal(tokens.get('--type-h1-size'), h1);
-    assert.equal(tokens.get('--type-h1-font-size'), h1);
     assert.equal(tokens.get('--type-h2-size'), h2);
-    assert.equal(tokens.get('--content-max-width-lg'), '1024px');
-    assertResolvable('--type-h1', tokens);
-    if (width >= 768) {
-      assert.equal(tokens.get('--type-caption-default-font-size'), '14px');
-      assertResolvable('--type-caption-default', tokens);
-    }
+    assert.equal(tokens.get('--clr-action-secondary-hover'), '#1f6568ff');
+    assert.equal(tokens.get('--type-mobile-h1-size'), '32px');
+    assert.equal(tokens.get('--type-desktop-h1-size'), '40px');
+    assert.equal(tokens.has('--content-max-width-lg'), false);
   }
 });
