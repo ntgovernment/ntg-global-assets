@@ -1,0 +1,37 @@
+/* @ntg-order 1600 */
+/*
+-----------------------------
+  Tabs
+-----------------------------  
+*/
+.nav-tabs {
+  border-bottom: 3px solid #005ea5;
+}
+.nav-tabs li.nav-item {
+  margin-bottom: 0;
+  margin-right: 3px;
+}
+.nav-tabs li.nav-item a {
+  border: none;
+  background: #efece6;
+}
+.nav-tabs li.nav-item a:focus, .nav-tabs li.nav-item a:hover {
+  border-color: #005ea5;
+  background: #005ea5;
+  color: white;
+}
+.nav-tabs li.nav-item a.active {
+  background: #005ea5;
+  color: white;
+}
+.nav-tabs li.nav-item::before {
+  content: '';
+}
+
+/* @ntg-order 8900 */
+.courtList .ui-tabs .ui-tabs-nav li.ui-tabs-active a,
+.courtList .ui-tabs .ui-tabs-nav li.ui-state-hover a {
+  color: #1F1F5F !important;
+  /*color: #005ea5 !important;*/
+}
+

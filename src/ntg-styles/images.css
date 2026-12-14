@@ -1,0 +1,167 @@
+/* @ntg-order 2500 */
+/*
+-----------------------------
+  Images
+-----------------------------  
+*/
+.content img {
+  max-width: 100%;
+}
+.content .imagefull {
+  padding: 5px;
+  border: solid 1px #EFEFEF;
+  border: solid 1px #CCC;
+  -moz-box-shadow: 1px 1px 5px #999;
+  -webkit-box-shadow: 1px 1px 5px #999;
+  box-shadow: 1px 1px 5px #999;
+  max-width: 95%;
+  clear: both;
+}
+.content .imagehalf {
+  padding: 5px;
+  border: solid 1px #EFEFEF;
+  border: solid 1px #CCC;
+  -moz-box-shadow: 1px 1px 5px #999;
+  -webkit-box-shadow: 1px 1px 5px #999;
+  box-shadow: 1px 1px 5px #999;
+  max-width: 46%;
+  margin-left: 5px;
+}
+.content .imagethird {
+  padding: 5px;
+  border: solid 1px #EFEFEF;
+  border: solid 1px #CCC;
+  -moz-box-shadow: 1px 1px 5px #999;
+  -webkit-box-shadow: 1px 1px 5px #999;
+  box-shadow: 1px 1px 5px #999;
+  max-width: 30%;
+  margin-left: 5px;
+}
+.content .imagequarter {
+  padding: 5px;
+  border: solid 1px #EFEFEF;
+  border: solid 1px #CCC;
+  -moz-box-shadow: 1px 1px 5px #999;
+  -webkit-box-shadow: 1px 1px 5px #999;
+  box-shadow: 1px 1px 5px #999;
+  max-width: 22%;
+  margin-left: 5px;
+}
+.content .imagefull, .content .imagehalf, .content .imagethird, .content .imagequarter {
+  height: auto;
+}
+
+/* @ntg-order 5800 */
+/*
+-----------------------------
+Figures, images,thumbnails
+-----------------------------
+*/
+main figure {
+  display: table;
+  /*width: 1px;*/
+}
+
+main figure img {
+  width: auto;
+  max-width: 100%;
+  display: table-cell;
+  vertical-align: bottom;
+}
+
+main figure figcaption {
+  padding: 15px 0;
+  margin-bottom: 20px;
+  color: #d55028;
+  font-size: 13px;
+  font-style: normal;
+  border-bottom: 1px solid #d55028;
+}
+
+/* @ntg-order 7100 */
+/*
+-----------------------------
+Image - responsive clasees applies and resizes to %
+-----------------------------
+*/
+.imagedropshadow {
+  padding: 5px;
+  border: solid 1px #EFEFEF;
+  border: solid 1px #CCC;
+  -moz-box-shadow: 1px 1px 5px #999;
+  -webkit-box-shadow: 1px 1px 5px #999;
+  box-shadow: 1px 1px 5px #999;
+  max-width: 50%;
+}
+
+.imagefull {
+  padding: 5px;
+  border: solid 1px #EFEFEF;
+  border: solid 1px #CCC;
+  -moz-box-shadow: 1px 1px 5px #999;
+  -webkit-box-shadow: 1px 1px 5px #999;
+  box-shadow: 1px 1px 5px #999;
+  max-width: 95%;
+  clear: both;
+}
+
+.imagehalf {
+  padding: 5px;
+  border: solid 1px #EFEFEF;
+  border: solid 1px #CCC;
+  -moz-box-shadow: 1px 1px 5px #999;
+  -webkit-box-shadow: 1px 1px 5px #999;
+  box-shadow: 1px 1px 5px #999;
+  max-width: 46%;
+  margin-left: 5px;
+}
+
+.imagethird {
+  padding: 5px;
+  border: solid 1px #EFEFEF;
+  border: solid 1px #CCC;
+  -moz-box-shadow: 1px 1px 5px #999;
+  -webkit-box-shadow: 1px 1px 5px #999;
+  box-shadow: 1px 1px 5px #999;
+  max-width: 30%;
+  margin-left: 5px;
+}
+
+.imagequarter {
+  padding: 5px;
+  border: solid 1px #EFEFEF;
+  border: solid 1px #CCC;
+  -moz-box-shadow: 1px 1px 5px #999;
+  -webkit-box-shadow: 1px 1px 5px #999;
+  box-shadow: 1px 1px 5px #999;
+  max-width: 22%;
+  margin-left: 5px;
+}
+
+.imagefull,
+.imagehalf,
+.imagethird,
+.imagequarter {
+  height: auto;
+}
+
+/* @ntg-order 12200 */
+/*
+-----------------------------
+Fix image height for IE
+-----------------------------
+*/
+.image-height-ie {
+    min-height: 10px;
+    flex-shrink: 0;
+}
+
+.image-border {
+    border: 1px solid #d6d4d1;
+    padding: 4px;
+}
+
+
+
+
+

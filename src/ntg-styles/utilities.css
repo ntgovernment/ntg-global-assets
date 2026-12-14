@@ -1,0 +1,537 @@
+/* @ntg-order 400 */
+/*
+  NTG button style
+*/
+.btn {
+  padding: 8px 25px;
+  transition: background-color 0.4s ease-in;
+}
+.btn.btn-primary {
+  border: initial;
+  background-color: #c84c01;
+}
+.btn.btn-primary:hover {
+  background-color: #1F1F5F;
+  /*background-color: #005ea5;*/
+}
+
+.btn.external::after {
+  content: none;
+}
+
+.btn.skyblue {
+  background-color: #127CC0;
+  color: #FFF;
+}
+
+/* @ntg-order 3100 */
+/*
+    Utilities
+*/
+main {
+  min-height: 220px;
+}
+
+/* @ntg-order 3200 */
+/*
+-----------------------------
+  Back to top
+-----------------------------
+*/
+.back-to-top {
+  position: fixed;
+  bottom: 20%;
+  right: 30px;
+  display: none;
+  background: #595959;
+  border-radius: 3px;
+  z-index: 1000;
+}
+
+.back-to-top a {
+  border: none;
+  text-decoration: none;
+  display: block;
+  padding: 7px 12px;
+}
+
+.back-to-top a:after {
+  content: "\f106";
+  color: white;
+  font-family: 'Font Awesome 5 Pro';
+  font-size: 30px;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  border: none;
+  text-decoration: none;
+}
+
+/* @ntg-order 3400 */
+.page-options {
+  position: absolute;
+  right: 20px;
+  z-index: 100;
+}
+.page-options li {
+  list-style-type: none;
+  margin-bottom: 15px;
+  background: #4d4b4b;
+  color: white;
+  border-radius: 5px;
+}
+.page-options li::before {
+  content: none;
+}
+.page-options a:hover {
+  padding-bottom: 1px;
+}
+.page-options .option {
+  color: white;
+  right: 0;
+  line-height: 1;
+  font-family: 'Font Awesome 5 Pro';
+  display: block;
+  border-bottom: none;
+  text-decoration: none;
+  font-weight: 300;
+}
+.page-options .option i {
+  padding: 12px;
+}
+.page-options .popover {
+  background: #4d4b4b;
+  width: 140px;
+}
+.page-options .popover .popover-body {
+  color: white;
+}
+.page-options .bs-popover-auto[x-placement^=left] .arrow::after, .page-options .bs-popover-left .arrow::after {
+  border-left-color: #4d4b4b;
+}
+
+/* @ntg-order 3500 */
+/*
+-----------------------------
+  legacy class
+-----------------------------  
+*/
+.hidden {
+  display: none;
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* @ntg-order 3600 */
+/*
+  Page last updated
+*/
+.updated {
+  color: #666;
+}
+
+/* @ntg-order 3700 */
+/*
+-----------------------------
+  CTA
+-----------------------------  
+*/
+.cta, .cta-button {
+    margin: 0 0 1rem 0 !important;
+    padding: 10px 25px !important;
+    display: inline-block;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -khtml-border-radius: 5px;
+    border-radius: 5px;
+    background-color: #1F1F5F !important;
+    color: #FFFFFF;
+    /*background-color: #cf4a22 !important;*/
+}
+input.cta {
+    border: none;
+}
+.cta a.external::after, .cta-button a.external::after{
+    /*content: none;*/
+}
+.cta a, a.cta, .cta p, p.cta, 
+.cta-button a, a.cta-button, .cta-button p, p.cta-button {
+    border:none !important;
+    color: #FFF !important;
+    text-decoration: none !important;
+    margin-bottom: 15px !important;
+}
+.cta:focus, .cta:hover,
+.cta-button:focus, .cta-button:hover {
+    background-color: #cf4a22 !important;
+    /*background-color: #005ea5 !important;*/
+    text-decoration: none;
+    color: #FFF;
+    border: none !important;
+}
+.cta-description, .cta-description p, 
+.cta-desc, .cta-desc p {
+    color: #1F1F5F;
+    /*color: #c84c01;*/
+    padding-top: 1px;
+}
+
+/* @ntg-order 3800 */
+/*
+-----------------------------
+  Link icons
+-----------------------------  
+*/
+a.external::after {
+  content: "\f08e";
+  font-family: 'Font Awesome 5 Pro';
+  padding-left: 5px;
+  font-size: 0.75rem;
+}
+
+a.external[href=""]::after {
+  content: none;
+  padding-left: 0;
+}
+
+em a.external::after {
+  font-style: normal;
+}
+
+.homepage a.external::after, footer a.external::after {
+  display: none;
+}
+
+/* @ntg-order 3900 */
+/*
+-----------------------------
+  File icons
+-----------------------------
+*/
+.icon_docx::before, .icon_doc::before, .icon_dotx::before, .icon_dot::before, .icon_pdf::before, .icon_xlsx::before, .icon_xls::before, .icon_xlts::before, .icon_xlt::before, .icon_xlsm::before, .icon_mp3::before, .icon_wav::before, .icon_jpg::before, .icon_jpeg::before, .icon_gif::before, .icon_png::before, .icon_ppt::before, .icon_pptx::before, .icon_potx::before, .icon_pot::before, .icon_zip::before, .icon_rar::before, .icon_7z::before, .icon_csv::before {
+  font-family: 'Font Awesome 5 Pro';
+  padding-left: 1px;
+  padding-right: 4px;
+  border-bottom-color: white;
+  bottom: 1px;
+  position: relative;
+}
+
+.icon_docx::before, .icon_doc::before, .icon_dotx::before, .icon_dot::before {
+  content: "\f1c2";
+}
+
+.icon_pdf::before {
+  content: "\f1c1";
+  /*color: red;*/
+}
+
+.icon_xlsx::before, .icon_xls::before, .icon_xlts::before, .icon_xlt::before, .icon_xlsm::before {
+  content: "\f1c3";
+  /*color: #207346;*/
+}
+
+.icon_mp3::before, .icon_wav::before {
+  content: "\f1c7";
+  /*color: #f68929;*/
+}
+
+.icon_jpg::before, .icon_jpeg::before, .icon_gif::before, .icon_png::before {
+  content: "\f1c5";
+  /*color: #70be42;*/
+}
+
+.icon_ppt::before, .icon_pptx::before, .icon_potx::before, .icon_pot::before {
+  content: "\f1c4";
+  /*color: #d14524;*/
+}
+
+.icon_zip::before, .icon_rar::before, .icon_7z::before {
+  content: "\f1c6";
+  /*color: #ff5d0d;*/
+}
+
+.icon_csv::before { 
+    content: "\f6dd"; 
+}
+
+/* @ntg-order 4100 */
+/*
+-----------------------------
+    Social icon colors
+-----------------------------    
+*/
+i[class*="fa-linked"] {
+  color: #007bb5;
+}
+
+i[class*="fa-youtube"] {
+  color: #ff0000;
+}
+
+i[class*="fa-twitter"] {
+  color: #1da1f2;
+}
+
+i[class*="fa-facebook"] {
+  color: #3b5998;
+}
+
+i[class*="fa-instagram"] {
+  color: #c32aa3;
+}
+
+i[class*="fa-vimeo"] {
+  color: #1ab7ea;
+}
+
+i[class*="fa-apple"], i[class*="fa-cc-apple"] {
+  color: #a6b1b7;
+}
+
+i[class*="fa-android"] {
+  color: #a4c639;
+}
+
+.footer-links i[class*="fa-comment"] {
+  color: #007e91;
+}
+
+
+/* @ntg-order 4200 */
+/*
+-----------------------------
+  reposonsive embeds by default
+-----------------------------  
+*/
+iframe, embed, video, object {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* @ntg-order 4700 */
+/*
+--------------------
+Utilities
+--------------------
+*/
+.hidden {
+  display: none !important;
+  visibility: hidden;
+}
+
+.invisible {
+  visibility: hidden;
+}
+
+/* @ntg-order 4800 */
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  padding-top: 30px;
+  height: 0;
+  overflow: hidden;
+  margin-bottom: 1em;
+}
+
+.video-container iframe,
+.video-container object,
+.video-container embed {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* @ntg-order 5000 */
+@page {
+  margin: 1.5cm 1cm 2.5cm 1cm;
+}
+/* @ntg-order 5700 */
+.nowrap {
+  white-space: nowrap;
+}
+
+/* @ntg-order 7200 */
+/*
+-----------------------------
+Container to force video responsiveness
+-----------------------------
+*/
+.responsive-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  padding-top: 30px;
+  height: 0;
+  overflow: hidden;
+}
+
+.responsive-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* @ntg-order 7500 */
+/*
+-----------------------------
+Example box
+-----------------------------
+*/    
+#guide-example, 
+.guide-example {
+    position: relative;
+    border: solid 2px #f0f3f5;
+    margin: 1.4em 0;
+    padding: 3.4rem 1.25rem 1.25rem 1.25rem;
+}
+#guide-example .guide-example-heading, 
+.guide-example .guide-example-heading {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-weight: normal;
+    background-color: #f0f3f5;
+    font-size: 87.5%;
+    padding: 0.4em 0.8em;
+    margin:0 !important;
+} 
+#guide-example h2, #guide-example h3, #guide-example h4, #guide-example h5, #guide-example h6,
+.guide-example h2, .guide-example h3, .guide-example h4, .guide-example h5, .guide-example h6 {
+    margin-top: 0;
+    margin-bottom: 1rem !important;
+}
+#guide-example p:last-child, 
+.guide-example p:last-child {
+    margin-bottom:0;
+}
+
+/* @ntg-order 7800 */
+.loader_icon {
+  text-align: center;
+}
+
+/* @ntg-order 8000 */
+.text-center {
+  text-align: center;
+}
+
+/* @ntg-order 8700 */
+.display_n {
+  display: none;
+}
+
+/* @ntg-order 9300 */
+/*
+  text align helper
+*/
+.right {
+  text-align: right;
+}
+
+/* @ntg-order 9600 */
+/*
+-----------------------------
+  Style guide
+-----------------------------  
+*/
+.style-guide-items {
+  margin-top: 25px;
+}
+
+.style-guide-items li {
+  padding-left: 0;
+  width: 48%;
+  margin-right: 1%;
+  display: inline-block;
+  min-height: 100px;
+  vertical-align: top;
+}
+
+.style-guide-items ul li::before {
+  content: none;
+}
+
+@media screen and (max-width: 768px) {
+  .style-guide-items li {
+    width: 100%;
+  }
+}
+
+/* @ntg-order 10200 */
+.profile {
+  position: absolute;
+  top: -12px;
+  display: inline-block;
+  overflow: hidden;
+  box-sizing: border-box;
+  width: 25px;
+  height: 25px;
+  margin: 0;
+  border: 1px solid #fff;
+  border-radius: 50%;
+}
+
+.profile-avatar {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+
+.profile-inline {
+  position: relative;
+  top: 0;
+  display: inline-block;
+}
+
+.profile-inline ~ .card-title {
+  display: inline-block;
+  margin-left: 4px;
+  vertical-align: top;
+}
+
+/* @ntg-order 12400 */
+/*
+-----------------------------
+Landing page with introduction
+-----------------------------
+*/
+.background__grey { 
+    background-color: #f8f7f5; 
+}
+
+/* @ntg-order 12700 */
+/*
+-------------------------------
+"Date printed" to be displayed on all printed pages OS-92548
+-------------------------------
+*/
+
+@media print{
+    
+        #print-date {
+            /*position: fixed;*/ /* Add date and time printed to the final page document OS-117454 - */
+            /*bottom: 10px;*/
+            /*right: 10px;*/
+            text-align: right;
+            padding-right: 45px;
+            font-size: 12px;
+        }
+
+        #print-date:before {
+            content: attr(data-date);
+            display: none;
+        }
+
+        #print-date:after {
+            content: "Printed on: " attr(data-date);
+        }
+    }

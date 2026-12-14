@@ -1,0 +1,11 @@
+# Agent guidance
+
+- Read [the project overview](context/project-overview.md) and relevant files in `context/` before making changes.
+- Follow [the code standards](context/code-standards.md) when working with source files.
+- Record user decisions in relevant Markdown files in `context/`. Create a focused file when needed, such as for architecture or code standards.
+- Distinguish user decisions from implementation details and assumptions; do not record an assumption as a decision.
+- Keep the project focused on maintaining NTG legacy assets outside the CMS.
+- Place each legacy asset's source files in its own folder under `src/`; Vite generates `dist/`.
+- Do not edit or commit generated files in `dist/` or dependencies in `node_modules/`.
+- Keep changes focused, update relevant documentation, and run `npm test` and `npm run build` when changing the build or source assets.
+- Do not assume legacy styles or JavaScript requirements; ask when they are unclear.

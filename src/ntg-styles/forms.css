@@ -1,0 +1,325 @@
+/* @ntg-order 2400 */
+/*
+-----------------------------
+    Forms
+-----------------------------    
+*/
+.content form ul {
+  padding: 0;
+}
+/*.content form li::before {
+  content: '';
+}*/
+.content form li label {
+  display: inline;
+  font-weight: normal;
+}
+.content form label {
+  display: block;
+  font-weight: bold;
+}
+.content form .sq-form-required-field {
+  color: #a94442;
+}
+.content form .sq-form-question-title {
+  font-size: 16px;
+  font-weight: bold;
+}
+.content form textarea {
+  padding: 5px 10px;
+}
+/*fix for unordered list bullet items in forms*/
+.content form ul li::before {
+  content: '\f111';
+  padding-left: 20px;
+}
+.content form ul.no-padding {
+  padding: 0;
+}
+.content form ul li.no-before::before {
+  content: '';
+  padding: 0;
+}
+
+
+/* @ntg-order 4500 */
+/*
+-----------------------------
+    Existing styles carried over
+-----------------------------    
+*/
+.ui-datepicker-current {
+  display: none;
+}
+
+.sq-form-question-tickbox-list ul,
+.sq-form-question-option-list ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sq-form .sq-form-question-datetime input[type="password"],
+.sq-form .sq-form-question-datetime input[type="text"],
+.sq-form .sq-form-question-datetime label,
+.sq-form .sq-form-question-datetime select {
+  display: inline-block;
+  *display: inline;
+  zoom: 1;
+}
+
+.sq-form input[type="text"],
+.sq-form input[type="password"],
+.sq-form textarea {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+.sq-form-question {
+  zoom: 1;
+}
+
+/* @ntg-order 5100 */
+label {
+  cursor: pointer;
+}
+
+/* @ntg-order 6000 */
+/* Form styled */
+.form-styled input[type=checkbox] {
+  display: none;
+}
+
+.form-styled input[type=checkbox] + label {
+  color: #005ea5;
+  text-decoration: underline;
+  position: relative;
+  display: inline-block;
+  padding-left: 35px;
+  line-height: 1.2;
+}
+
+.form-styled input[type=checkbox] + label:hover {
+  text-decoration: none;
+}
+
+.form-styled input[type=checkbox] + label.checked:before {
+  color: #1F1F5F;
+  /*color: #005ea5;*/
+}
+
+.form-styled input[type=checkbox] + label:before {
+  content: "\e600";
+  font-family: 'icons';
+  color: #FFF;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  width: 13px;
+  height: 21px;
+  display: inline-block;
+  background-color: #FFF;
+  border: 1px solid #cfcac0;
+  margin-right: 10px;
+  margin-left: -35px;
+  padding: 2px 5px 0 5px;
+  text-decoration: none;
+}
+
+/* @ntg-order 6100 */
+input[type=radio].sq-form-field {
+  border: 0 none;
+}
+
+/* @ntg-order 6600 */
+/*-- module:css --*/
+.sq-form-section,
+.sq-form,
+.sq-form fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.sq-form-question {
+  padding: 0.5em;
+}
+
+.sq-form-field {
+  border: 1px solid #ccc;
+}
+
+.sq-form input[type="text"],
+.sq-form input[type="password"],
+.sq-form textarea {
+  width: 100%;
+  padding: 0.5em 0;
+}
+
+.sq-form textarea {
+  padding: 0;
+}
+
+.lt-ie9 .sq-form input[type="text"],
+.lt-ie9 .sq-form input[type="password"],
+.lt-ie9 .sq-form textarea {
+  width: 98%;
+}
+
+.sq-form input[type="text"] .sq-form input[type="password"] {
+  text-indent: 0.5em;
+}
+
+.sq-form-question-title,
+.sq-form-question-answer label {
+  margin: 0.5em 0;
+  font-weight: bold;
+  display: block;
+}
+
+.sq-form-section-title {
+  font-size: 19.2px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-top: 1px solid #ccc;
+  margin-top: 1em;
+  display: block;
+  padding-top: 1em;
+  width: 100%;
+  margin: 0.5em 0;
+}
+
+.sq-form-question-tickbox-list li,
+.sq-form-question-option-list li {
+  clear: left;
+  display: block;
+  padding: 0.5em 0;
+}
+
+.sq-form input[type="radio"],
+.sq-form input[type="checkbox"],
+.sq-form input[type="radio"] ~ label,
+.sq-form input[type="checkbox"] ~ label {
+  float: left;
+  font-weight: normal;
+  margin: 0 0 0 0.5em;
+}
+
+.sq-form-question-note {
+  font-size: 90%;
+  font-style: normal;
+  display: block;
+  margin-bottom: 0.5em;
+}
+
+.sq-form-question {
+  margin-bottom: 1em;
+}
+
+.sq-form .sq-form-question-datetime input[type="password"],
+.sq-form .sq-form-question-datetime input[type="text"],
+.sq-form .sq-form-question-datetime label,
+.sq-form .sq-form-question-datetime select {
+  width: auto;
+  margin-bottom: 0.5em;
+}
+
+.sq-form .sq-form-question-datetime label,
+.sq-form .sq-form-question-datetime input {
+  margin-right: 0.5em;
+  font-weight: normal;
+}
+
+.sq-form-error,
+.sq-form-required-field {
+  color: #a94442;
+}
+
+.sq-form-error {
+  clear: left;
+}
+
+.sq-form-question-error {
+  background-color: #f2dede;
+}
+
+/* @ntg-order 7400 */
+#label {
+  padding: 25px 20px 15px 20px;
+  margin-bottom: 20px;
+  border: solid 1px #EFEFEF;
+  border: solid 1px #CCC;
+  -moz-box-shadow: 1px 1px 5px #999;
+  -webkit-box-shadow: 1px 1px 5px #999;
+  box-shadow: 1px 1px 5px #999;
+  max-width: 100%;
+  clear: bottom;
+  background-color: #f8f7f5;
+}
+
+/* @ntg-order 8100 */
+.form_multisections fieldset {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+.form_multisections .sq-form-question-answer label,
+.form_multisections .sq-form-question-option-list li,
+.form-list-margin.animal_welfare_division ul li {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.form_multisections .sq-form-question {
+  padding: 0;
+  margin: 0;
+}
+
+.hidden_for_other_radio_btn + label {
+  display: none;
+}
+
+label[for="q229468_q4"],
+.form_multisections .sq-form-question-tickbox-list .sq-form-question-title,
+.form_multisections .sq-form-section:nth-child(5) .sq-form-section-title,
+.form_multisections .sq-form-section:nth-child(5) .sq-form-question.sq-form-question-text,
+.form_multisections label[for="q229469_q1"],
+input[name="q229469:q1"] {
+  display: none;
+}
+
+.form_multisections .sq-form-section-title {
+  border-top: none;
+}
+
+.if_yes_option {
+  display: none;
+}
+
+/* @ntg-order 8200 */
+.atachments_form > div {
+  margin-bottom: 15px;
+}
+
+.atachments_form .hidden_el {
+  display: none;
+}
+
+/* @ntg-order 8300 */
+form p.error {
+  color: red;
+}
+
+/* @ntg-order 8400 */
+form#picSearch label,
+#brandsSearch label {
+  display: block;
+  font-weight: bold;
+}
+
+/* @ntg-order 8600 */
+.session_value_form ul {
+  margin-bottom: 0;
+}
+

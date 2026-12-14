@@ -1,0 +1,784 @@
+/* @ntg-order 300 */
+.homepage .featured-link {
+    border-bottom: 1px solid #e2e2e2;
+}
+.homepage .featured-link h3 {
+    color: #127CC0;
+}
+
+.homepage .homepage-alert-wrapper {
+    background-color:#f9f9f9; 
+    padding: 18px;
+}
+
+.featured-link.mobile {
+    /* background-color: #127CC0; */
+    margin: 0 -8px 0 -8px; 
+    padding-left: 8px !important;
+    border: none;
+}
+
+/* @ntg-order 900 */
+.about-gov {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.about-gov h2 {
+  font-size: 34px;
+  font-weight: normal;
+}
+.about-gov ul {
+  padding: 0;
+}
+.about-gov li {
+  list-style: none;
+  margin-bottom: 10px;
+}
+.about-gov li::before {
+  content: none;
+}
+.about-gov .gov-buttons a {
+  display: block;
+  width: 100%;
+  max-width: 355px;
+  height: 100px;
+  background: url("https://nt.gov.au/_design/latest/css/ntg-styles.css/ntg-primary-mono.svg") no-repeat top right;
+  background-size: 35%;
+  background-position: 126% -10px;
+  margin-bottom: 5px;
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 20px;
+  transition: opacity 0.5s ease;
+}
+.about-gov .gov-buttons a:hover {
+  opacity: 0.9;
+}
+.about-gov .gov-buttons span {
+  display: block;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+/* @ntg-order 1000 */
+.about-agency h2 {
+  font-size: 32px;
+  border-bottom: 4px #efece6 solid;
+}
+.about-agency h3 {
+  font-weight: 900;
+}
+.about-agency ul {
+  padding-left: 0;
+}
+.about-agency ul li {
+  list-style: none;
+  margin-bottom: 10px;
+}
+.about-agency ul.site-links li {
+  width: 30%;
+  padding-right: 3%;
+  margin-bottom: 20px;
+}
+@media (max-width: 768px) {
+  .about-agency ul.site-links li {
+    width: 50%;
+    margin-bottom: 10px;
+  }
+}
+@media (max-width: 576px) {
+  .about-agency ul.site-links li {
+    width: 100%;
+    padding-right: 0;
+    margin-bottom: 10px;
+  }
+}
+
+/* @ntg-order 4300 */
+/* Embeded incident map styles on #1178618*/
+#depwsincidentmap {
+    width: calc(100% + 30px);
+    height: 600px;
+    margin-left: -15px;
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1200px;
+  }
+}
+
+/* @ntg-order 6200 */
+.livestock_kept > p {
+  display: inline-block;
+  margin: 10px 15px;
+}
+
+/* @ntg-order 6300 */
+#extra_dates_marrara > div {
+  display: none;
+  margin-bottom: 20px;
+}
+
+/* @ntg-order 6400 */
+/*
+-----------------------------
+Check your rego
+-----------------------------
+*/
+.checkyourrego {
+  margin-bottom: 20px;
+}
+
+.regoresults {
+  display: none;
+}
+
+.checkyourrego .cta {
+  border: 0 none;
+  margin: 0;
+}
+
+.checkyourrego form {
+  float: left;
+  border: 2px solid #efece6;
+  -moz-border-radius: 7px;
+  -webkit-border-radius: 7px;
+  -khtml-border-radius: 7px;
+  border-radius: 7px;
+}
+
+.checkyourrego input[type="text"] {
+  padding: 7px;
+  border: 0 none;
+}
+
+/* @ntg-order 6500 */
+@media screen and (max-width: 768px) {
+  .livestock_kept > p {
+    display: block;
+    margin: 15px 0px;
+  }
+}
+/* @ntg-order 6700 */
+img.weedsimage {
+  border: 3px solid red;
+}
+
+/* @ntg-order 6800 */
+input#rego {
+  margin-bottom: 10px;
+}
+
+/* @ntg-order 6900 */
+.tropical_plants-select {
+  margin-right: 10px;
+}
+
+.plants_all ul {
+  margin-top: 30px;
+}
+
+.plants_all ul li::before {
+  content: "";
+}
+
+.plants_all ul li {
+  padding-left: 0;
+}
+
+@media screen and (min-width: 451px) and (max-width: 701px) {
+  .tropical_plants-select {
+    display: block;
+    margin: 5px 0px;
+  }
+}
+/* @ntg-order 7000 */
+@media screen and (max-width: 600px) and (min-width: 451px) {
+  div.event_title_top {
+    width: 50%;
+  }
+
+  .top_row > div {
+    padding: 12px;
+  }
+
+  .top_row .button_area {
+    padding: 4px 4px 4px;
+  }
+
+  .grid_data_area_bottom > div,
+  .grid_data_area_bottom > div:last-child {
+    width: 100%;
+    margin: 0;
+    float: none;
+  }
+
+  .grid_data_area_bottom > div:last-child {
+    text-align: center;
+  }
+
+  .grid_data_area_bottom .grid_location span,
+  .grid_data_area_bottom .grid_description span {
+    display: block;
+    float: none !important;
+    width: 100% !important;
+    margin-bottom: 10px;
+  }
+
+  .grid_top_lane.top_expand {
+    padding-bottom: 0;
+  }
+
+  .grid_dates_area > div span {
+    padding: 3px 21px;
+    margin: 5px 5px 5px 0;
+  }
+}
+@media screen and (min-width: 320px) and (max-width: 450px) {
+  /* events */
+  .filters_events {
+    width: 100%;
+  }
+
+  .filters_events > span {
+    display: block;
+    margin: 5px 0;
+  }
+
+  .filters_events > input,
+  .filters_events > select {
+    width: 100%;
+  }
+
+  .filters_events > input[type='submit'] {
+    margin: 5px 0;
+  }
+
+  .event_collapse {
+    padding: 15px 15px 40px;
+    font-size: 12px;
+  }
+
+  div.event_title_top {
+    display: inline-block;
+    width: 58%;
+    white-space: nowrap;
+    overflow: hidden !important;
+    text-overflow: ellipsis;
+    font-weight: normal;
+    font-size: 12px;
+  }
+
+  .top_row > div {
+    padding: 5px;
+  }
+
+  .top_row .button_area {
+    padding: 2px 4px 1px 0;
+  }
+
+  .button_area button {
+    padding: 0px 20px;
+  }
+
+  div.date_start_top {
+    width: 14%;
+    font-size: 12px;
+  }
+
+  div.dates_area > span {
+    margin: 5px 0;
+    display: block;
+  }
+
+  div.data_area_bottom > div {
+    margin-right: 0;
+    float: none;
+    margin-bottom: 0;
+    width: 100%;
+  }
+
+  .data_area_bottom .location span,
+  .data_area_bottom .description span {
+    display: block;
+    float: none !important;
+    width: 100% !important;
+    margin-bottom: 10px;
+  }
+
+  div.dates_area {
+    margin-bottom: 10px;
+  }
+
+  div.data_area_bottom > div:last-child {
+    width: 100%;
+    float: none;
+    margin: 0;
+  }
+
+  div.dates_area > div,
+  div.dates_area > span,
+  .grid_dates_area > div,
+  .grid_dates_area > span {
+    float: none;
+  }
+
+  .grid_full_title,
+  .grid_dates_area,
+  .grid_data_area_bottom {
+    padding: 10px;
+  }
+
+  .grid_event_collapse {
+    font-size: 12px;
+  }
+
+  .grid_dates_area > div span {
+    padding: 3px 21px;
+    margin: 5px 5px 5px 0;
+  }
+
+  .grid_dates_area > span {
+    padding: 0;
+  }
+
+  .grid_data_area_bottom > div,
+  .grid_data_area_bottom > div:last-child {
+    width: 100%;
+    margin: 0;
+    float: none;
+  }
+
+  .grid_data_area_bottom > div:last-child {
+    text-align: center;
+  }
+
+  .grid_data_area_bottom .grid_location span,
+  .grid_data_area_bottom .grid_description span {
+    display: block;
+    float: none !important;
+    width: 100% !important;
+    margin-bottom: 10px;
+  }
+
+  .grid_top_lane.top_expand {
+    padding-bottom: 0;
+  }
+}
+
+/* @ntg-order 7600 */
+/* inquests  */
+.container.inquest_finding {
+  width: 99%;
+}
+
+article.inquest table {
+  counter-reset: rowNumber;
+  width: 100%;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+
+article.inquest tr td:first-child {
+  counter-increment: rowNumber;
+}
+
+article.inquest tr td:first-child::before {
+  content: counter(rowNumber);
+  min-width: 1em;
+  margin-right: 0.5em;
+}
+
+article.inquest tbody tr:hover {
+  background-color: whiteSmoke;
+  cursor: pointer;
+}
+
+/* inquest finding responsive tables */
+@media (max-width: 767px) {
+  .ac-label:hover {
+    background-color: whiteSmoke;
+  }
+
+  .ac-label:hover:after {
+    background-color: #e5e5e5;
+  }
+
+  .inquest_finding table th,
+  table td {
+    text-align: left;
+  }
+
+  .inquest_finding table.layout {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .inquest_finding table.display {
+    margin: 1em 0;
+    counter-reset: rowNumber;
+  }
+
+  .inquest_finding table.display tr td:first-child {
+    counter-increment: rowNumber;
+  }
+
+  .inquest_finding table.display tr td:first-child::before {
+    min-width: 1em;
+  }
+
+  .inquest_finding table.display th,
+  .inquest_finding table.display td {
+    padding: .5em 1em;
+  }
+
+  .inquest_finding table.display tr {
+    border-right: 1px solid #d8d8d8;
+    border-left: 1px solid #d8d8d8;
+  }
+
+  .inquest_finding table.resp-table tr {
+    margin-bottom: 1em;
+  }
+
+  .inquest_finding table.resp-table {
+    box-shadow: none;
+    width: 100%;
+  }
+
+  .inquest_finding table.resp-table thead {
+    display: none;
+  }
+
+  .inquest_finding table.display th,
+  .inquest_finding table.display td {
+    padding: .5em;
+    width: inherit;
+  }
+
+  .inquest_finding table.display tr td:first-child {
+    counter-increment: rowNumber;
+    padding: 0;
+    border: none;
+    border-bottom: none;
+  }
+
+  article.inquest table.resp-table td:nth-child(1):before {
+    content: "# " counter(rowNumber);
+    background: #595959;
+    color: #fff;
+    padding: 1%;
+    margin-right: 0;
+    display: block;
+  }
+
+  .inquest_finding table.resp-table td:nth-child(2):before {
+    content: 'Inquest into the death of:';
+  }
+
+  .inquest_finding table.resp-table td:nth-child(3):before {
+    content: 'Date Inquest Commencing:';
+  }
+
+  .inquest_finding table.resp-table td:nth-child(4):before {
+    content: 'Date of Findings:';
+  }
+
+  .inquest_finding table.resp-table td:nth-child(5):before {
+    content: 'Location of Inquest:';
+  }
+
+  .inquest_finding table.resp-table td:nth-child(2):before,
+  .inquest_finding table.resp-table td:nth-child(3):before,
+  .inquest_finding table.resp-table td:nth-child(4):before,
+  .inquest_finding table.resp-table td:nth-child(5):before {
+    color: #000;
+    display: block;
+    font-weight: bold;
+    margin-bottom: 1%;
+  }
+
+  .inquest_finding table.resp-table tr,
+  .inquest_finding table.resp-table td {
+    display: block;
+  }
+
+  .inquest_finding article.inquest tbody tr:nth-child(even) {
+    background-color: whiteSmoke;
+  }
+
+  article.inquest tbody tr:hover {
+    background-color: #fff;
+  }
+}
+
+/* @ntg-order 7700 */
+/*
+-----------------------------
+Map
+-----------------------------
+*/
+#crocodile_captures_map,
+#crocodile_captures {
+  width: 100%;
+  min-height: 500px;
+}
+
+/*Info window size (optional) */
+.gomapMarker {
+  display: block;
+  width: 200px;
+  height: auto;
+}
+
+#crocodile_captures_map ul li::before {
+  color: #d55028;
+  content: "";
+  display: block;
+  font-size: 20px;
+  left: -20px;
+  max-height: 0;
+  max-width: 0;
+  position: relative;
+  top: -2px;
+}
+
+#crocodile_captures_map ul li {
+  list-style-type: none;
+  margin-bottom: 10px;
+  margin-top: 8px;
+  padding-left: 0px;
+}
+
+#all_captures_table,
+#fresh_water_captures_table {
+  width: 100%;
+}
+
+/* @ntg-order 7900 */
+.pest_animal_control_header {
+  margin: 30px 0;
+}
+
+.pest_animal_control_header .left {
+  float: left;
+}
+
+.pest_animal_control_header .right {
+  float: right;
+}
+
+/* @ntg-order 9100 */
+/* Stack rows vertically on small screens */
+@media (max-width: 768px) {
+  /* Hide column labels */
+  #crocodile_captures_tables thead tr {
+    position: absolute;
+    top: -9999em;
+    left: -9999em;
+  }
+
+  /* Leave a space between table rows */
+  #crocodile_captures_tables tr + tr {
+    margin-top: 1.5em;
+  }
+
+  /* Get table cells to act like rows */
+  #crocodile_captures_tables tr {
+    width: 100%;
+  }
+
+  #crocodile_captures_tables tr,
+  #crocodile_captures_tables td {
+    display: block;
+  }
+
+  /* Leave a space for data labels */
+  #crocodile_captures_tables td {
+    padding-left: 50%;
+    width: 50%;
+  }
+
+  #crocodile_captures_tables td:first-child {
+    padding-left: 0%;
+    width: 100%;
+    background-color: #595959;
+    color: #FFF;
+    text-align: center;
+  }
+
+  /* Add data labels */
+  #crocodile_captures_tables td:before {
+    content: attr(data-attr);
+    display: inline-block;
+    margin-left: -100%;
+    width: 100%;
+  }
+}
+/* Stack labels vertically on smaller screens */
+@media (max-width: 320px) {
+  #crocodile_captures_tables td {
+    padding-left: 0;
+  }
+
+  #crocodile_captures_tables td:before {
+    display: block;
+    margin-left: 0;
+  }
+}
+/* @ntg-order 9200 */
+#consultation {
+  background-color: #1b4377;
+  color: #ffffff;
+  padding: 50px;
+}
+
+#consultation h1 {
+  color: #ffffff;
+}
+
+/* @ntg-order 10000 */
+/*
+  MVR
+*/
+.mvr h2 {
+  padding: 30px 0 10px;
+  font-size: 40px !important;
+}
+
+.mvr h3 {
+  margin-bottom: 8px;
+}
+
+.mvr-block {
+  margin: 30px 0;
+}
+
+.mvr-block:first-of-type {
+  margin-top: 0;
+}
+
+.mvr-left-col {
+  float: left;
+  width: 45%;
+  padding-right: 5%;
+}
+
+.mvr-right-col {
+  float: right;
+  width: 45%;
+  padding-left: 5%;
+}
+
+.mvr-closure {
+  border-top: 1px #ccc solid;
+  border-bottom: 1px #ccc solid;
+  padding: 25px 0;
+}
+
+.mvr-block p.accordion.first {
+  margin-top: 10px;
+}
+
+@media screen and (max-width: 768px) {
+  .mvr-left-col,
+  .mvr-right-col {
+    float: initial;
+    width: 100%;
+    display: block;
+    padding: 0;
+  }
+
+  .mvr-right-col {
+    margin-top: 30px;
+  }
+}
+/* @ntg-order 10500 */
+.east-arnhem {
+  color: #f5835a;
+}
+
+.katherine {
+  color: #75aede;
+}
+
+/* @ntg-order 10600 */
+/* Up down arrows for treasury stats tables */
+.arrowup:before {
+  content: "\f062";
+  font-family: Font Awesome 5 Pro;
+}
+
+.arrowdown:before {
+  content: "\f063";
+  font-family: Font Awesome 5 Pro;
+}
+
+/* @ntg-order 10700 */
+/*Weeds page icons*/
+.bio {
+  background: url("https://nt.gov.au/__data/assets/image/0007/495412/bio.png");
+}
+
+.chemical {
+  background: url("https://nt.gov.au/__data/assets/image/0008/495413/chemical.png");
+}
+
+.fire {
+  background: url("https://nt.gov.au/__data/assets/image/0009/495414/fire.png");
+}
+
+.hand {
+  background: url("https://nt.gov.au/__data/assets/image/0010/495415/hand.png");
+}
+
+.livestock {
+  background: url("https://nt.gov.au/__data/assets/image/0011/495416/livestock.png");
+}
+
+.machine {
+  background: url("https://nt.gov.au/__data/assets/image/0003/495417/machine.png");
+}
+
+.plant {
+  background: url("https://nt.gov.au/__data/assets/image/0004/495418/plant.png");
+}
+
+.slasher {
+  background: url("https://nt.gov.au/__data/assets/image/0005/495419/slasher.png");
+}
+
+.chemical,
+.bio,
+.fire,
+.hand,
+.livestock,
+.machine,
+.slasher,
+.plant {
+  line-height: 40px;
+  padding: 0 0 0 46px;
+  background-position: left top;
+  background-repeat: no-repeat;
+}
+/*# sourceMappingURL=styles.css.map */
+
+/* @ntg-order 12600 */
+.campaign-landing .jumbotron {
+    background-color: rgba(31,31,95,.8);
+    color: #ffffff;
+    border-radius: 0;
+    padding: 1.5rem 2rem;
+    
+}
+.campaign-landing .jumbotron h1 {
+    color: #ffffff;
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+
+

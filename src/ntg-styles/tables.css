@@ -1,0 +1,181 @@
+/* @ntg-order 2300 */
+/*
+-----------------------------
+    Tables
+-----------------------------    
+*/
+@media (max-width: 768px) {
+  main table.small-only {
+    display: block;
+  }
+
+  main table.large-only {
+    display: none;
+  }
+}
+
+/* @ntg-order 5600 */
+table {
+  /*border: 1px solid #004e8b;*/
+  border: 0 none;
+  margin-bottom: 35px;
+  margin-top: 35px;
+}
+
+table th {
+  /*background-color: #004e8b;*/
+  /*border-right: 1px solid #E6E6E6;*/
+  background-color: #595959;
+  color: #FFF;
+  padding: 10px;
+  text-align: left;
+}
+
+td,
+th {
+  padding: 10px;
+  /*border: 1px solid #004e8b;*/
+  border: 0 none;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.content table tr {
+  vertical-align: top;
+}
+
+table.style2 th {
+  background-color: #778794;
+  border-bottom: 0 none;
+  color: #FFF;
+}
+
+table.style3 th {
+  background-color: transparent;
+  font-weight: normal;
+  vertical-align: top;
+  text-align: left;
+  border-bottom: 0 none;
+  padding: 5px;
+  color: #180d0a;
+}
+
+table.style3 td {
+  border-bottom: 0 none;
+}
+
+table.small-only {
+  display: none;
+}
+
+/* @ntg-order 8500 */
+.notes_usefull_links td,
+.notes_usefull_links th {
+  border-bottom: none;
+}
+
+.notes_usefull_links table {
+  margin: 0;
+}
+
+/* @ntg-order 8800 */
+.st-head-row a {
+  color: #ffffff;
+}
+
+/* @ntg-order 9000 */
+.stacktable {
+  width: 100%;
+}
+
+.st-head-row {
+  padding-top: 1em;
+}
+
+.st-head-row.st-head-row-main {
+  font-size: 1.5em;
+  padding-top: 0;
+}
+
+.st-key {
+  width: 49%;
+  text-align: right;
+  padding-right: 1%;
+}
+
+.st-val {
+  width: 49%;
+  padding-left: 1%;
+}
+
+/* @ntg-order 9500 */
+/*
+-----------------------------
+  Inline tables
+-----------------------------  
+*/
+.inline-table {
+  float: left;
+  margin-right: 10px;
+}
+
+.inline-table:last-child {
+  clear: both;
+}
+
+/* @ntg-order 9800 */
+/*
+-----------------------------
+  Table sorting
+-----------------------------  
+*/
+table.large-only.sortable th {
+  cursor: pointer;
+}
+
+table.large-only.sortable th::after {
+  content: url("https://nt.gov.au/__data/assets/image/0020/388001/ascending.png");
+  opacity: 0.4;
+  float: right;
+}
+
+table.large-only.sortable th.sorttable_sorted::after {
+  content: url("https://nt.gov.au/__data/assets/image/0020/388001/ascending.png");
+}
+
+table.large-only.sortable th.sorttable_sorted_reverse::after {
+  content: url("https://nt.gov.au/__data/assets/image/0003/388002/descending.png");
+}
+
+table.large-only.sortable th.active::after {
+  opacity: 1;
+}
+
+table.large-only.sortable th.inactive::after {
+  opacity: 0.5;
+}
+
+@media screen and (max-width: 768px) {
+  table.small-only.sortable th.st-head-row a {
+    color: #fff !important;
+  }
+}
+/* @ntg-order 10100 */
+/* Added these style to make mobile tables look better
+
+https://jira.squiz.net/browse/QLDSR-2885
+
+*/
+table th.st-head-row {
+  background-color: transparent;
+  color: black;
+}
+
+th.st-head-row.st-head-row-main {
+  background-color: #595959;
+  color: #FFF;
+}
+
+td.st-key {
+  font-weight: bold;
+}
+

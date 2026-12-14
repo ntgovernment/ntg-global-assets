@@ -1,0 +1,33 @@
+/* @ntg-order 4600 */
+.clearfix:before,
+.sq-form-question:before,
+.clearfix:after,
+.sq-form-question:after {
+  content: '';
+  display: table;
+  line-height: 0;
+}
+
+.clearfix:after,
+.sq-form-question:after {
+  clear: both;
+}
+
+/* @ntg-order 4900 */
+@-ms-viewport {
+  width: device-width;
+}
+/* @ntg-order 5200 */
+div {
+  zoom: 1;
+}
+
+/* @ntg-order 5500 */
+/* standard */
+body,
+html {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+

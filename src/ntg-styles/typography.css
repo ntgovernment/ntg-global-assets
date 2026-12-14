@@ -1,0 +1,182 @@
+/* @ntg-order 100 */
+/*
+  Running Squiz Matrix
+  Developed by Squiz - http://www.squiz.net
+  Squiz, Squiz Matrix, MySource, MySource Matrix and Squiz.net are registered Trademarks of Squiz Pty Ltd
+  Page generated: 14 December 2026 09:06:23
+*/
+
+
+/*
+-----------------------------
+Contents
+-----------------------------
+  1. Typography
+  2. Header
+  3. Homepage
+  4. Breadcrumbs
+  5. Topic layouts
+  6. Subtopic layouts
+  7. Related links
+  8. Tabs
+  9. News
+  10. Pagination
+  10.1 Search Pagination
+  11. Sitemap
+  12. Lists
+  
+  13. Tables
+  14. Images
+  15. Forms
+  16. Images
+  17. Search
+  18. Light box
+  19. Accordions
+  20. Utilities
+  21. Footer
+  22. Existing styles carried over
+  23. Toolkit
+  24. Decision tree
+  25. Sitemap page
+*/
+/*
+-----------------------------
+    Typography
+-----------------------------
+*/
+body {
+  font-family: 'Lato', sans-serif;
+  color: #141414;
+  word-spacing: 1px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #180d0a;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 34px;
+  font-weight: 700;
+  padding-bottom: 16px;
+}
+
+h2 {
+  font-size: 26px;
+  font-weight: 600;
+  margin: 40px 0 16px;
+}
+
+h3 {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 40px 0 16px;
+}
+
+h4 {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 40px 0 16px;
+}
+
+h5 {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 40px 0 16px;
+}
+
+h6 {
+  font-size: 16px;
+}
+
+/* @ntg-order 200 */
+/*
+    Main link styles
+*/
+a {
+  /*color: #005ea5;*/
+  color: #1F1F5F;
+  padding-bottom: 1px;
+  border-bottom: 1.3px solid currentColor;
+}
+a:hover {
+  text-decoration: none;
+  border-width: 0;
+  box-sizing: border-box;
+  color: #C33826;
+}
+
+main a:hover, footer a:hover {
+  padding-bottom: 3px;
+  /* Stops hover flicker */
+}
+
+.border-0 a {border: 0!important;}
+
+.homepage a:hover.btn, .page a.btn:hover {
+  padding-bottom: 8px;
+}
+
+header a, .topics a, .gov-buttons a, a.news-image, .most-popular a, .news-list a.thumb-link, .topic-popular a, a.related-toggle, .footer-logo a, .footer-social a, .close-page-useful, .rsbtn a {
+  text-decoration: none;
+  border-width: 0;
+}
+
+.accToggle.external::after {
+  content: none;
+}
+
+/* @ntg-order 4000 */
+/*
+-----------------------------
+  Highlighting
+-----------------------------  
+*/
+::selection {
+  background: #b3d4fc;
+  text-shadow: none;
+}
+
+/* @ntg-order 5400 */
+::-webkit-input-placeholder {
+  /* WebKit browsers */
+  color: #656565;
+}
+
+:-moz-placeholder {
+  /* Mozilla Firefox 4 to 18 */
+  color: #656565;
+  opacity: 1;
+}
+
+::-moz-placeholder {
+  /* Mozilla Firefox 19+ */
+  color: #656565;
+  opacity: 1;
+}
+
+:-ms-input-placeholder {
+  /* Internet Explorer 10+ */
+  color: #656565;
+}
+
+/* @ntg-order 10300 */
+.text-bold {
+  font-weight: 700;
+}
+
+/* @ntg-order 10400 */
+.meta {
+  font-size: 1em;
+  color: rgba(0, 0, 0, 0.4);
+}
+
+.meta a {
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.4);
+}
+
+.meta a:hover {
+  color: rgba(0, 0, 0, 0.87);
+}
+

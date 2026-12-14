@@ -1,0 +1,62 @@
+/* @ntg-order 1900 */
+/*
+-----------------------------
+  General pagination
+-----------------------------  
+*/
+nav .pagination li {
+  padding: 0;
+  margin: 0;
+}
+nav .pagination li a {
+  border: none;
+  border-top: 4px solid #efece6;
+  padding: 25px;
+  color: black;
+}
+nav .pagination li a:first-child {
+  border-top-left-radius: 0;
+}
+nav .pagination li a:last-child {
+  border-top-right-radius: 0;
+}
+nav .pagination li a:hover {
+  background: none;
+  border-top: 4px solid #005ea5;
+  color: #005ea5;
+}
+nav .pagination li:before {
+  content: '';
+}
+
+nav .pagination li.page-item.active a.page-link {
+  border-color: #005ea5;
+  background: #efece6;
+  color: #005ea5;
+}
+
+/* @ntg-order 2000 */
+/*
+-----------------------------
+  Search pagination
+-----------------------------  
+*/
+.search-wrapper .pagination li.page-item a {
+    color: #1f1f5f;
+}
+.search-wrapper .pagination li.page-item.active a {
+    color: #FFF;
+}
+.search-wrapper .pagination li.page-item:before {
+  content: '';
+}
+.search-wrapper .pagination li.page-item a:hover {
+    border-width: 1px;
+    padding-bottom: 0.5rem;
+}
+.search-wrapper .pagination li.page-item.active a.page-link {
+    background: #1f1f5f;
+    border-color: #1f1f5f;
+}
+
+

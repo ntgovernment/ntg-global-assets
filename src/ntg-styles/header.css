@@ -1,0 +1,259 @@
+/* @ntg-order 500 */
+/*
+-----------------------------
+  Header
+-----------------------------  
+*/
+.skip-links {
+  position: relative;
+  z-index: 10;
+}
+.skip-links ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.skip-links li {
+  position: absolute;
+}
+.skip-links a {
+  border: 0;
+  clip: rect(0 0 0 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+}
+.skip-links a:focus, .skip-links a:active {
+  clip: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  position: static;
+  width: auto;
+  color: #FFF;
+}
+
+header {
+  /*background: #173558;*/
+  background: #1F1F5F;
+  position: relative;
+}
+/* header:after {
+  background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.15));
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 6px;
+  width: 100%;
+  content: '';
+} */
+header a:hover {
+  text-decoration: none;
+}
+header img.site-logo {
+  width: 140px;
+  /*width: 200px;*/
+  height: 40px;
+}
+header img.site-logo-dept {
+  height: 60px;
+}
+header img.site-logo-toolkit {
+  height: 40px;
+}
+header .navbar {
+  padding: 0 1rem;
+}
+header nav a.nav-link {
+  color: white;
+  display: block;
+  padding: 35px 44px 35px;
+}
+    @media (max-width: 991px) {
+        header nav a.nav-link {
+            padding: 20px 44px 20px;
+        }
+    }
+
+header nav a.nav-link:hover {
+  background-color: #c84c01;
+  color: white;
+}
+header ul {
+  padding: 0;
+  margin: 0;
+}
+header ul li {
+  list-style: none;
+}
+header .navbar-toggler-icon::before {
+  font-family: 'Font Awesome 5 Pro';
+  content: '\f0c9';
+  color: white;
+  font-size: 36px;
+  line-height: 0.8;
+}
+header #navbarCollapse li {
+  padding: 10px 0;
+}
+header #navbarCollapse li a {
+  color: white;
+  display: block;
+}
+
+/*@media (max-width: 768px) {
+  header {
+    padding: 20px 0;
+  }
+}*/
+@media (max-width: 767px) {
+  header {
+    padding: 20px 0;
+  }
+}
+/* @ntg-order 600 */
+.banner {
+  background-color: #1F1F5F;
+  /*background-color: #1e4a7b;*/
+  z-index: 100;
+  position: relative;
+}
+.banner::after {
+  background-image: url("https://nt.gov.au/_design/latest/css/ntg-styles.css/ntg-primary-mono.svg");
+  background-repeat: no-repeat;
+  background-size: 800px;
+  background-position: 90% -50px;
+  opacity: 0.5;
+  content: '';
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: -1;
+  bottom: 0;
+}
+.banner a {
+  color: white;
+}
+.banner h1, .banner h2 {
+  color: white;
+}
+.banner .banner-list ul {
+  padding: 0;
+  margin-bottom: 40px;
+}
+.banner .banner-list ul li {
+  list-style: none;
+  margin: 5px 0;
+  position: relative;
+  display: block;
+  padding-left: 25px;
+}
+.banner .banner-list ul li::before {
+  position: absolute;
+  left: 0;
+  font-family: "Font Awesome 5 Pro";
+  content: "\f061";
+  padding-top: 2px;
+  color: white;
+  font-size: 16px;
+}
+
+.banner-ntg {
+  padding-top: 40px;
+  min-height: 180px;
+}
+.banner-ntg h1 {
+  font-size: 30px;
+}
+.banner-ntg h2 {
+  margin-top: 0;
+  margin-bottom: 0;
+  text-transform: uppercase;
+  font-weight: normal;
+}
+
+.banner-agency {
+  background: #005ea5;
+  min-height: 200px;
+}
+.banner-agency h1 {
+  font-weight: 900;
+  font-size: 50px;
+}
+.banner-agency h1 span {
+  font-size: 24px;
+  font-weight: normal;
+  display: block;
+}
+
+/* @ntg-order 1100 */
+header nav a.nav-link.bg-blue {
+    background-color: #127CC0;
+    color: white;
+}
+
+header nav a.nav-link.bg-blue:hover {
+    background-color: #1697E9; /* 15 percent lighter to HEX 127CC0*/
+}
+
+/* @ntg-order 1700 */
+.ntg-inpage-nav {
+    padding-left: 0;
+    margin: 1rem 0 3rem 0;
+    border-left: 3px solid #dddddd;
+    padding-left: 1rem !important;    
+}
+
+.ntg-inpage-nav .nav-item.heading {
+    font-weight: 600;
+    font-size: 18px;
+    padding: 0.25rem 0;
+}
+
+.ntg-inpage-nav .nav-item {
+    margin-bottom: 0.25rem;
+}
+
+.ntg-inpage-nav .nav-item:before {
+    content: none;
+}
+
+.ntg-inpage-nav .nav-link {
+    display: inline-block;
+    padding: 0;
+}
+
+.ntg-inpage-nav .nav-link:hover {
+    border-bottom: 1.3px solid transparent;
+}
+
+/* @ntg-order 12000 */
+/*
+-----------------------------
+Multipart 2-column menu
+-----------------------------
+*/
+@media (min-width: 768px) {
+    .multipart-menu-2col {
+        -moz-column-count: 2; /* Firefox */
+        -moz-column-gap: 20px;
+        -webkit-column-count: 2; /* Chrome, Safari, Opera */
+        -webkit-column-gap: 20px;
+        column-count: 2;
+        column-gap: 20px;
+    }
+    ul.multipart-menu-2col li {
+        padding-left: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .multipart-menu-2col {
+        column-count: 1;
+    }
+}
+
+
