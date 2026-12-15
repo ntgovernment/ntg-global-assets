@@ -1,4 +1,7 @@
 src/css/ds-tokens/figma.tokens.json -text
+src/css/ds-tokens/figma.tokens.css text eol=lf
+src/css/ds-tokens/index.css text eol=lf
+src/css/bootstrap-overrides/index.css text eol=lf
 src/css/libraries/** -text
 src/js/libraries/** -text
 src/js/global/*.js -text
