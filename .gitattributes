@@ -1,0 +1,12 @@
+src/libraries/** -text
+src/global/*.js -text
+src/components/*.js -text
+src/forms_validation/*.js -text
+src/footer-analytics/classic.js -text
+dist/css/*.css -text
+dist/js/*.js -text
+dist/css/ntg-styles.css text=auto
+dist/css/custom.css text=auto
+dist/css/print.css text=auto
+dist/css/region-colors.tokens.css text=auto
+dist/js/custom.js text=auto

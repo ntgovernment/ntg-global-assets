@@ -1,0 +1,60 @@
+/* 7. Topic page */
+.topic-popular div[class^="col-"]{
+  flex-basis: 100%;
+  max-width: 100%;
+  display: block;
+}   
+
+.topic-popular h2{
+  font-size: 28px;
+}
+
+/* 8. News article */
+.news-content{
+  max-width: 100%;
+  flex-basis: 100%;
+}
+.news-media{
+  max-width: 50%;
+  flex-basis: 50%;
+}
+
+/* 9. Main content */
+.content{
+    margin: 20px 0;
+}
+.content a, .container a{
+    text-decoration: none;
+}
+.content th{
+}
+
+.accordion-group .collapse{
+    display: block;
+}
+.accordion-group .card-body{
+    padding-left: 0;
+}
+main .panel{
+  display: block !important;
+}
+
+.ac-text, .ac-sub-text {
+    opacity: 1;
+    height: auto;
+}
+
+.accordion::after, .ac-label::after{
+    content: "\2212";
+}
+
+.tab-content>.tab-pane{
+    opacity: 1;
+}
+
+.tab-pane{
+    padding: 0 !important;
+}
+
+
+

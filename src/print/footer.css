@@ -1,0 +1,65 @@
+/* 10. Footer */
+footer, .footer-copyright{
+  background: none;
+}
+
+.footer-logo {
+    display: none;
+}
+
+
+.expand-collapse, .accordion-group h3 a::after, .accordion-group h2 a::after, #share-social {
+    display: none !important;
+}
+
+table th {
+    color: #141414;
+}
+
+
+/* 11. Sitewide alert */
+.ntg-sidewide-alert {
+    display: none !important;
+}
+
+/* 12. Social share icons and feedback */
+.ntg-social-share, .updated {
+    display: none !important;
+}
+
+/* 13. Page alerts */
+.page-alert {
+    display: none !important;
+}
+
+/* 14. Accordion */
+.accordion-group {
+    /*page-break-inside: avoid;*/ /*accordion printing as this pushes to the next page when there's too many - OS-117454*/
+    page-break-inside: auto; 
+}
+
+
+/* 15. 'On this page' */
+.link-list a::after {
+    content: "";
+}
+
+/* 16. Side nav */
+.ntg-sidenav__content {
+    display:none ;
+}
+
+
+@page {
+  /* Hide the date on all pages except the last one */
+  #print-date {
+    display: none;
+  }
+}
+
+@page :last {
+  /* Show the date on the last page */
+  #print-date {
+    display: block;
+  }
+}

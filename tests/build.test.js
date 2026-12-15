@@ -28,7 +28,15 @@ test('builds independent CSS and JavaScript entries using their folder names', (
     write('src/second/index.js', "window.secondAsset = 'second marker';\n");
     const classic = "var legacyName = 'classic';\nfunction legacyCall() { return legacyName; }\n";
     write('src/legacy/classic.js', classic);
+    write('src/split/classic.parts.json', '["start.js", "end.js"]\n');
+    write('src/split/start.js', "var shared = 'ordered';\n");
+    write('src/split/end.js', 'function readShared() { return shared; }\n');
+    const libraryCss = '@font-face { src: url(../webfonts/icon.woff2); }\n';
+    const libraryJs = 'var libraryGlobal = 7;\n';
+    write('src/libraries/css/library.min.css', libraryCss);
+    write('src/libraries/js/library.min.js', libraryJs);
     write('src/third/index.css', '.third { display: block; }\n');
+    write('src/region-colors.tokens/index.css', ':root { --region: red; }\n');
     write('src/ntg-styles/index.css', "@import './header.css';\n@import './utilities.css';\n");
     write('src/ntg-styles/header.css', '/* @ntg-order 200 */\n.example { color: blue; }\n');
     write('src/ntg-styles/utilities.css', '/* @ntg-order 100 */\n.example { color: red; }\n/* @ntg-order 300 */\n.example { color: green; }\n');
@@ -43,6 +51,7 @@ test('builds independent CSS and JavaScript entries using their folder names', (
     assert.ok(css.indexOf('color: red') >= 0);
     assert.ok(css.indexOf('color: blue') > css.indexOf('color: red'));
     assert.match(readFileSync(join(project, 'dist', 'css', 'third.css'), 'utf8'), /\.third/);
+    assert.match(readFileSync(join(project, 'dist', 'css', 'region-colors.tokens.css'), 'utf8'), /--region/);
     assert.match(readFileSync(join(project, 'dist', 'js', 'first.js'), 'utf8'), /first marker/);
     assert.match(readFileSync(join(project, 'dist', 'js', 'second.js'), 'utf8'), /second marker/);
     const script = readFileSync(join(project, 'dist', 'js', 'legacy.js'), 'utf8');
@@ -50,6 +59,12 @@ test('builds independent CSS and JavaScript entries using their folder names', (
     const global = {};
     runInNewContext(script, global);
     assert.equal(global.legacyCall(), 'classic');
+    const split = readFileSync(join(project, 'dist', 'js', 'split.js'), 'utf8');
+    assert.equal(split, "var shared = 'ordered';\nfunction readShared() { return shared; }\n");
+    runInNewContext(split, global);
+    assert.equal(global.readShared(), 'ordered');
+    assert.equal(readFileSync(join(project, 'dist', 'css', 'library.min.css'), 'utf8'), libraryCss);
+    assert.equal(readFileSync(join(project, 'dist', 'js', 'library.min.js'), 'utf8'), libraryJs);
     const ntgCss = readFileSync(join(project, 'dist', 'css', 'ntg-styles.css'), 'utf8');
     assert.ok(ntgCss.indexOf('color: red') >= 0);
     assert.ok(ntgCss.indexOf('color: blue') > ntgCss.indexOf('color: red'));

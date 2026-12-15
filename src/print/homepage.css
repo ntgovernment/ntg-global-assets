@@ -1,0 +1,77 @@
+/* 3. Homepage banners */
+.banner{
+  background: none;
+}
+.banner::after{
+  display: none;
+}
+.banner *{
+   color: black;
+}
+.banner .banner-list{
+  display: none;
+} 
+
+
+/*  4. Homepage topics */
+.topics .row div[class^="col-"]{
+  flex-basis: 100%;
+  max-width: 100%;
+  display: block;
+}   
+
+
+/* 5. Homepage news */ 
+.news-controls{
+  display: none;
+}
+.news{
+  background: none;
+}
+.news h2.text-hide{
+  color: black;
+ font-size: 34px;
+ line-height: 1;
+ font-family: 'Lato', sans-serif;
+ font-weight: 900;
+}
+.news .card-img-top{
+  display: none;
+}
+.news .owl-carousel .owl-stage-outer{
+  overflow: visible;
+}
+.news .owl-carousel .owl-stage-outer .owl-stage{
+  width: 100% !important;
+}
+.news .owl-carousel .owl-item{
+  float: none;
+  display: inline;
+}
+.news .card{
+  border: none;
+  height: unset !important;
+}
+.news .card-body{
+  padding: 0;
+}
+.news .card-footer{
+  display: none;
+}
+.news .meta .float-right{
+ float: none !important;
+}
+.news .meta .float-right::before{
+ content: "/";
+ padding: 0 10px 0 5px;
+}
+
+/* 6. Homepage agency about */
+.about-agency div[class^="col"]{
+  flex-basis: 100%;
+  max-width: 100%;
+}
+
+
+
+

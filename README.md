@@ -31,19 +31,43 @@ The supplied inline styles are in `src/custom/` and build to
 Owl Carousel. Google Analytics and Monsido remain external and are not
 configured by these assets.
 
-The other requested legacy resources, including the regional-colours
-stylesheet and both jQuery UI stylesheets, have not yet been imported.
-External downloads could not be completed from the current environment; the
-licensed Font Awesome Pro files also need to be supplied. The regional
-stylesheet's source is subject to the
-[NT Government website copyright terms](https://nt.gov.au/page/copyright-disclaimer-and-privacy);
-permission or applicable license terms must be established before importing it.
+The supplied libraries remain unchanged in `src/libraries/css/` and
+`src/libraries/js/`; the build emits each under its original filename directly
+in `dist/css/` or `dist/js/`. `src/global/`, `src/components/`, and
+`src/forms_validation/` contain ordered fragments of the supplied classic
+scripts. The build concatenates each into its original filename without
+wrapping it; do not load the fragments individually. Print styles are split
+under `src/print/`; the regional-colours stylesheet remains separate.
+
+The supplied files do **not** include Font Awesome Pro webfonts, Owl's
+`owl.video.play.png`, or the second jQuery UI Smoothness stylesheet. The
+Font Awesome CSS still refers to `../webfonts/`; supply and deploy the
+licensed fonts at that relative path for icons to work. Owl's CSS refers to
+`owl.video.play.png` alongside the built stylesheet. The supplied jQuery UI
+and Lightbox CSS retain their original external image URLs. Google Fonts
+(Lato) remains external. Font Awesome Pro is commercially licensed; retain
+the supplied license notice and observe its redistribution terms.
+
+The supplied Bootstrap CSS is 4.1.0 and JavaScript is 4.1.3; jQuery UI CSS is
+1.11.4 and JavaScript is 1.12.1. These source versions are preserved, not
+validated as compatible.
+
+For integration, preserve the original stylesheet order: Bootstrap, Font
+Awesome, jQuery UI, the separately supplied Smoothness theme if available,
+Lightbox, regional colours, NTG styles, print, Owl Carousel, then custom
+styles. Load jQuery and jQuery UI before their plugins; load Popper before
+Bootstrap; load Owl Carousel before `custom.js`; load the plugin bundle,
+timepicker and multidate picker before the project scripts that use them.
+Load the supplied `footer-analytics.js` only when footer event tracking is
+wanted; it does not configure Google Analytics.
 
 For each additional legacy asset, create a named folder under `src/`:
 
 - Add `index.css` and import its CSS files to build `dist/css/<folder>.css`.
 - Add `index.js` for an ES module or `classic.js` for an unchanged classic
-  script to build `dist/js/<folder>.js`. Do not add both to the same folder.
+  script to build `dist/js/<folder>.js`. For a split classic script, use
+  `classic.parts.json` to list its fragments in order instead. Do not mix
+  these JavaScript entry types in the same folder.
 
 An asset folder may contain either entry point or both. JavaScript builds as an
 ES module when using `index.js`; use `classic.js` when legacy scripts need
