@@ -1,10 +1,11 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
+import { runInNewContext } from 'node:vm';
 
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const vite = join(projectRoot, 'node_modules', 'vite', 'bin', 'vite.js');
@@ -25,6 +26,8 @@ test('builds independent CSS and JavaScript entries using their folder names', (
     write('src/first/two.css', '.example { color: blue; }\n');
     write('src/first/index.js', "window.firstAsset = 'first marker';\n");
     write('src/second/index.js', "window.secondAsset = 'second marker';\n");
+    const classic = "var legacyName = 'classic';\nfunction legacyCall() { return legacyName; }\n";
+    write('src/legacy/classic.js', classic);
     write('src/third/index.css', '.third { display: block; }\n');
     write('src/ntg-styles/index.css', "@import './header.css';\n@import './utilities.css';\n");
     write('src/ntg-styles/header.css', '/* @ntg-order 200 */\n.example { color: blue; }\n');
@@ -42,10 +45,34 @@ test('builds independent CSS and JavaScript entries using their folder names', (
     assert.match(readFileSync(join(project, 'dist', 'css', 'third.css'), 'utf8'), /\.third/);
     assert.match(readFileSync(join(project, 'dist', 'js', 'first.js'), 'utf8'), /first marker/);
     assert.match(readFileSync(join(project, 'dist', 'js', 'second.js'), 'utf8'), /second marker/);
+    const script = readFileSync(join(project, 'dist', 'js', 'legacy.js'), 'utf8');
+    assert.equal(script, classic);
+    const global = {};
+    runInNewContext(script, global);
+    assert.equal(global.legacyCall(), 'classic');
     const ntgCss = readFileSync(join(project, 'dist', 'css', 'ntg-styles.css'), 'utf8');
     assert.ok(ntgCss.indexOf('color: red') >= 0);
     assert.ok(ntgCss.indexOf('color: blue') > ntgCss.indexOf('color: red'));
     assert.ok(ntgCss.indexOf('color: green') > ntgCss.indexOf('color: blue'));
+  } finally {
+    rmSync(project, { recursive: true, force: true });
+  }
+});
+
+test('builds a project with only classic JavaScript', () => {
+  const project = mkdtempSync(join(tmpdir(), 'ntg-classic-test-'));
+  try {
+    const directory = join(project, 'src', 'legacy');
+    mkdirSync(directory, { recursive: true });
+    const script = 'var legacyValue = 42;\n';
+    writeFileSync(join(directory, 'classic.js'), script);
+    execFileSync(process.execPath, [vite, 'build', '--config', config], {
+      cwd: project,
+      encoding: 'utf8',
+      stdio: 'pipe',
+    });
+    assert.equal(readFileSync(join(project, 'dist', 'js', 'legacy.js'), 'utf8'), script);
+    assert.deepEqual(readdirSync(join(project, 'dist', 'js')), ['legacy.js']);
   } finally {
     rmSync(project, { recursive: true, force: true });
   }

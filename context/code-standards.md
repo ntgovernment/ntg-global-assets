@@ -7,6 +7,8 @@
   every individual component or concern into a separate file.
 - Preserve the original NTG cascade using build-time ordering markers within
   the category files. Do not rely on filename or import order for this asset.
+- Keep third-party libraries and font files intact. Split other supplied assets
+  only when their original ordering and behavior can be preserved.
 
 The NTG category files are `accordions.css`, `alerts.css`, `breadcrumbs.css`,
 `decision-tree.css`, `footer.css`, `forms.css`, `header.css`, `images.css`,

@@ -1,0 +1,16 @@
+button.owl-prev,
+button.owl-next {
+  padding: 8px 25px;
+  transition: background-color 0.4s ease-in;
+  color: #6c757d;
+  background-color: transparent;
+  background-image: none;
+  border-color: #6c757d;
+  border-style: solid;
+  border-radius: .25rem;
+  border-width: 1px;
+}
+
+.card-min-height {
+  min-height: 330px;
+}

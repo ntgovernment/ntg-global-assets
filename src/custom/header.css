@@ -1,0 +1,40 @@
+.ntg-logo {
+  display: inline-block;
+  vertical-align: top;
+  min-width: 168px;
+  margin-right: 8px;
+}
+
+.agency-name,
+.agency-name a {
+  display: inline-block;
+  border-left: 2px solid #fff !important;
+  color: #fff !important;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.7rem;
+  padding: 2px 0 5px 10px;
+}
+
+.agency-name a:hover {
+  text-decoration: none;
+}
+
+.dept-of {
+  vertical-align: top;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+@media (max-width: 768px) {
+  .search-box {
+    margin-top: 10px !important;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .agency-name {
+    border: none !important;
+    padding: 10px 0;
+  }
+}

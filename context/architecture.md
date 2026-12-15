@@ -23,6 +23,16 @@
   square-corner, form-control and focus treatments.
 - Track generated `dist/` files in Git. Each branch keeps only its own build
   outputs: legacy assets on `main`, and tokenized assets on `dev`.
+- On `main`, retain the existing hard-coded NTG styles and keep the supplied
+  regional-colours token stylesheet separate as an exception to that baseline.
+- Organize the supplied legacy resources in separate source folders, retaining
+  library and font files intact. Keep the two supplied jQuery UI stylesheets
+  distinct and preserve their original load order.
+- Preserve classic JavaScript globals and script order where required by legacy
+  resources. Include the supplied inline styles and carousel initialization;
+  leave Google Analytics and Monsido externally hosted and unconfigured.
+- Include external assets and their dependencies only where accessible and
+  redistributable. The user will supply licensed Font Awesome Pro files.
 
 ## Current implementation
 
@@ -31,5 +41,6 @@
 - The NTG CSS entry lists its category files. The build combines their
   `@ntg-order` sections numerically to preserve the legacy cascade.
 - Other CSS entry files import their split files in the required cascade order.
-- JavaScript entries are built as ES modules; legacy JavaScript requirements
-  will need to be checked when those files are supplied.
+- `index.js` entries build as ES modules. A `classic.js` entry is emitted
+  unchanged as a classic script, preserving its top-level globals; a folder
+  cannot contain both types of JavaScript entry.

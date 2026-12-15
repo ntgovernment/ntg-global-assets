@@ -1,0 +1,16 @@
+.home-intro {
+  background-color: rgba(31, 31, 95, 0.75);
+}
+
+.home-intro p {
+  color: #fff;
+}
+
+.home-intro p:last-child {
+  margin-bottom: 0;
+}
+
+.home-intro a,
+.home-intro a:hover {
+  color: #fff;
+}
