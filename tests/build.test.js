@@ -21,25 +21,25 @@ test('builds independent CSS and JavaScript entries using their folder names', (
   }
 
   try {
-    write('src/first/index.css', "@import './one.css';\n@import './two.css';\n");
-    write('src/first/one.css', '.example { color: red; }\n');
-    write('src/first/two.css', '.example { color: blue; }\n');
-    write('src/first/index.js', "window.firstAsset = 'first marker';\n");
-    write('src/second/index.js', "window.secondAsset = 'second marker';\n");
+    write('src/css/first/index.css', "@import './one.css';\n@import './two.css';\n");
+    write('src/css/first/one.css', '.example { color: red; }\n');
+    write('src/css/first/two.css', '.example { color: blue; }\n');
+    write('src/js/first/index.js', "window.firstAsset = 'first marker';\n");
+    write('src/js/second/index.js', "window.secondAsset = 'second marker';\n");
     const classic = "var legacyName = 'classic';\nfunction legacyCall() { return legacyName; }\n";
-    write('src/legacy/classic.js', classic);
-    write('src/split/classic.parts.json', '["start.js", "end.js"]\n');
-    write('src/split/start.js', "var shared = 'ordered';\n");
-    write('src/split/end.js', 'function readShared() { return shared; }\n');
+    write('src/js/legacy/classic.js', classic);
+    write('src/js/split/classic.parts.json', '["start.js", "end.js"]\n');
+    write('src/js/split/start.js', "var shared = 'ordered';\n");
+    write('src/js/split/end.js', 'function readShared() { return shared; }\n');
     const libraryCss = '@font-face { src: url(../webfonts/icon.woff2); }\n';
     const libraryJs = 'var libraryGlobal = 7;\n';
-    write('src/libraries/css/library.min.css', libraryCss);
-    write('src/libraries/js/library.min.js', libraryJs);
-    write('src/third/index.css', '.third { display: block; }\n');
-    write('src/region-colors.tokens/index.css', ':root { --region: red; }\n');
-    write('src/ntg-styles/index.css', "@import './header.css';\n@import './utilities.css';\n");
-    write('src/ntg-styles/header.css', '/* @ntg-order 200 */\n.example { color: blue; }\n');
-    write('src/ntg-styles/utilities.css', '/* @ntg-order 100 */\n.example { color: red; }\n/* @ntg-order 300 */\n.example { color: green; }\n');
+    write('src/css/libraries/library.min.css', libraryCss);
+    write('src/js/libraries/library.min.js', libraryJs);
+    write('src/css/third/index.css', '.third { display: block; }\n');
+    write('src/css/region-colors.tokens/index.css', ':root { --region: red; }\n');
+    write('src/css/ntg-styles/index.css', "@import './header.css';\n@import './utilities.css';\n");
+    write('src/css/ntg-styles/header.css', '/* @ntg-order 200 */\n.example { color: blue; }\n');
+    write('src/css/ntg-styles/utilities.css', '/* @ntg-order 100 */\n.example { color: red; }\n/* @ntg-order 300 */\n.example { color: green; }\n');
 
     execFileSync(process.execPath, [vite, 'build', '--config', config], {
       cwd: project,
@@ -77,7 +77,7 @@ test('builds independent CSS and JavaScript entries using their folder names', (
 test('builds a project with only classic JavaScript', () => {
   const project = mkdtempSync(join(tmpdir(), 'ntg-classic-test-'));
   try {
-    const directory = join(project, 'src', 'legacy');
+    const directory = join(project, 'src', 'js', 'legacy');
     mkdirSync(directory, { recursive: true });
     const script = 'var legacyValue = 42;\n';
     writeFileSync(join(directory, 'classic.js'), script);

@@ -7,28 +7,31 @@ const entries = {};
 const classicScripts = new Map();
 const libraryFiles = new Map();
 
-for (const directory of readdirSync('src', { withFileTypes: true })) {
-  if (!directory.isDirectory()) continue;
-
-  for (const extension of ['css', 'js']) {
-    const entry = resolve('src', directory.name, `index.${extension}`);
+for (const extension of ['css', 'js']) {
+  const root = resolve('src', extension);
+  if (!existsSync(root)) continue;
+  for (const directory of readdirSync(root, { withFileTypes: true })) {
+    if (!directory.isDirectory() || directory.name === 'libraries') continue;
+    const entry = join(root, directory.name, `index.${extension}`);
     if (existsSync(entry)) entries[`${extension}/${directory.name}`] = entry;
-  }
-  const classic = resolve('src', directory.name, 'classic.js');
-  const parts = resolve('src', directory.name, 'classic.parts.json');
-  if (existsSync(classic) && existsSync(parts)) {
-    throw new Error(`Both classic.js and classic.parts.json exist in src/${directory.name}`);
-  }
-  if (existsSync(classic) || existsSync(parts)) {
-    if (entries[`js/${directory.name}`]) {
-      throw new Error(`Both index.js and a classic script exist in src/${directory.name}`);
+    if (extension === 'js') {
+      const classic = join(root, directory.name, 'classic.js');
+      const parts = join(root, directory.name, 'classic.parts.json');
+      if (existsSync(classic) && existsSync(parts)) {
+        throw new Error(`Both classic.js and classic.parts.json exist in src/js/${directory.name}`);
+      }
+      if (existsSync(classic) || existsSync(parts)) {
+        if (entries[`js/${directory.name}`]) {
+          throw new Error(`Both index.js and a classic script exist in src/js/${directory.name}`);
+        }
+        classicScripts.set(directory.name, existsSync(classic) ? { classic } : { parts });
+      }
     }
-    classicScripts.set(directory.name, existsSync(classic) ? { classic } : { parts });
   }
 }
 
 for (const extension of ['css', 'js']) {
-  const directory = resolve('src', 'libraries', extension);
+  const directory = resolve('src', extension, 'libraries');
   if (!existsSync(directory)) continue;
   for (const file of readdirSync(directory, { withFileTypes: true })) {
     if (!file.isFile() || !file.name.endsWith(`.${extension}`)) {
@@ -51,7 +54,7 @@ if (Object.keys(entries).length === 0) entries['classic-scripts-entry'] = virtua
 
 export default defineConfig({
   plugins: [
-    orderedCss('src/ntg-styles/index.css'),
+    orderedCss('src/css/ntg-styles/index.css'),
     {
       name: 'classic-scripts',
       resolveId(id) {
@@ -80,7 +83,7 @@ export default defineConfig({
               throw new Error(`Invalid classic script parts: ${entry.parts}`);
             }
             source = Buffer.concat(names.map((file) => {
-              const path = resolve('src', name, file);
+              const path = resolve('src', 'js', name, file);
               this.addWatchFile(path);
               return readFileSync(path);
             }));
@@ -104,7 +107,7 @@ export default defineConfig({
           const cssName = asset.names.find((name) => name.endsWith('.css'));
           if (!cssName) return 'assets/[name]-[hash][extname]';
           const entry = asset.originalFileNames
-            .map((name) => name.replace(/\\/g, '/').match(/(?:^|\/)src\/([^/]+)\/index\.css$/))
+            .map((name) => name.replace(/\\/g, '/').match(/(?:^|\/)src\/css\/([^/]+)\/index\.css$/))
             .find(Boolean);
           return `css/${entry ? `${entry[1]}.css` : basename(cssName)}`;
         },

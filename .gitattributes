@@ -1,8 +1,9 @@
-src/libraries/** -text
-src/global/*.js -text
-src/components/*.js -text
-src/forms_validation/*.js -text
-src/footer-analytics/classic.js -text
+src/css/libraries/** -text
+src/js/libraries/** -text
+src/js/global/*.js -text
+src/js/components/*.js -text
+src/js/forms_validation/*.js -text
+src/js/footer-analytics/classic.js -text
 dist/css/*.css -text
 dist/js/*.js -text
 dist/css/ntg-styles.css text=auto

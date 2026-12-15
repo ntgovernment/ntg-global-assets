@@ -3,14 +3,14 @@
 ## Decisions
 
 - Use Vite to compile the project's styles and JavaScript into `dist/`.
-- Split first-party legacy assets into separate files in named folders under
-  `src/` where ordering and behavior can be preserved. Keep supplied
-  libraries intact together in `src/libraries/`.
+- Organize all source assets under `src/css/` and `src/js/`. Split first-party
+  assets into named subfolders where ordering and behavior can be preserved;
+  keep libraries intact in each type's `libraries/` subfolder.
 - Build first-party assets to files named for their folders. Copy each library
   to its original filename. CSS and JavaScript outputs go directly in
   `dist/css/` and `dist/js/`, without per-library output folders.
-- The legacy `ntgstyles.css` source belongs in `src/ntg-styles/` and builds to
-  `dist/css/ntg-styles.css`.
+- The legacy `ntgstyles.css` source belongs in `src/css/ntg-styles/` and
+  builds to `dist/css/ntg-styles.css`.
 - Consolidate NTG styles into the agreed category filenames while preserving
   the original CSS cascade with build-time ordering markers.
 - Maintain hard-coded legacy styles on `main` and a tokenized variant on `dev`.
@@ -36,8 +36,8 @@
 
 ## Current implementation
 
-- Each asset folder can have an `index.css`, an `index.js`, or both. Vite
-  discovers these entry points when the build starts.
+- CSS and JavaScript asset folders live under their respective source type
+  folders. Vite discovers their entry points when the build starts.
 - The NTG CSS entry lists its category files. The build combines their
   `@ntg-order` sections numerically to preserve the legacy cascade.
 - Other CSS entry files import their split files in the required cascade order.
@@ -48,6 +48,6 @@
   split classic script. The fragments retain the original shared scope and
   may not be valid scripts individually; load only the built output. A folder
   cannot combine this manifest with another JavaScript entry.
-- Files under `src/libraries/css/` and `src/libraries/js/` are emitted
+- Files under `src/css/libraries/` and `src/js/libraries/` are emitted
   unchanged. Their existing URLs and any missing dependencies are not
   automatically rewritten or downloaded.

@@ -19,7 +19,7 @@ test('builds ordered custom styles and a classic carousel initializer', async ()
   assert.deepEqual(positions, [...positions].sort((a, b) => a - b));
 
   const js = output('js/custom.js');
-  assert.equal(js, readFileSync('src/custom/classic.js', 'utf8'));
+  assert.equal(js, readFileSync('src/js/custom/classic.js', 'utf8'));
   let options;
   const $ = (selector) => selector === '.owl-carousel'
     ? { owlCarousel: (value) => { options = value; } }

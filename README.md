@@ -17,7 +17,7 @@ npm run build
 Generated files in `dist/` are tracked. Rebuild and commit the outputs with
 source changes so they match the current branch.
 
-The NTG stylesheet is organized by category in `src/ntg-styles/` and builds to
+The NTG stylesheet is organized by category in `src/css/ntg-styles/` and builds to
 `dist/css/ntg-styles.css`. Its `index.css` lists the category files. A Vite
 plugin combines their `/* @ntg-order N */` sections in numerical order to
 preserve the original cascade; the import order does not determine the cascade.
@@ -25,19 +25,19 @@ Use the Vite build rather than loading the category files or their index
 directly. Keep existing markers in place when editing, and use a unique number
 between neighboring sections when a new cascade position is required.
 
-The supplied inline styles are in `src/custom/` and build to
-`dist/css/custom.css`. Its carousel initialization builds to
+The supplied inline styles are in `src/css/custom/` and build to
+`dist/css/custom.css`. The carousel initialization in `src/js/custom/` builds to
 `dist/js/custom.js` and must be loaded as a classic script after jQuery and
 Owl Carousel. Google Analytics and Monsido remain external and are not
 configured by these assets.
 
-The supplied libraries remain unchanged in `src/libraries/css/` and
-`src/libraries/js/`; the build emits each under its original filename directly
-in `dist/css/` or `dist/js/`. `src/global/`, `src/components/`, and
-`src/forms_validation/` contain ordered fragments of the supplied classic
+The supplied libraries remain unchanged in `src/css/libraries/` and
+`src/js/libraries/`; the build emits each under its original filename directly
+in `dist/css/` or `dist/js/`. `src/js/global/`, `src/js/components/`, and
+`src/js/forms_validation/` contain ordered fragments of the supplied classic
 scripts. The build concatenates each into its original filename without
 wrapping it; do not load the fragments individually. Print styles are split
-under `src/print/`; the regional-colours stylesheet remains separate.
+under `src/css/print/`; the regional-colours stylesheet remains separate.
 
 The supplied files do **not** include Font Awesome Pro webfonts, Owl's
 `owl.video.play.png`, or the second jQuery UI Smoothness stylesheet. The
@@ -61,16 +61,17 @@ timepicker and multidate picker before the project scripts that use them.
 Load the supplied `footer-analytics.js` only when footer event tracking is
 wanted; it does not configure Google Analytics.
 
-For each additional legacy asset, create a named folder under `src/`:
+For each additional legacy asset, create a named folder under the appropriate
+source type:
 
-- Add `index.css` and import its CSS files to build `dist/css/<folder>.css`.
-- Add `index.js` for an ES module or `classic.js` for an unchanged classic
-  script to build `dist/js/<folder>.js`. For a split classic script, use
-  `classic.parts.json` to list its fragments in order instead. Do not mix
-  these JavaScript entry types in the same folder.
+- Under `src/css/`, add `index.css` and import its CSS files to build
+  `dist/css/<folder>.css`.
+- Under `src/js/`, add `index.js` for an ES module or `classic.js` for an
+  unchanged classic script to build `dist/js/<folder>.js`. For a split classic
+  script, use `classic.parts.json` to list its fragments in order instead. Do
+  not mix these JavaScript entry types in the same folder.
 
-An asset folder may contain either entry point or both. JavaScript builds as an
-ES module when using `index.js`; use `classic.js` when legacy scripts need
+JavaScript builds as an ES module when using `index.js`; use `classic.js` when legacy scripts need
 top-level globals and classic script loading.
 Run `npm run dev` to rebuild when existing source files change. Restart the
 watcher after adding or removing an asset folder or entry point.

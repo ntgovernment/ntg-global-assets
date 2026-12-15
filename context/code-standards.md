@@ -9,9 +9,10 @@
   the category files. Do not rely on filename or import order for this asset.
 - Keep third-party libraries and font files intact. Split other supplied assets
   only when their original ordering and behavior can be preserved.
-- Store unchanged libraries in `src/libraries/`. Keep split classic JavaScript
-  in its own asset folder and list the fragments in execution order in
-  `classic.parts.json`; do not execute the fragments individually.
+- Store unchanged libraries in `src/css/libraries/` or `src/js/libraries/`.
+  Keep split classic JavaScript in its own folder under `src/js/` and list the
+  fragments in execution order in `classic.parts.json`; do not execute the
+  fragments individually.
 
 The NTG category files are `accordions.css`, `alerts.css`, `breadcrumbs.css`,
 `decision-tree.css`, `footer.css`, `forms.css`, `header.css`, `images.css`,
