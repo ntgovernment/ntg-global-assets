@@ -1,0 +1,104 @@
+/*
+  Running Squiz Matrix
+  Developed by Squiz - http://www.squiz.net
+  Squiz, Squiz Matrix, MySource, MySource Matrix and Squiz.net are registered Trademarks of Squiz Pty Ltd
+  Page generated: 15 December 2026 11:22:12
+*/
+
+
+/*
+  1. General
+  2. Header
+  3. Homepage banners
+  4. Homepage topic lists
+  5. Homepage news
+  6. Homepage dept. about
+  7. Topic page
+  8. News article
+  9. Main content
+  10. Footer
+  11. Sitewide alert
+  12. Social share icons and feedback
+  13. Page alerts
+  14. Accordion
+  15. 'On this page'
+  16. Side nav
+*/
+
+
+/* 1. General */
+body{
+  -webkit-print-color-adjust: exact;
+}
+
+a::after {
+content: " (" attr(href) ") ";
+}
+
+a.external::after {
+content: " (" attr(href) ") ";
+font-family: var(--type-font-family-default), sans-serif;
+font-size: 1rem;
+padding-left: 0;
+}
+
+a[href^="mailto:"]::after, a[href^="tel:"]::after {
+content: "";
+}
+
+ul, img, tr {
+    page-break-inside: avoid;
+}
+
+/* 2. Header */
+header{
+  height: 80px;
+  background: none;
+}
+header::after{
+  background: none;
+}
+header .container a{
+  text-decoration: none;
+  border: none;
+}
+
+header .navbar{
+  display: block;
+}
+
+header .site-name{
+  color: var(--clr-misc-black);
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1;
+  font-family: var(--type-font-family-default), sans-serif;
+}
+
+/* 2.1 Department header */
+
+.site-notice{
+  display: none;
+}
+
+body.department header{
+  display: none;
+}
+
+.banner-agency{
+  min-height: 20px;
+  height: 30px;
+}
+
+.banner-agency h1, .banner-agency h1 span{
+    display: inline;
+    font-size: 24px;
+    color: var(--clr-misc-black);
+}
+.banner-agency h1 span{
+    margin-right: 10px;
+}
+
+
+
+

@@ -1,0 +1,16 @@
+.home-intro {
+  background-color: color-mix(in srgb, var(--clr-bg-dark) 75%, transparent);
+}
+
+.home-intro p {
+  color: var(--clr-text-inverse);
+}
+
+.home-intro p:last-child {
+  margin-bottom: 0;
+}
+
+.home-intro a,
+.home-intro a:hover {
+  color: var(--clr-text-inverse);
+}

@@ -41,8 +41,10 @@ test('builds separate token, legacy and Bootstrap assets with resolvable tokens'
   const tokenCss = asset('ds-tokens');
   const legacyCss = asset('ntg-styles');
   const bootstrapCss = asset('bootstrap-overrides');
+  const customCss = asset('custom');
+  const printCss = asset('print');
   const references = new Set();
-  for (const css of [legacyCss, bootstrapCss]) {
+  for (const css of [legacyCss, bootstrapCss, customCss, printCss]) {
     postcss.parse(css).walkDecls((decl) => {
       for (const match of decl.value.matchAll(/var\(\s*(--[\w-]+)/g)) {
         references.add(match[1]);
@@ -60,6 +62,10 @@ test('builds separate token, legacy and Bootstrap assets with resolvable tokens'
   assert.doesNotMatch(legacyCss, /--clr-link-default\s*:/);
   assert.match(bootstrapCss, /border-radius:\s*var\(--radii-none\)/);
   assert.match(bootstrapCss, /outline:\s*var\(--outline-focus\)/);
+  assert.match(customCss, /color-mix\(in srgb,\s*var\(--clr-bg-dark\)\s+75%,\s*transparent\)/);
+  assert.match(customCss, /border-color:\s*var\(--clr-text-alt\)/);
+  assert.match(printCss, /color:\s*var\(--clr-misc-black\)/);
+  assert.match(printCss, /font-family:\s*var\(--type-font-family-default\)/);
 });
 
 test('built tokens use the Figma theme without legacy fallback values', async () => {

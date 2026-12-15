@@ -1,0 +1,9 @@
+[
+  "bootstrap.js",
+  "accessibility.js",
+  "database-search.js",
+  "form-helpers.js",
+  "page-helpers.js",
+  "plugins.js",
+  "initialization.js"
+]

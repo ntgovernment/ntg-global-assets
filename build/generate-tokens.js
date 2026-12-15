@@ -3,8 +3,8 @@ import { resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const sourcePath = resolve(root, 'src/ds-tokens/figma.tokens.json');
-const outputPath = resolve(root, 'src/ds-tokens/figma.tokens.css');
+const sourcePath = resolve(root, 'src/css/ds-tokens/figma.tokens.json');
+const outputPath = resolve(root, 'src/css/ds-tokens/figma.tokens.css');
 
 function getPath(source, path) {
   return path.reduce((value, part) => (

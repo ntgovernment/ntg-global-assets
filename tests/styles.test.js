@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 test('imports exactly the agreed NTG stylesheet categories', () => {
   const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-  const styles = join(projectRoot, 'src', 'ntg-styles');
+  const styles = join(projectRoot, 'src', 'css', 'ntg-styles');
   const index = readFileSync(join(styles, 'index.css'), 'utf8');
   const imports = [...index.matchAll(/@import\s+['"]\.\/([^'"]+)['"];/g)]
     .map((match) => match[1]);

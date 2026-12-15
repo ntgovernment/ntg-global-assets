@@ -1,0 +1,6 @@
+@media (max-width: 576px) {
+  .news-controls-buttons {
+    text-align: left !important;
+    padding-top: 1rem;
+  }
+}

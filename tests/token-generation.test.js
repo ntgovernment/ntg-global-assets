@@ -4,11 +4,11 @@ import { test } from 'node:test';
 import postcss from 'postcss';
 import { generateTokens } from '../build/generate-tokens.js';
 
-const source = JSON.parse(readFileSync(new URL('../src/ds-tokens/figma.tokens.json', import.meta.url), 'utf8'));
+const source = JSON.parse(readFileSync(new URL('../src/css/ds-tokens/figma.tokens.json', import.meta.url), 'utf8'));
 
 test('tracked token stylesheet is reproducible from the Figma export', () => {
   const generated = generateTokens(source);
-  const tracked = readFileSync(new URL('../src/ds-tokens/figma.tokens.css', import.meta.url), 'utf8');
+  const tracked = readFileSync(new URL('../src/css/ds-tokens/figma.tokens.css', import.meta.url), 'utf8');
   assert.equal(generated, tracked.replace(/\r\n/g, '\n'));
   assert.equal(generateTokens(source), generated);
 });

@@ -1,1 +1,16 @@
-src/ds-tokens/figma.tokens.json -text
+src/css/ds-tokens/figma.tokens.json -text
+src/css/libraries/** -text
+src/js/libraries/** -text
+src/js/global/*.js -text
+src/js/components/*.js -text
+src/js/forms_validation/*.js -text
+src/js/footer-analytics/classic.js -text
+dist/css/*.css -text
+dist/js/*.js -text
+dist/css/bootstrap-overrides.css text eol=lf
+dist/css/ds-tokens.css text eol=lf
+dist/css/ntg-styles.css text=auto
+dist/css/custom.css text=auto
+dist/css/print.css text=auto
+dist/css/region-colors.tokens.css text=auto
+dist/js/custom.js text=auto
