@@ -41,6 +41,8 @@
 - The NTG CSS entry lists its category files. The build combines their
   `@ntg-order` sections numerically to preserve the legacy cascade.
 - Other CSS entry files import their split files in the required cascade order.
+- The print stylesheet includes water-resource report image and Power BI iframe
+  visibility rules, scoped to `.content__main`.
 - `index.js` entries build as ES modules. A `classic.js` entry is emitted
   unchanged as a classic script, preserving its top-level globals; a folder
   cannot contain both types of JavaScript entry.

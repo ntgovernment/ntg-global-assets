@@ -31,4 +31,32 @@ test('tracked dist matches the current branch build', async () => {
       assert.deepEqual(actual, generated, file);
     }
   }
+
+  const printCss = String(expected.get('css/print.css'));
+  const rules = [
+    ['.content__main img[src*="state-of-the-water-resource-reports/"]', [
+      'display: block !important', 'visibility: visible !important',
+      'max-width: 100% !important', 'height: auto !important',
+      'object-fit: contain !important', 'break-inside: avoid',
+      'page-break-inside: avoid', 'float: none !important', 'margin: 10px 0 !important',
+    ]],
+    ['.content__main .ntg-accordion:has(iframe[src*="app.fabric.microsoft.com"]) .accordion-collapse', [
+      'display: block !important', 'visibility: visible !important',
+      'height: auto !important', 'overflow: visible !important',
+    ]],
+    ['.content__main iframe[src*="app.fabric.microsoft.com"]', [
+      'display: block !important', 'visibility: visible !important',
+      'width: 100% !important', 'max-width: 100% !important',
+      'height: 400px !important', 'border: 0 !important', 'margin: 15px 0 !important',
+      'break-inside: avoid', 'page-break-inside: avoid',
+    ]],
+  ];
+  for (const [selector, declarations] of rules) {
+    const start = printCss.indexOf(`${selector} {`);
+    assert.notEqual(start, -1, `Missing print selector: ${selector}`);
+    const block = printCss.slice(start + selector.length, printCss.indexOf('}', start));
+    for (const declaration of declarations) {
+      assert.ok(block.includes(`${declaration};`), `Missing ${declaration} in ${selector}`);
+    }
+  }
 });

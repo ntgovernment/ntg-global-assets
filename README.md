@@ -38,6 +38,8 @@ in `dist/css/` or `dist/js/`. `src/js/global/`, `src/js/components/`, and
 scripts. The build concatenates each into its original filename without
 wrapping it; do not load the fragments individually. Print styles are split
 under `src/css/print/`; the regional-colours stylesheet remains separate.
+The print stylesheet includes scoped rules for water-resource report images
+and Power BI dashboard accordions.
 
 The supplied files do **not** include Font Awesome Pro webfonts, Owl's
 `owl.video.play.png`, or the second jQuery UI Smoothness stylesheet. The
