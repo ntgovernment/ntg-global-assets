@@ -54,6 +54,8 @@
 - The NTG CSS entry lists its category files. The build combines their
   `@ntg-order` sections numerically to preserve the legacy cascade.
 - Other CSS entry files import their split files in the required cascade order.
+- The print stylesheet includes water-resource report image and Power BI iframe
+  visibility rules, scoped to `.content__main`.
 - On `dev`, `src/css/ds-tokens/` and `src/css/bootstrap-overrides/` build to
   separately named stylesheets. `src/css/ds-tokens/figma.tokens.json` is the sole token
   source: the supplied draft Figma export, with SHA-256
