@@ -104,6 +104,9 @@ test('builds separate token, legacy and Bootstrap assets with resolvable tokens'
       background: `var(${token})`,
     });
   }
+  assertRule(legacyCss, 'form.search .input-group-append button', {
+    'border-radius': 'var(--radii-none)',
+  });
   assertRule(legacyCss, 'form.search .input-group > .form-control:not(:focus)', {
     border: '0',
   });

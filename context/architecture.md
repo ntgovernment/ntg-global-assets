@@ -41,6 +41,7 @@
   Preserve the homepage search button's separate transparent styling.
 - The primary search field has no border in its default state; retain a visible
   focus indicator.
+- Search buttons have square corners.
 - Keep search controls at their previous sizing without the explicit 50px
   search-specific heights.
 - Leave footer, in-page alert, back-to-top and quick-exit colours unchanged
