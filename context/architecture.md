@@ -39,7 +39,8 @@
   backgrounds and borders.
 - Use primary action, hover and pressed colours for standard search buttons.
   Preserve the homepage search button's separate transparent styling.
-- Set search button height to 50px on `dev`.
+- Keep search controls at their previous sizing without the explicit 50px
+  search-specific heights.
 - Leave footer, in-page alert, back-to-top and quick-exit colours unchanged
   until the missing design details or component source are supplied.
 - Track generated `dist/` files in Git. Each branch keeps only its own build
@@ -66,7 +67,6 @@
 - Other CSS entry files import their split files in the required cascade order.
 - The print stylesheet includes water-resource report image and Power BI iframe
   visibility rules, scoped to `.content__main`.
-- Search input-group controls match the 50px search button height.
 - On `dev`, `src/css/ds-tokens/` and `src/css/bootstrap-overrides/` build to
   separately named stylesheets. `src/css/ds-tokens/figma.tokens.json` is the sole token
   source: the latest supplied Figma export, with SHA-256
