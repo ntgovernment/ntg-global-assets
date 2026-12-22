@@ -57,3 +57,15 @@ textarea.form-control {
   outline: var(--outline-focus);
   box-shadow: none;
 }
+
+.btn-secondary:not(:disabled):not(.disabled):hover {
+  background-color: var(--clr-action-secondary-hover);
+  border-color: var(--clr-action-secondary-hover);
+}
+
+.btn-secondary:not(:disabled):not(.disabled).active,
+.btn-secondary:not(:disabled):not(.disabled):active,
+.show > .btn-secondary.dropdown-toggle {
+  background-color: var(--clr-action-secondary-pressed);
+  border-color: var(--clr-action-secondary-pressed);
+}

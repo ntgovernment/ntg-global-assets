@@ -30,6 +30,8 @@ The separate Bootstrap overrides build to
 `dist/css/bootstrap-overrides.css`. Load the site's Bootstrap stylesheet first,
 then `ds-tokens.css`, `ntg-styles.css`, and `bootstrap-overrides.css`.
 Builds use checked-in token files and need no token download.
+On `dev`, active pagination, secondary button states and standard search-button
+states use design colours. Homepage search retains its transparent styling.
 
 `figma.tokens.json` is the supplied Figma export and the sole source of
 the token stylesheet. It generates every token in the Figma NTG theme, plus

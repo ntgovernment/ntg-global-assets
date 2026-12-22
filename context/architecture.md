@@ -33,6 +33,14 @@
   token. General component spacing is outside this conversion.
 - Bootstrap overrides are a separate asset, following the reference's
   square-corner, form-control and focus treatments.
+- On `dev`, use the accent background for both general and search active
+  pagination, with the default link colour for active search-page text.
+  Use secondary action hover and pressed colours for secondary button
+  backgrounds and borders.
+- Use primary action, hover and pressed colours for standard search buttons.
+  Preserve the homepage search button's separate transparent styling.
+- Leave footer, in-page alert, back-to-top and quick-exit colours unchanged
+  until the missing design details or component source are supplied.
 - Track generated `dist/` files in Git. Each branch keeps only its own build
   outputs: legacy assets on `main`, and tokenized assets on `dev`.
 - Load Bootstrap first, followed by `ds-tokens.css`, `ntg-styles.css` and

@@ -30,6 +30,27 @@ function assertResolvable(name, tokens, active = new Set()) {
   }
 }
 
+function assertRule(css, selector, declarations) {
+  let matched = false;
+  postcss.parse(css).walkRules((rule) => {
+    if (!rule.selectors.includes(selector)) return;
+    for (const [property, value] of Object.entries(declarations)) {
+      assert.ok(rule.nodes.some((node) => node.type === 'decl'
+        && node.prop === property && node.value === value),
+        `Missing ${property}: ${value} in ${selector}`);
+    }
+    matched = true;
+  });
+  assert.ok(matched, `Missing selector ${selector}`);
+}
+
+function assertRuleBefore(css, earlier, later) {
+  const rules = postcss.parse(css).nodes.filter((node) => node.type === 'rule');
+  const index = (selector) => rules.findIndex((rule) => rule.selectors.includes(selector));
+  assert.ok(index(earlier) !== -1 && index(later) > index(earlier),
+    `Expected ${earlier} before ${later}`);
+}
+
 test('builds separate token, legacy and Bootstrap assets with resolvable tokens', async () => {
   const result = await build({ build: { write: false } });
   const outputs = (Array.isArray(result) ? result : [result]).flatMap((bundle) => bundle.output);
@@ -66,6 +87,44 @@ test('builds separate token, legacy and Bootstrap assets with resolvable tokens'
   assert.match(customCss, /border-color:\s*var\(--clr-text-alt\)/);
   assert.match(printCss, /color:\s*var\(--clr-misc-black\)/);
   assert.match(printCss, /font-family:\s*var\(--type-font-family-default\)/);
+
+  assertRule(legacyCss, 'nav .pagination li.page-item.active a.page-link', {
+    background: 'var(--clr-bg-accent)', color: 'var(--clr-link-default)',
+  });
+  assertRule(legacyCss, '.search-wrapper .pagination li.page-item.active a.page-link', {
+    background: 'var(--clr-bg-accent)',
+  });
+  assertRule(legacyCss, '.search-wrapper .pagination li.page-item.active a', {
+    color: 'var(--clr-link-default)',
+  });
+  for (const [state, token] of [
+    ['', '--clr-action-pirmary'], [':hover', '--clr-action-hover'], [':active', '--clr-action-pressed'],
+  ]) {
+    assertRule(legacyCss, `form.search .input-group-append button${state}`, {
+      background: `var(${token})`,
+    });
+  }
+  for (const state of [':hover', ':active']) {
+    assertRule(legacyCss, `.banner-search-home .form-inline .input-group button${state}`, {
+      background: 'none',
+    });
+  }
+  for (const [selector, token] of [
+    ['.btn-secondary:not(:disabled):not(.disabled):hover', '--clr-action-secondary-hover'],
+    ['.btn-secondary:not(:disabled):not(.disabled):active', '--clr-action-secondary-pressed'],
+    ['.btn-secondary:not(:disabled):not(.disabled).active', '--clr-action-secondary-pressed'],
+    ['.show > .btn-secondary.dropdown-toggle', '--clr-action-secondary-pressed'],
+  ]) {
+    assertRule(bootstrapCss, selector, {
+      'background-color': `var(${token})`, 'border-color': `var(${token})`,
+    });
+  }
+  assertRuleBefore(legacyCss, 'form.search .input-group-append button:hover',
+    'form.search .input-group-append button:active');
+  assertRuleBefore(bootstrapCss, '.btn-secondary:not(:disabled):not(.disabled):hover',
+    '.btn-secondary:not(:disabled):not(.disabled):active');
+  assertRuleBefore(bootstrapCss, '.btn:focus',
+    '.btn-secondary:not(:disabled):not(.disabled):hover');
 });
 
 test('built tokens use the Figma theme without legacy fallback values', async () => {

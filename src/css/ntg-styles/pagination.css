@@ -31,7 +31,7 @@ nav .pagination li:before {
 
 nav .pagination li.page-item.active a.page-link {
   border-color: var(--clr-link-default);
-  background: var(--clr-bg-shade);
+  background: var(--clr-bg-accent);
   color: var(--clr-link-default);
 }
 
@@ -45,7 +45,7 @@ nav .pagination li.page-item.active a.page-link {
     color: var(--clr-link-default);
 }
 .search-wrapper .pagination li.page-item.active a {
-    color: var(--clr-text-inverse);
+    color: var(--clr-link-default);
 }
 .search-wrapper .pagination li.page-item:before {
   content: '';
@@ -55,7 +55,7 @@ nav .pagination li.page-item.active a.page-link {
     padding-bottom: 0.5rem;
 }
 .search-wrapper .pagination li.page-item.active a.page-link {
-    background: var(--clr-action-pirmary);
+    background: var(--clr-bg-accent);
     border-color: var(--clr-border-strong-01);
 }
 

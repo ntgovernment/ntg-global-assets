@@ -17,9 +17,7 @@ form.search .form-control {
   /*min-width: 250px;*/
 }
 form.search .input-group-append button {
-  background-image: -webkit-linear-gradient(var(--clr-action-hover) 0%, var(--clr-action-pressed) 100%);
-  background-image: -o-linear-gradient(var(--clr-action-hover) 0%, var(--clr-action-pressed) 100%);
-  background-image: linear-gradient(var(--clr-action-hover) 0%, var(--clr-action-pressed) 100%);
+  background: var(--clr-action-pirmary);
   padding-left: 20px;
   padding-right: 20px;
   border-radius: 0 .25rem 0.25rem 0;
@@ -31,9 +29,10 @@ form.search .input-group-append button::before {
   color: var(--clr-text-inverse);
 }
 form.search .input-group-append button:hover {
-  background-image: -webkit-linear-gradient(bottom, var(--clr-bg-dark-alt) 1%, var(--clr-text-alt) 100%);
-  background-image: -o-linear-gradient(bottom, var(--clr-bg-dark-alt) 1%, var(--clr-text-alt) 100%);
-  background-image: linear-gradient(to top, var(--clr-bg-dark-alt) 1%, var(--clr-text-alt) 100%);
+  background: var(--clr-action-hover);
+}
+form.search .input-group-append button:active {
+  background: var(--clr-action-pressed);
 }
 
 .page .banner-search .input-group {
@@ -121,7 +120,8 @@ form.search .input-group-append button:hover {
   color: var(--clr-text-default);
 }
 
-.banner-search-home .form-inline .input-group button:hover {
+.banner-search-home .form-inline .input-group button:hover,
+.banner-search-home .form-inline .input-group button:active {
   background: none;
 }
 
