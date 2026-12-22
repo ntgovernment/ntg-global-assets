@@ -42,6 +42,8 @@
 - The primary search field has no border in its default state; retain a visible
   focus indicator.
 - Search buttons have square corners.
+- News article titles and metadata use the supplied card's teal and dark text
+  treatments; article buttons use the primary default action colour.
 - Keep search controls at their previous sizing without the explicit 50px
   search-specific heights.
 - Leave footer, in-page alert, back-to-top and quick-exit colours unchanged
@@ -70,6 +72,8 @@
 - Other CSS entry files import their split files in the required cascade order.
 - The print stylesheet includes water-resource report image and Power BI iframe
   visibility rules, scoped to `.content__main`.
+- News article titles use the current link token as the closest available
+  match to the supplied card's teal; metadata uses the default text token.
 - On `dev`, `src/css/ds-tokens/` and `src/css/bootstrap-overrides/` build to
   separately named stylesheets. `src/css/ds-tokens/figma.tokens.json` is the sole token
   source: the latest supplied Figma export, with SHA-256

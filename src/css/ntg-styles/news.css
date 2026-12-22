@@ -20,7 +20,7 @@
   margin-bottom: 10px;
 }
 .news .btn-article {
-  background-color: var(--clr-status-info);
+  background-color: var(--clr-action-pirmary);
   color: var(--clr-text-inverse);
   border-width: unset;
 }
@@ -39,8 +39,11 @@
   color: var(--clr-text-inverse);
   border-width: unset;
 }
-.news .article h3 a, .news .article .meta {
-  color: var(--clr-status-info);
+.news .article h3 a {
+  color: var(--clr-link-default);
+}
+.news .article .meta {
+  color: var(--clr-text-default);
 }
 .news .initiative h3 a, .news .initiative .meta {
   color: var(--clr-link-visited);

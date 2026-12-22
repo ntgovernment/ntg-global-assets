@@ -97,6 +97,9 @@ test('builds separate token, legacy and Bootstrap assets with resolvable tokens'
   assertRule(legacyCss, '.search-wrapper .pagination li.page-item.active a', {
     color: 'var(--clr-link-default)',
   });
+  assertRule(legacyCss, '.news .article h3 a', { color: 'var(--clr-link-default)' });
+  assertRule(legacyCss, '.news .article .meta', { color: 'var(--clr-text-default)' });
+  assertRule(legacyCss, '.news .btn-article', { 'background-color': 'var(--clr-action-pirmary)' });
   for (const [state, token] of [
     ['', '--clr-action-pirmary'], [':hover', '--clr-action-hover'], [':active', '--clr-action-pressed'],
   ]) {

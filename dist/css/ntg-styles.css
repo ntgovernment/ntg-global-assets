@@ -418,7 +418,7 @@ header #navbarCollapse li a {
   margin-bottom: 10px;
 }
 .news .btn-article {
-  background-color: var(--clr-status-info);
+  background-color: var(--clr-action-pirmary);
   color: var(--clr-text-inverse);
   border-width: unset;
 }
@@ -437,8 +437,11 @@ header #navbarCollapse li a {
   color: var(--clr-text-inverse);
   border-width: unset;
 }
-.news .article h3 a, .news .article .meta {
-  color: var(--clr-status-info);
+.news .article h3 a {
+  color: var(--clr-link-default);
+}
+.news .article .meta {
+  color: var(--clr-text-default);
 }
 .news .initiative h3 a, .news .initiative .meta {
   color: var(--clr-link-visited);
@@ -3422,9 +3425,11 @@ Toolkit
   display: block;
 }
 
-.news .article h3 a, .news .article .meta {
-  /*color: #527AA1;*/
-  color: var(--clr-status-info);
+.news .article h3 a {
+  color: var(--clr-link-default);
+}
+.news .article .meta {
+  color: var(--clr-text-default);
 }
 .news .event h3 a, .news .event .meta {
   color: var(--clr-link-visited);
@@ -3437,8 +3442,7 @@ Toolkit
 }
 
 .news .btn-article {
-  /*background-color: #527AA1;*/
-  background-color: var(--clr-status-info);
+  background-color: var(--clr-action-pirmary);
   color: var(--clr-text-inverse);
   border-width: unset;
 }
