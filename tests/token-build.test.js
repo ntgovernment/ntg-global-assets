@@ -104,6 +104,9 @@ test('builds separate token, legacy and Bootstrap assets with resolvable tokens'
       background: `var(${token})`,
     });
   }
+  assertRule(legacyCss, 'form.search .input-group > .form-control:not(:focus)', {
+    border: '0',
+  });
   for (const state of [':hover', ':active']) {
     assertRule(legacyCss, `.banner-search-home .form-inline .input-group button${state}`, {
       background: 'none',

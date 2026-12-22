@@ -39,6 +39,8 @@
   backgrounds and borders.
 - Use primary action, hover and pressed colours for standard search buttons.
   Preserve the homepage search button's separate transparent styling.
+- The primary search field has no border in its default state; retain a visible
+  focus indicator.
 - Keep search controls at their previous sizing without the explicit 50px
   search-specific heights.
 - Leave footer, in-page alert, back-to-top and quick-exit colours unchanged

@@ -16,6 +16,9 @@ form.search .form-control {
   min-width: 220px;
   /*min-width: 250px;*/
 }
+form.search .input-group > .form-control:not(:focus) {
+  border: 0;
+}
 form.search .input-group-append button {
   background: var(--clr-action-pirmary);
   padding-left: 20px;
