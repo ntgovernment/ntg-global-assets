@@ -76,12 +76,14 @@ test('built tokens use the Figma theme without legacy fallback values', async ()
   for (const [width, h1, h2] of [[767, '32px', '28px'], [768, '40px', '32px'], [1024, '40px', '32px']]) {
     const tokens = rootTokens(String(output.source), width);
     assert.equal(tokens.get('--clr-action-pirmary'), '#d6410aff');
-    assert.equal(tokens.get('--clr-link-default'), '#1f6568ff');
-    assert.equal(tokens.get('--clr-focus-focus'), '#e0e86eff');
-    assert.equal(tokens.get('--outline-focus'), '4px solid #e0e86eff');
+    assert.equal(tokens.get('--clr-link-default'), '#174c4eff');
+    assert.equal(tokens.get('--clr-focus-focus'), '#d1dd26ff');
+    assert.equal(tokens.get('--outline-focus'), '4px solid #d1dd26ff');
+    assert.equal(tokens.get('--clr-misc-backdrop'), '#000000ff');
+    assert.equal(tokens.get('--clr-misc-transparent'), '#000000ff');
     assert.equal(tokens.get('--type-h1-size'), h1);
     assert.equal(tokens.get('--type-h2-size'), h2);
-    assert.equal(tokens.get('--clr-action-secondary-hover'), '#1f6568ff');
+    assert.equal(tokens.get('--clr-action-secondary-hover'), '#174c4eff');
     assert.equal(tokens.get('--type-mobile-h1-size'), '32px');
     assert.equal(tokens.get('--type-desktop-h1-size'), '40px');
     assert.equal(tokens.has('--content-max-width-lg'), false);

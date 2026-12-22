@@ -719,7 +719,7 @@
         "value": {
           "shadowType": "dropShadow",
           "radius": 0,
-          "color": "#e0e86eff",
+          "color": "#d1dd26ff",
           "offsetX": 0,
           "offsetY": 0,
           "spread": 4
@@ -740,709 +740,6 @@
     }
   },
   "primitives": {
-    "ntg": {
-      "blue": {
-        "01": {
-          "type": "color",
-          "value": "#b4b4caff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#44447aff",
-          "blendMode": "normal"
-        },
-        "03-d": {
-          "type": "color",
-          "value": "#1f1f5fff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#0f0f2fff",
-          "blendMode": "normal"
-        }
-      },
-      "orange": {
-        "01": {
-          "type": "color",
-          "value": "#f6c5acff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#ec8c58ff",
-          "blendMode": "normal"
-        },
-        "03": {
-          "type": "color",
-          "value": "#e35205ff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#712902ff",
-          "blendMode": "normal"
-        }
-      },
-      "ochre": {
-        "01": {
-          "type": "color",
-          "value": "#cda5a0ff",
-          "blendMode": "normal"
-        },
-        "02-d": {
-          "type": "color",
-          "value": "#c33826ff",
-          "blendMode": "normal"
-        },
-        "03": {
-          "type": "color",
-          "value": "#a22f20ff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#611c13ff",
-          "blendMode": "normal"
-        }
-      },
-      "coral": {
-        "01": {
-          "type": "color",
-          "value": "#ebc5cbff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#cc6d7cff",
-          "blendMode": "normal"
-        },
-        "03-d": {
-          "type": "color",
-          "value": "#c25062ff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#411b21ff",
-          "blendMode": "normal"
-        }
-      },
-      "sky-blue": {
-        "01": {
-          "type": "color",
-          "value": "#b0d3eaff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#61a8d5ff",
-          "blendMode": "normal"
-        },
-        "03-d": {
-          "type": "color",
-          "value": "#127cc0ff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#093e60ff",
-          "blendMode": "normal"
-        }
-      },
-      "teal": {
-        "01": {
-          "type": "color",
-          "value": "#aad4daff",
-          "blendMode": "normal"
-        },
-        "02-d": {
-          "type": "color",
-          "value": "#007e91ff",
-          "blendMode": "normal"
-        },
-        "03": {
-          "type": "color",
-          "value": "#003f48ff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#002a30ff",
-          "blendMode": "normal"
-        }
-      },
-      "rubine-red": {
-        "01": {
-          "type": "color",
-          "value": "#ddaac1ff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#ba5582ff",
-          "blendMode": "normal"
-        },
-        "03-d": {
-          "type": "color",
-          "value": "#980044ff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#330017ff",
-          "blendMode": "normal"
-        }
-      },
-      "bottle-green": {
-        "01": {
-          "type": "color",
-          "value": "#aacdd1ff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#559ba3ff",
-          "blendMode": "normal"
-        },
-        "03-d": {
-          "type": "color",
-          "value": "#006975ff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#00343aff",
-          "blendMode": "normal"
-        }
-      },
-      "info": {
-        "02": {
-          "type": "color",
-          "value": "#60a8d5ff",
-          "blendMode": "normal"
-        },
-        "03-d": {
-          "type": "color",
-          "value": "#107cc0ff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#083e60ff",
-          "blendMode": "normal"
-        },
-        "01": {
-          "type": "color",
-          "value": "#e4f0f8ff",
-          "blendMode": "normal"
-        }
-      },
-      "success": {
-        "01": {
-          "type": "color",
-          "value": "#cfe4cfff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#88bc88ff",
-          "blendMode": "normal"
-        },
-        "03-d": {
-          "type": "color",
-          "value": "#107810ff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#083c08ff",
-          "blendMode": "normal"
-        }
-      },
-      "warning": {
-        "01": {
-          "type": "color",
-          "value": "#fbece7ff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#e4805cff",
-          "blendMode": "normal"
-        },
-        "03-d": {
-          "type": "color",
-          "value": "#d6410aff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#6b2105ff",
-          "blendMode": "normal"
-        }
-      },
-      "danger": {
-        "01": {
-          "type": "color",
-          "value": "#f7e7ebff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#d3879bff",
-          "blendMode": "normal"
-        },
-        "03-d": {
-          "type": "color",
-          "value": "#a60f37ff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#53081cff",
-          "blendMode": "normal"
-        }
-      }
-    },
-    "newntg": {
-      "neutral": {
-        "01": {
-          "type": "color",
-          "value": "#f5f5f7ff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#e7e7eaff",
-          "blendMode": "normal"
-        },
-        "03": {
-          "type": "color",
-          "value": "#d3d3d7ff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#b8b8beff",
-          "blendMode": "normal"
-        },
-        "05": {
-          "type": "color",
-          "value": "#9d9da7ff",
-          "blendMode": "normal"
-        },
-        "06": {
-          "type": "color",
-          "value": "#848491ff",
-          "blendMode": "normal"
-        },
-        "07": {
-          "type": "color",
-          "value": "#666774ff",
-          "blendMode": "normal"
-        },
-        "08": {
-          "type": "color",
-          "value": "#3a3b47ff",
-          "blendMode": "normal"
-        },
-        "09": {
-          "type": "color",
-          "value": "#1f1e27ff",
-          "blendMode": "normal"
-        },
-        "white": {
-          "type": "color",
-          "value": "#ffffffff",
-          "blendMode": "normal"
-        },
-        "black": {
-          "type": "color",
-          "value": "#000000ff",
-          "blendMode": "normal"
-        }
-      },
-      "orange": {
-        "01": {
-          "type": "color",
-          "value": "#fcccbbff",
-          "blendMode": "normal"
-        },
-        "03": {
-          "type": "color",
-          "value": "#ab3b12ff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#d6410aff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#75290cff",
-          "blendMode": "normal"
-        }
-      },
-      "sand": {
-        "01": {
-          "type": "color",
-          "value": "#f2f4f1ff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#e6e9e2ff",
-          "blendMode": "normal"
-        },
-        "03-d": {
-          "type": "color",
-          "value": "#d9ded4ff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#91948dff",
-          "blendMode": "normal"
-        }
-      },
-      "blue": {
-        "01": {
-          "type": "color",
-          "value": "#aabbc5ff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#55768bff",
-          "blendMode": "normal"
-        },
-        "03-d": {
-          "type": "color",
-          "value": "#003251ff",
-          "blendMode": "normal"
-        },
-        "01-4": {
-          "type": "color",
-          "value": "#002136ff",
-          "blendMode": "normal"
-        }
-      },
-      "coastline": {
-        "01": {
-          "type": "color",
-          "value": "#d5eaebff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#96cbcdff",
-          "blendMode": "normal"
-        },
-        "03-d": {
-          "type": "color",
-          "value": "#1f6568ff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#0f3234ff",
-          "blendMode": "normal"
-        }
-      },
-      "olive": {
-        "01": {
-          "type": "color",
-          "value": "#c7cebaff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#8e9d75ff",
-          "blendMode": "normal"
-        },
-        "03-d": {
-          "type": "color",
-          "value": "#566c30ff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#394820ff",
-          "blendMode": "normal"
-        }
-      },
-      "purple": {
-        "01": {
-          "type": "color",
-          "value": "#c6b7c6ff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#8e708eff",
-          "blendMode": "normal"
-        },
-        "03-d": {
-          "type": "color",
-          "value": "#552855ff",
-          "blendMode": "normal"
-        },
-        "04": {
-          "type": "color",
-          "value": "#391b39ff",
-          "blendMode": "normal"
-        }
-      },
-      "status": {
-        "info": {
-          "03-d": {
-            "type": "color",
-            "value": "#107cc0ff",
-            "blendMode": "normal"
-          },
-          "04": {
-            "type": "color",
-            "value": "#052940ff",
-            "blendMode": "normal"
-          },
-          "02": {
-            "type": "color",
-            "value": "#60a8d5ff",
-            "blendMode": "normal"
-          },
-          "01": {
-            "type": "color",
-            "value": "#e4f0f8ff",
-            "blendMode": "normal"
-          }
-        },
-        "success": {
-          "04": {
-            "type": "color",
-            "value": "#083c08ff",
-            "blendMode": "normal"
-          },
-          "03-d": {
-            "type": "color",
-            "value": "#107810ff",
-            "blendMode": "normal"
-          },
-          "02": {
-            "type": "color",
-            "value": "#88bc88ff",
-            "blendMode": "normal"
-          },
-          "01": {
-            "type": "color",
-            "value": "#cfe4cfff",
-            "blendMode": "normal"
-          }
-        },
-        "warning": {
-          "04": {
-            "type": "color",
-            "value": "#471603ff",
-            "blendMode": "normal"
-          },
-          "03-d": {
-            "type": "color",
-            "value": "#d6410aff",
-            "blendMode": "normal"
-          },
-          "02": {
-            "type": "color",
-            "value": "#e4805cff",
-            "blendMode": "normal"
-          },
-          "01": {
-            "type": "color",
-            "value": "#fbece7ff",
-            "blendMode": "normal"
-          }
-        },
-        "danger": {
-          "04": {
-            "type": "color",
-            "value": "#53081cff",
-            "blendMode": "normal"
-          },
-          "03-d": {
-            "type": "color",
-            "value": "#a60f37ff",
-            "blendMode": "normal"
-          },
-          "02": {
-            "type": "color",
-            "value": "#d3879bff",
-            "blendMode": "normal"
-          },
-          "01": {
-            "type": "color",
-            "value": "#f7e7ebff",
-            "blendMode": "normal"
-          }
-        }
-      },
-      "charcoal": {
-        "04": {
-          "type": "color",
-          "value": "#292b33ff",
-          "blendMode": "normal"
-        },
-        "03": {
-          "type": "color",
-          "value": "#343741ff",
-          "blendMode": "normal"
-        },
-        "01": {
-          "type": "color",
-          "value": "#dddee0ff",
-          "blendMode": "normal"
-        },
-        "02": {
-          "type": "color",
-          "value": "#4d5260ff",
-          "blendMode": "normal"
-        }
-      },
-      "regions": {
-        "darwin": {
-          "01": {
-            "type": "color",
-            "value": "#e4f1d9ff",
-            "blendMode": "normal"
-          },
-          "02": {
-            "type": "color",
-            "value": "#bbdda1ff",
-            "blendMode": "normal"
-          },
-          "03-d": {
-            "type": "color",
-            "value": "#76ba43ff",
-            "blendMode": "normal"
-          },
-          "04": {
-            "type": "color",
-            "value": "#4f7c2dff",
-            "blendMode": "normal"
-          }
-        },
-        "top-end": {
-          "01": {
-            "type": "color",
-            "value": "#ccebf3ff",
-            "blendMode": "normal"
-          },
-          "02": {
-            "type": "color",
-            "value": "#80cee0ff",
-            "blendMode": "normal"
-          },
-          "03-d": {
-            "type": "color",
-            "value": "#009dc1ff",
-            "blendMode": "normal"
-          },
-          "04": {
-            "type": "color",
-            "value": "#006981ff",
-            "blendMode": "normal"
-          }
-        },
-        "east-arnhem": {
-          "01": {
-            "type": "color",
-            "value": "#f6f8d4ff",
-            "blendMode": "normal"
-          },
-          "02": {
-            "type": "color",
-            "value": "#e0e86eff",
-            "blendMode": "normal"
-          },
-          "03-d": {
-            "type": "color",
-            "value": "#aeb820ff",
-            "blendMode": "normal"
-          },
-          "04": {
-            "type": "color",
-            "value": "#464a0dff",
-            "blendMode": "normal"
-          }
-        },
-        "big-rivers": {
-          "01": {
-            "type": "color",
-            "value": "#fef0d0ff",
-            "blendMode": "normal"
-          },
-          "02": {
-            "type": "color",
-            "value": "#feda8aff",
-            "blendMode": "normal"
-          },
-          "03-d": {
-            "type": "color",
-            "value": "#fcb414ff",
-            "blendMode": "normal"
-          },
-          "04": {
-            "type": "color",
-            "value": "#a8780dff",
-            "blendMode": "normal"
-          }
-        },
-        "barkly": {
-          "01": {
-            "type": "color",
-            "value": "#fcded3ff",
-            "blendMode": "normal"
-          },
-          "02": {
-            "type": "color",
-            "value": "#f8ad92ff",
-            "blendMode": "normal"
-          },
-          "03-d": {
-            "type": "color",
-            "value": "#f05a24ff",
-            "blendMode": "normal"
-          },
-          "04": {
-            "type": "color",
-            "value": "#a03c18ff",
-            "blendMode": "normal"
-          }
-        },
-        "central-aus": {
-          "01": {
-            "type": "color",
-            "value": "#fbd0dcff",
-            "blendMode": "normal"
-          },
-          "01-2": {
-            "type": "color",
-            "value": "#f68ba7ff",
-            "blendMode": "normal"
-          },
-          "01-3": {
-            "type": "color",
-            "value": "#ed164eff",
-            "blendMode": "normal"
-          },
-          "01-4": {
-            "type": "color",
-            "value": "#9e0f34ff",
-            "blendMode": "normal"
-          }
-        }
-      }
-    },
     "central": {
       "blue": {
         "02": {
@@ -1672,6 +969,443 @@
       "type": "string",
       "value": "Link sample text"
     },
+    "ntg": {
+      "territory": {
+        "01": {
+          "type": "color",
+          "value": "#fcccbbff",
+          "blendMode": "normal"
+        },
+        "03": {
+          "type": "color",
+          "value": "#ab3b12ff",
+          "blendMode": "normal"
+        },
+        "02": {
+          "type": "color",
+          "value": "#d6410aff",
+          "blendMode": "normal"
+        },
+        "04": {
+          "type": "color",
+          "value": "#75290cff",
+          "blendMode": "normal"
+        }
+      },
+      "sand": {
+        "01": {
+          "type": "color",
+          "value": "#f2f4f1ff",
+          "blendMode": "normal"
+        },
+        "02": {
+          "type": "color",
+          "value": "#e6e9e2ff",
+          "blendMode": "normal"
+        },
+        "03-d": {
+          "type": "color",
+          "value": "#d9ded4ff",
+          "blendMode": "normal"
+        },
+        "04": {
+          "type": "color",
+          "value": "#91948dff",
+          "blendMode": "normal"
+        }
+      },
+      "monsoon": {
+        "01": {
+          "type": "color",
+          "value": "#aabbc5ff",
+          "blendMode": "normal"
+        },
+        "02": {
+          "type": "color",
+          "value": "#55768bff",
+          "blendMode": "normal"
+        },
+        "03": {
+          "type": "color",
+          "value": "#003251ff",
+          "blendMode": "normal"
+        },
+        "04": {
+          "type": "color",
+          "value": "#002136ff",
+          "blendMode": "normal"
+        }
+      },
+      "coastline": {
+        "01": {
+          "type": "color",
+          "value": "#d5eaebff",
+          "blendMode": "normal"
+        },
+        "02": {
+          "type": "color",
+          "value": "#96cbcdff",
+          "blendMode": "normal"
+        },
+        "03": {
+          "type": "color",
+          "value": "#174c4eff",
+          "blendMode": "normal"
+        },
+        "04": {
+          "type": "color",
+          "value": "#0f3234ff",
+          "blendMode": "normal"
+        }
+      },
+      "savannah": {
+        "01": {
+          "type": "color",
+          "value": "#c7cebaff",
+          "blendMode": "normal"
+        },
+        "02": {
+          "type": "color",
+          "value": "#8e9d75ff",
+          "blendMode": "normal"
+        },
+        "03": {
+          "type": "color",
+          "value": "#566c30ff",
+          "blendMode": "normal"
+        },
+        "04": {
+          "type": "color",
+          "value": "#394820ff",
+          "blendMode": "normal"
+        }
+      },
+      "ranges": {
+        "01": {
+          "type": "color",
+          "value": "#c6b7c6ff",
+          "blendMode": "normal"
+        },
+        "02": {
+          "type": "color",
+          "value": "#8e708eff",
+          "blendMode": "normal"
+        },
+        "03": {
+          "type": "color",
+          "value": "#552855ff",
+          "blendMode": "normal"
+        },
+        "04": {
+          "type": "color",
+          "value": "#391b39ff",
+          "blendMode": "normal"
+        }
+      },
+      "status": {
+        "info": {
+          "03": {
+            "type": "color",
+            "value": "#107cc0ff",
+            "blendMode": "normal"
+          },
+          "04": {
+            "type": "color",
+            "value": "#052940ff",
+            "blendMode": "normal"
+          },
+          "02": {
+            "type": "color",
+            "value": "#60a8d5ff",
+            "blendMode": "normal"
+          },
+          "01": {
+            "type": "color",
+            "value": "#e4f0f8ff",
+            "blendMode": "normal"
+          }
+        },
+        "success": {
+          "04": {
+            "type": "color",
+            "value": "#083c08ff",
+            "blendMode": "normal"
+          },
+          "03": {
+            "type": "color",
+            "value": "#107810ff",
+            "blendMode": "normal"
+          },
+          "02": {
+            "type": "color",
+            "value": "#88bc88ff",
+            "blendMode": "normal"
+          },
+          "01": {
+            "type": "color",
+            "value": "#cfe4cfff",
+            "blendMode": "normal"
+          }
+        },
+        "warning": {
+          "04": {
+            "type": "color",
+            "value": "#471603ff",
+            "blendMode": "normal"
+          },
+          "03": {
+            "type": "color",
+            "value": "#d6410aff",
+            "blendMode": "normal"
+          },
+          "02": {
+            "type": "color",
+            "value": "#e4805cff",
+            "blendMode": "normal"
+          },
+          "01": {
+            "type": "color",
+            "value": "#fbece7ff",
+            "blendMode": "normal"
+          }
+        },
+        "danger": {
+          "04": {
+            "type": "color",
+            "value": "#53081cff",
+            "blendMode": "normal"
+          },
+          "03": {
+            "type": "color",
+            "value": "#a60f37ff",
+            "blendMode": "normal"
+          },
+          "02": {
+            "type": "color",
+            "value": "#d3879bff",
+            "blendMode": "normal"
+          },
+          "01": {
+            "type": "color",
+            "value": "#f7e7ebff",
+            "blendMode": "normal"
+          }
+        }
+      },
+      "neutral": {
+        "10": {
+          "type": "color",
+          "value": "#000000ff",
+          "blendMode": "normal"
+        },
+        "00": {
+          "type": "color",
+          "value": "#ffffffff",
+          "blendMode": "normal"
+        },
+        "05": {
+          "type": "color",
+          "value": "#9d9da7ff",
+          "blendMode": "normal"
+        },
+        "06": {
+          "type": "color",
+          "value": "#848491ff",
+          "blendMode": "normal"
+        },
+        "07": {
+          "type": "color",
+          "value": "#666774ff",
+          "blendMode": "normal"
+        },
+        "08": {
+          "type": "color",
+          "value": "#3a3b47ff",
+          "blendMode": "normal"
+        },
+        "09": {
+          "type": "color",
+          "value": "#1f1e27ff",
+          "blendMode": "normal"
+        },
+        "04": {
+          "type": "color",
+          "value": "#b8b8beff",
+          "blendMode": "normal"
+        },
+        "03": {
+          "type": "color",
+          "value": "#d3d3d7ff",
+          "blendMode": "normal"
+        },
+        "01": {
+          "type": "color",
+          "value": "#f5f5f7ff",
+          "blendMode": "normal"
+        },
+        "02": {
+          "type": "color",
+          "value": "#e7e7eaff",
+          "blendMode": "normal"
+        }
+      },
+      "regions": {
+        "darwin": {
+          "01": {
+            "type": "color",
+            "value": "#e4f1d9ff",
+            "blendMode": "normal"
+          },
+          "02": {
+            "type": "color",
+            "value": "#bbdda1ff",
+            "blendMode": "normal"
+          },
+          "03": {
+            "type": "color",
+            "value": "#76ba43ff",
+            "blendMode": "normal"
+          },
+          "04": {
+            "type": "color",
+            "value": "#4f7c2dff",
+            "blendMode": "normal"
+          }
+        },
+        "top-end": {
+          "01": {
+            "type": "color",
+            "value": "#ccebf3ff",
+            "blendMode": "normal"
+          },
+          "02": {
+            "type": "color",
+            "value": "#80cee0ff",
+            "blendMode": "normal"
+          },
+          "03": {
+            "type": "color",
+            "value": "#009dc1ff",
+            "blendMode": "normal"
+          },
+          "04": {
+            "type": "color",
+            "value": "#006981ff",
+            "blendMode": "normal"
+          }
+        },
+        "east-arnhem": {
+          "01": {
+            "type": "color",
+            "value": "#f6f8d4ff",
+            "blendMode": "normal"
+          },
+          "02": {
+            "type": "color",
+            "value": "#e8ee93ff",
+            "blendMode": "normal"
+          },
+          "03": {
+            "type": "color",
+            "value": "#d1dd26ff",
+            "blendMode": "normal"
+          },
+          "04": {
+            "type": "color",
+            "value": "#8b9319ff",
+            "blendMode": "normal"
+          }
+        },
+        "big-rivers": {
+          "01": {
+            "type": "color",
+            "value": "#fef0d0ff",
+            "blendMode": "normal"
+          },
+          "02": {
+            "type": "color",
+            "value": "#feda8aff",
+            "blendMode": "normal"
+          },
+          "03": {
+            "type": "color",
+            "value": "#fcb414ff",
+            "blendMode": "normal"
+          },
+          "04": {
+            "type": "color",
+            "value": "#a8780dff",
+            "blendMode": "normal"
+          }
+        },
+        "barkly": {
+          "01": {
+            "type": "color",
+            "value": "#fcded3ff",
+            "blendMode": "normal"
+          },
+          "02": {
+            "type": "color",
+            "value": "#f8ad92ff",
+            "blendMode": "normal"
+          },
+          "03": {
+            "type": "color",
+            "value": "#f05a24ff",
+            "blendMode": "normal"
+          },
+          "04": {
+            "type": "color",
+            "value": "#a03c18ff",
+            "blendMode": "normal"
+          }
+        },
+        "central-aus": {
+          "01": {
+            "type": "color",
+            "value": "#fbd0dcff",
+            "blendMode": "normal"
+          },
+          "02": {
+            "type": "color",
+            "value": "#f68ba7ff",
+            "blendMode": "normal"
+          },
+          "03": {
+            "type": "color",
+            "value": "#ed164eff",
+            "blendMode": "normal"
+          },
+          "04": {
+            "type": "color",
+            "value": "#9e0f34ff",
+            "blendMode": "normal"
+          }
+        }
+      },
+      "charcoal": {
+        "01": {
+          "type": "color",
+          "value": "#dddee0ff",
+          "blendMode": "normal"
+        },
+        "02": {
+          "type": "color",
+          "value": "#4d5260ff",
+          "blendMode": "normal"
+        },
+        "03": {
+          "type": "color",
+          "value": "#343741ff",
+          "blendMode": "normal"
+        },
+        "04": {
+          "type": "color",
+          "value": "#292b33ff",
+          "blendMode": "normal"
+        }
+      }
+    },
     "string": {
       "type": "string",
       "value": "List example text"
@@ -1684,145 +1418,145 @@
           "default": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.neutral.white}"
+            "value": "{primitives.ntg.neutral.00}"
           },
           "shade-alt": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.neutral.02}"
+            "value": "{primitives.ntg.neutral.02}"
           },
           "dark": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.charcoal.03}"
+            "value": "{primitives.ntg.charcoal.03}"
           },
           "shade": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.neutral.01}"
+            "value": "{primitives.ntg.neutral.01}"
           },
           "accent": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.coastline.01}"
+            "value": "{primitives.ntg.coastline.01}"
           },
           "accent-alt": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.coastline.03(d)}"
+            "value": "{primitives.ntg.coastline.03}"
           },
           "dark-alt": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.charcoal.02}"
+            "value": "{primitives.ntg.charcoal.02}"
           }
         },
         "action": {
           "pirmary": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.orange.02}"
+            "value": "{primitives.ntg.territory.02}"
           },
           "hover": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.orange.03}"
+            "value": "{primitives.ntg.territory.03}"
           },
           "pressed": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.orange.04}"
+            "value": "{primitives.ntg.territory.04}"
           },
           "disabled": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.neutral.02}"
+            "value": "{primitives.ntg.neutral.02}"
           },
           "secondary": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.neutral.white}"
+            "value": "{primitives.ntg.neutral.00}"
           },
           "secondary-hover": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.coastline.03(d)}"
+            "value": "{primitives.ntg.coastline.03}"
           },
           "secondary-pressed": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.coastline.04}"
+            "value": "{primitives.ntg.coastline.04}"
           }
         },
         "border": {
           "strong-01": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.coastline.03(d)}"
+            "value": "{primitives.ntg.coastline.03}"
           },
           "subtle": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.neutral.03}"
+            "value": "{primitives.ntg.neutral.03}"
           },
           "inverse": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.neutral.white}"
+            "value": "{primitives.ntg.neutral.00}"
           },
           "strong-03": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.neutral.06}"
+            "value": "{primitives.ntg.neutral.06}"
           },
           "strong-02": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.neutral.09}"
+            "value": "{primitives.ntg.neutral.09}"
           },
           "accent": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.orange.02}"
+            "value": "{primitives.ntg.territory.02}"
           }
         },
         "text": {
           "default": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.charcoal.03}"
+            "value": "{primitives.ntg.charcoal.03}"
           },
           "inverse": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.neutral.white}"
+            "value": "{primitives.ntg.neutral.00}"
           },
           "alt": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.neutral.07}"
+            "value": "{primitives.ntg.neutral.07}"
           },
           "emphasis": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.orange.02}"
+            "value": "{primitives.ntg.territory.02}"
           },
           "muted": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.neutral.05}"
+            "value": "{primitives.ntg.neutral.05}"
           }
         },
         "link": {
           "default": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.coastline.03(d)}"
+            "value": "{primitives.ntg.coastline.03}"
           },
           "hover": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.coastline.04}"
+            "value": "{primitives.ntg.coastline.04}"
           },
           "visited": {
             "type": "color",
@@ -1832,89 +1566,89 @@
           "inverse": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.neutral.white}"
+            "value": "{primitives.ntg.neutral.00}"
           },
           "inverse-hover": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.coastline.02}"
+            "value": "{primitives.ntg.coastline.02}"
           },
           "inverse-visited": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.orange.01}"
+            "value": "{primitives.ntg.territory.01}"
           },
           "pressed": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.coastline.04}"
+            "value": "{primitives.ntg.coastline.04}"
           }
         },
         "status": {
           "info-bg": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.status.info.01}"
+            "value": "{primitives.ntg.status.info.01}"
           },
           "info": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.status.info.03(d)}"
+            "value": "{primitives.ntg.status.info.03}"
           },
           "success-bg": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.status.success.01}"
+            "value": "{primitives.ntg.status.success.01}"
           },
           "success": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.status.success.03(d)}"
+            "value": "{primitives.ntg.status.success.03}"
           },
           "warning-bg": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.status.warning.01}"
+            "value": "{primitives.ntg.status.warning.01}"
           },
           "warning": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.status.warning.03(d)}"
+            "value": "{primitives.ntg.status.warning.03}"
           },
           "danger-bg": {
             "description": "",
             "type": "color",
-            "value": "{primitives.ntg.danger.01}"
+            "value": "{primitives.ntg.status.danger.01}"
           },
           "danger": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.status.danger.03(d)}"
+            "value": "{primitives.ntg.status.danger.03}"
           }
         },
         "focus": {
           "focus": {
             "description": "",
             "type": "color",
-            "value": "{primitives.newntg.regions.east arnhem.02}"
+            "value": "{primitives.ntg.regions.east arnhem.03}"
           }
         },
         "misc": {
           "backdrop": {
             "description": "Backdrop of modal",
             "type": "color",
-            "value": "#000000b3",
+            "value": "#000000ff",
             "blendMode": "normal"
           },
           "black": {
             "description": "Backdrop of modal",
             "type": "color",
-            "value": "{primitives.newntg.neutral.black}"
+            "value": "{primitives.ntg.neutral.10}"
           },
           "transparent": {
             "description": "Backdrop of modal",
             "type": "color",
-            "value": "#ffffff33",
+            "value": "#000000ff",
             "blendMode": "normal"
           }
         }
@@ -2584,7 +2318,7 @@
           "secondary-hover": {
             "description": "",
             "type": "color",
-            "value": "{primitives.central.blue.03}"
+            "value": "{primitives.central.blue.04(d)}"
           },
           "secondary-pressed": {
             "description": "",
@@ -2741,7 +2475,7 @@
           "backdrop": {
             "description": "Backdrop of modal",
             "type": "color",
-            "value": "#1a1a4fb3",
+            "value": "#000000ff",
             "blendMode": "normal"
           },
           "black": {
@@ -2752,7 +2486,7 @@
           "transparent": {
             "description": "Backdrop of modal",
             "type": "color",
-            "value": "#ffffff33",
+            "value": "#000000ff",
             "blendMode": "normal"
           }
         }

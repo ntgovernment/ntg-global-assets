@@ -14,11 +14,12 @@
 - Consolidate NTG styles into the agreed category filenames while preserving
   the original CSS cascade with build-time ordering markers.
 - Maintain hard-coded legacy styles on `main` and a tokenized variant on `dev`.
-- On `dev`, use only the supplied draft Figma NTG theme for tokens. Remove the
+- On `dev`, use only the supplied Figma NTG theme for tokens. Remove the
   older token snapshot and its fallbacks; no external sites use the old ones.
   Keep token and Bootstrap override stylesheets separate, and retain the
   `dist/css` and `dist/js` output paths.
-- Track the Figma JSON and generate its tokens deterministically and offline.
+- Track the latest user-supplied Figma JSON and generate its tokens
+  deterministically and offline.
   Normalize the export's `(d)` alias suffix and `east arnhem` path component;
   reject other unresolved or cyclic required aliases.
 - Preserve existing variable names, including `--clr-action-pirmary`. Correct
@@ -58,8 +59,8 @@
   visibility rules, scoped to `.content__main`.
 - On `dev`, `src/css/ds-tokens/` and `src/css/bootstrap-overrides/` build to
   separately named stylesheets. `src/css/ds-tokens/figma.tokens.json` is the sole token
-  source: the supplied draft Figma export, with SHA-256
-  `3cfcfd94874fbf0769ec897462b6ea7b734e3db3cbbec6fe7e0b708c46554955`.
+  source: the latest supplied Figma export, with SHA-256
+  `e0c73f3db5c90dc327c8201fbe72ed3f87b19770b2c175ed83c8c4e56f749f74`.
   Git preserves the export's original line endings so its source bytes remain
   unchanged across platforms.
   Run `npm run tokens:generate` after updating it. The generator emits the

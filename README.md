@@ -31,7 +31,7 @@ The separate Bootstrap overrides build to
 then `ds-tokens.css`, `ntg-styles.css`, and `bootstrap-overrides.css`.
 Builds use checked-in token files and need no token download.
 
-`figma.tokens.json` is the supplied draft Figma export and the sole source of
+`figma.tokens.json` is the supplied Figma export and the sole source of
 the token stylesheet. It generates every token in the Figma NTG theme, plus
 responsive heading and focus-outline variables used by the assets. The
 separate Central theme and unrelated export groups are not included. Heading

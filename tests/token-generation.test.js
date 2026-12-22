@@ -30,10 +30,10 @@ test('generator includes every token in the Figma NTG theme', () => {
 
 test('generator rejects unresolved, malformed, cyclic and mismatched aliases', () => {
   const invalid = structuredClone(source);
-  invalid.themes.ntg.clr.action.pirmary.value = '{primitives.newntg.orange.missing}';
-  assert.throws(() => generateTokens(invalid), /Missing token: primitives\.newntg\.orange\.missing/);
+  invalid.themes.ntg.clr.action.pirmary.value = '{primitives.ntg.territory.missing}';
+  assert.throws(() => generateTokens(invalid), /Missing token: primitives\.ntg\.territory\.missing/);
 
-  invalid.themes.ntg.clr.action.pirmary.value = '{primitives.newntg.orange.02';
+  invalid.themes.ntg.clr.action.pirmary.value = '{primitives.ntg.territory.02';
   assert.throws(() => generateTokens(invalid), /Invalid token alias: themes\.ntg\.clr\.action\.pirmary/);
 
   invalid.themes.ntg.clr.action.pirmary.value = '{themes.ntg.clr.action.hover}';
@@ -44,8 +44,8 @@ test('generator rejects unresolved, malformed, cyclic and mismatched aliases', (
   assert.throws(() => generateTokens(invalid), /Token type mismatch/);
 
   const nested = structuredClone(source);
-  nested.primitives.newntg.orange['02'].value = '{primitives.newntg.orange.missing';
-  assert.throws(() => generateTokens(nested), /Invalid token alias: primitives\.newntg\.orange\.02/);
+  nested.primitives.ntg.territory['02'].value = '{primitives.ntg.territory.missing';
+  assert.throws(() => generateTokens(nested), /Invalid token alias: primitives\.ntg\.territory\.02/);
 
   const unsupported = structuredClone(source);
   unsupported.themes.ntg.radii.none.type = 'unsupported';
